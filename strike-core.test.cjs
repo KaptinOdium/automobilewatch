@@ -10,6 +10,38 @@ test('newer per-record evidence can replace reviewed state',()=>{
   const result=merge({events:[{id:'same',date:'2026-11-10',state:'ended',lastChecked:'2026-11-12'}]}, {events:[{id:'same',date:'2026-11-10',state:'ongoing',lastChecked:'2026-11-11'}]});
   assert.equal(result.events[0].state,'ended');
 });
+test('a later source check takes precedence over a carried-over review timestamp', () => {
+  const baseline = {id: 'port', date: '2026-11-01', state: 'milestone', reviewedAt: '2026-11-11T14:02:00+01:00', lastChecked: '2026-11-11'};
+  const correction = {...baseline, state: 'cancelled', lastChecked: '2026-12-08'};
+  const result = merge({events: [correction]}, {events: [baseline]});
+  assert.deepEqual(result.events, [correction]);
+  assert.equal(merge({events: [baseline]}, {events: [correction]}).events[0].state, 'cancelled');
+});
+test('an invalid review timestamp does not hide a valid source check', () => {
+  const baseline = {id: 'plant', date: '2026-11-11', lastChecked: '2026-11-11', state: 'unverified'};
+  const correction = {...baseline, reviewedAt: 'unknown', lastChecked: '2026-12-08', state: 'ended'};
+  assert.deepEqual(merge({events: [baseline]}, {events: [correction]}).events, [correction]);
+});
+test('a newer revision can correct a row and change-log entry on the same evidence date', () => {
+  const row = {id: 'plant', date: '2026-12-08', lastChecked: '2026-12-08', state: 'ongoing'};
+  const change = {date: row.date, title: 'Plant update', description: 'Initial report'};
+  const baseline = {asOf: row.date, revision: 44, events: [row], changes: [change]};
+  const closed = {...row, state: 'ended'};
+  const update = {...baseline, revision: 45, events: [closed], changes: [{...change, description: 'Action ended'}]};
+  const result = merge(update, baseline);
+  assert.deepEqual(result.events, [closed]);
+  assert.deepEqual(result.changes, update.changes);
+});
+test('an archival correction is retained without moving the published planning window', () => {
+  const archive = {id: 'apapa', date: '2022-07-20', state: 'ended', lastChecked: '2026-12-07'};
+  const published = {asOf: '2026-12-08', rangeStart: '2026-12-08', rangeEnd: '2027-03-07', events: [archive]};
+  const baseline = {asOf: '2026-11-12', rangeStart: '2026-10-02', rangeEnd: '2027-02-11'};
+  for (const result of [merge(published, baseline), merge(baseline, published)]) {
+    assert.deepEqual(result.events, [archive]);
+    assert.equal(result.rangeStart, published.rangeStart);
+    assert.equal(result.rangeEnd, published.rangeEnd);
+  }
+});
 test('history and unrelated API additions survive with their original check dates',()=>{
   const result=merge({rangeStart:'2026-11-12',rangeEnd:'2027-02-12',events:[{id:'remote',date:'2026-12-10',lastChecked:'2026-11-11'}]}, {rangeStart:'2026-10-02',events:[{id:'history',date:'2026-10-20',lastChecked:'2026-10-21'}]});
   assert.equal(result.events.length,2);assert.equal(result.rangeStart,'2026-10-02');assert.equal(result.events.find(e=>e.id==='history').lastChecked,'2026-10-21');
