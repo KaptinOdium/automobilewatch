@@ -1,5 +1,5 @@
 {
-  "expectedRevision": 48,
+  "expectedRevision": 49,
   "snapshot": {
     "asOf": "2026-12-09",
     "rangeStart": "2026-12-09",
@@ -6431,10 +6431,10 @@
         "relevance": "logistics",
         "scope": "national-sector",
         "state": "ongoing",
-        "status": "Action began at Salta; escalation threatened from 15 December",
-        "label": "Action began at Salta; escalation threatened from 15 December",
-        "summary": "ATE-ANAC began its December action plan at Salta airport on 1 December. The union says actions may intensify from 15 December without a response. No complete airport-by-airport timetable or confirmed nationwide flight shutdown has been published; essential safety services continue.",
-        "impact": "Potential flight delays or rescheduling; check each airport and airline.",
+        "status": "Nationwide partial operational and full administrative action called at 24 airports from 15–31 December",
+        "label": "Ongoing plan · dated national escalation from 15 December",
+        "summary": "ATE has formally called nationwide airport industrial action at 24 aerodromes from 15 through 31 December. The all-day plan includes partial stoppages in operational functions, full stoppages in administrative and training work, and workplace assemblies. Public, medical, emergency, humanitarian, already-operating and single-daily-frequency flights are exempt; this is not a blanket 17-day airport shutdown.",
+        "impact": "Potential flight delays or rescheduling at 24 airports during the Christmas period; the union has not published a confirmed cancellation list.",
         "sources": [
           {
             "name": "ATE · national airport action plan",
@@ -6450,9 +6450,14 @@
             "name": "Noticias Argentinas · ATE-ANAC action begins at Salta",
             "url": "https://noticiasargentinas.com/politica/ate-anac-llevara-adelante-medidas-de-fuerza-en-aeropuertos-de-todo-el-pais_a6b0f345f030b36cd43a9ae7d",
             "published": "2026-12-01"
+          },
+          {
+            "name": "ATE · 24-airport action from 15–31 December",
+            "url": "https://ate.org.ar/261208-paro-aeropuertos/",
+            "published": "2026-12-09"
           }
         ],
-        "lastChecked": "2026-12-08",
+        "lastChecked": "2026-12-09",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed nationwide aviation-sector industrial-action plan.",
@@ -6465,6 +6470,14 @@
             "summary": "ATE-ANAC began its December action plan at Salta airport on 1 December. The union says actions may intensify from 15 December without a response. No complete airport-by-airport timetable or confirmed nationwide flight shutdown has been published; essential safety services continue.",
             "sources": [
               "https://noticiasargentinas.com/politica/ate-anac-llevara-adelante-medidas-de-fuerza-en-aeropuertos-de-todo-el-pais_a6b0f345f030b36cd43a9ae7d"
+            ]
+          },
+          {
+            "checked": "2026-12-09",
+            "status": "Nationwide partial operational and full administrative action called at 24 airports from 15–31 December",
+            "summary": "ATE has formally called nationwide airport industrial action at 24 aerodromes from 15 through 31 December. The all-day plan includes partial stoppages in operational functions, full stoppages in administrative and training work, and workplace assemblies. Public, medical, emergency, humanitarian, already-operating and single-daily-frequency flights are exempt; this is not a blanket 17-day airport shutdown.",
+            "sources": [
+              "https://ate.org.ar/261208-paro-aeropuertos/"
             ]
           }
         ]
@@ -7129,6 +7142,37 @@
           "reason": "Dated airport-operations strike call; no blanket closure inferred.",
           "exposureVerified": false
         }
+      },
+      {
+        "id": "australia-border-express-nsw-20261210",
+        "date": "2026-12-10",
+        "endDate": "2026-12-10",
+        "title": "Border Express NSW: 24-hour freight stoppage",
+        "company": "Border Express · Transport Workers’ Union",
+        "site": "New South Wales operations",
+        "country": "Australia",
+        "region": "Australia / Oceania",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "freight carrier",
+        "state": "ongoing",
+        "status": "24-hour protected stoppage underway in New South Wales",
+        "label": "Ongoing · 24-hour freight stoppage",
+        "summary": "TWU members at Border Express in New South Wales began a 24-hour protected stoppage at 00:00 local time on 10 December, scheduled to end at 23:59. The dispute concerns pay, job security, future-of-work provisions and the proposed agreement expiry.",
+        "impact": "Potential one-day disruption to Border Express freight handling and deliveries in New South Wales. No Volkswagen-specific shipment impact is confirmed.",
+        "sources": [
+          {
+            "name": "Transport Workers’ Union · Border Express NSW strike notice",
+            "url": "https://www.twu.com.au/wp-content/uploads/2026/12/BEX-NSW-Strike.pdf",
+            "published": "2026-12-07"
+          }
+        ],
+        "lastChecked": "2026-12-09",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed dated freight-carrier stoppage in New South Wales.",
+          "exposureVerified": false
+        }
       }
     ],
     "watchlist": [
@@ -7701,13 +7745,39 @@
           "decision": "watch",
           "reason": "The available sources describe negotiations. Recheck if the union announces industrial action."
         }
+      },
+      {
+        "id": "cameroon-road-transport-strike-notice-20261210",
+        "title": "Cameroon: national road-transport strike notice and government talks",
+        "company": "ASDETRO-Intersyndicale · Ministry of Transport",
+        "country": "Cameroon",
+        "region": "Africa",
+        "relevance": "logistics",
+        "scope": "national road transport",
+        "category": "risk",
+        "state": "risk",
+        "status": "Strike notice filed; government talks scheduled for 10 December, but no stoppage date announced",
+        "summary": "Cameroon’s transport ministry called national road-transport representatives to talks in Yaoundé on 10 December after ASDETRO-Intersyndicale filed a strike notice on 5 November. The published communiqué does not identify a strike date or confirm a nationwide shutdown, so this remains a watchlist risk rather than a strike call.",
+        "sources": [
+          {
+            "name": "Actu Cameroun · ministry calls road unions to talks after strike notice",
+            "url": "https://actucameroun.com/2026/12/07/preavis-de-greve-dans-le-transport-routier-ngalle-bibehe-convoque-les-syndicats-a-une-concertation/",
+            "published": "2026-12-07"
+          }
+        ],
+        "lastChecked": "2026-12-09",
+        "screening": {
+          "decision": "watch",
+          "reason": "National road-transport strike notice is undated; monitor the 10 December talks for a dated call or settlement.",
+          "exposureVerified": false
+        }
       }
     ],
     "coverage": [
       {
         "region": "Europe",
         "checkedAt": "2026-12-09",
-        "note": "Rechecked VW/IG Metall, suppliers, national confederations and transport/port sources. No new VW or supplier strike call; Audi and Volkswagen subsidiary items remain bargaining risks. The French tug action remains ended and the Belgian skeyes notice remains undated risk.",
+        "note": "Rechecked VW/IG Metall, suppliers, national confederations and transport/port sources. No new VW or supplier strike call; Volkswagen talks remain scheduled for 15 December and the peace obligation still ends 31 December.",
         "sources": [
           {
             "name": "Transport for London · planned Underground strike dates",
@@ -7787,7 +7857,7 @@
       {
         "region": "North America",
         "checkedAt": "2026-12-09",
-        "note": "Rechecked automotive, national-sector, rail, port and aviation sources. No new confirmed strike call or settlement; Porter remains a mandate without strike notice and no major US port cargo strike is active.",
+        "note": "Rechecked automotive, national-sector, rail, port and aviation sources. No new confirmed strike call or settlement; no major US port cargo or rail strike is active.",
         "sources": [
           {
             "name": "United Steelworkers Canada · Highland Valley workers rally",
@@ -7842,7 +7912,7 @@
       {
         "region": "South America",
         "checkedAt": "2026-12-09",
-        "note": "Rechecked national, transport, port and automotive sources. Bolivia’s national drivers suspended their protests on 8 December after a government agreement; the action is now ended. Argentina’s 21 December CGT stoppage remains announced.",
+        "note": "Rechecked national, transport, port and automotive sources. ATE formally dated partial operational and full administrative action at 24 Argentine airports for 15–31 December; Argentina’s 21 December CGT stoppage remains announced.",
         "sources": [
           {
             "name": "Infobae · interview with CGT co-leader Cristian Jerónimo",
@@ -7922,7 +7992,7 @@
       {
         "region": "Asia",
         "checkedAt": "2026-12-09",
-        "note": "KORAIL’s 10 December walkout was put on hold after a tentative agreement. The earlier freight contingency was not an observed reduction. Other Asia entries retain their last reviewed status.",
+        "note": "Rechecked national, rail, transport and automotive sources. KORAIL’s 10 December walkout remains postponed after the tentative agreement; no new major call was verified elsewhere.",
         "sources": [
           {
             "name": "Yonhap · rail union and operator",
@@ -8004,7 +8074,7 @@
       {
         "region": "Africa",
         "checkedAt": "2026-12-09",
-        "note": "Rechecked national, industrial, freight and port sources. No new VW, supplier, nationwide or major transport strike call was verified; Nigeria’s payment deadline remains risk-only without a dated national strike call.",
+        "note": "Rechecked national, industrial, freight and port sources. Cameroon’s undated road-transport strike notice moved to the watchlist ahead of 10 December government talks; no confirmed nationwide stoppage date was published.",
         "sources": [
           {
             "name": "The Guardian Nigeria · Joint National Public Service Negotiating Council",
@@ -8046,7 +8116,7 @@
       {
         "region": "Australia / Oceania",
         "checkedAt": "2026-12-09",
-        "note": "Rechecked national, aviation, transport and industrial sources. QantasLink A220 protected work bans remain called from 11 December, explicitly without a walkout; no additional status change was verified.",
+        "note": "Rechecked national, aviation, transport and industrial sources. A 24-hour Border Express freight stoppage began in New South Wales on 10 December local time; QantasLink A220 work bans remain called from 11 December without a walkout.",
         "sources": [
           {
             "name": "ARTC · Fair Work Commission decision",
@@ -8101,8 +8171,8 @@
         ]
       }
     ],
-    "coverageNote": "Midday six-region review on 9 December and subsequent targeted KORAIL update: the union put the planned 10 December strike on hold after a tentative agreement. No other regional coverage was advanced in the targeted update.",
-    "refreshStatus": "Targeted KORAIL status update on 2026-12-09; other regional verification retained.",
+    "coverageNote": "Evening six-region review on 9 December: added the Border Express NSW 24-hour freight stoppage, updated Argentina’s ANAC airport action with the formal 15–31 December plan across 24 airports, and added Cameroon’s undated road-transport notice to the watchlist. No new VW or supplier strike call was verified.",
+    "refreshStatus": "Full six-region evening review completed on 2026-12-09.",
     "dailyTime": "07:00 Europe/Prague",
     "sourceRegistry": [
       {
@@ -9869,1010 +9939,27 @@
         "published": "2026-12-09",
         "region": "Asia",
         "priority": "Regional / nationwide"
-      }
-    ],
-    "revision": 48,
-    "updatedAt": "2026-12-09T06:03:16.546Z",
-    "changes": [
-      {
-        "id": "62c8b3e6-df2c-4e0e-85fc-82345a3a58f3",
-        "date": "2026-12-09",
-        "updatedAt": "2026-12-09T06:03:16.546Z",
-        "eventId": "korea-rail-ballot-undated",
-        "title": "KORAIL: indefinite strike called from 10 December",
-        "state": "announced",
-        "description": "Updated: KORAIL: indefinite strike called from 10 December",
-        "kind": "changed"
-      },
-      {
-        "id": "11a13f38-f734-4bc1-b337-2bd298c99791",
-        "date": "2026-12-09",
-        "updatedAt": "2026-12-09T06:03:16.546Z",
-        "eventId": "bolivia-national-transport-20261130",
-        "title": "Bolivia: indefinite national transport strike",
-        "state": "ended",
-        "description": "Updated: Bolivia: indefinite national transport strike (ongoing → ended)",
-        "kind": "changed"
-      },
-      {
-        "id": "b8b102fe-dde6-4285-a869-8bf3d9caea5f",
-        "date": "2026-12-08",
-        "updatedAt": "2026-12-08T21:31:00.188Z",
-        "eventId": "2026-12-02-france-port-tug-crews-strike",
-        "title": "France: nationwide port tug strike suspended",
-        "state": "ended",
-        "description": "Updated: France: nationwide port tug strike suspended (ongoing → ended)",
-        "kind": "changed"
-      },
-      {
-        "id": "74ad311b-029f-4195-9131-8b9748691c9f",
-        "date": "2026-12-08",
-        "updatedAt": "2026-12-08T21:31:00.188Z",
-        "eventId": "france-marseille-tug-extension-20261208",
-        "title": "Marseille-Fos: tug strike suspended; service resumed",
-        "state": "ended",
-        "description": "Updated: Marseille-Fos: tug strike suspended; service resumed (ongoing → ended)",
-        "kind": "changed"
-      },
-      {
-        "id": "52923afa-2c21-448c-b028-f3c1ead8e45b",
-        "date": "2026-12-08",
-        "updatedAt": "2026-12-08T21:20:19.245Z",
-        "eventId": "germany-vw-subsidiary-talks-20261204",
-        "title": "Volkswagen subsidiaries: bargaining opens before January strike-risk window",
-        "state": "risk",
-        "description": "Updated: Volkswagen subsidiaries: bargaining opens before January strike-risk window",
-        "kind": "changed"
-      },
-      {
-        "id": "edf558ac-afff-458a-8094-eaebb4fe5038",
-        "date": "2026-12-08",
-        "updatedAt": "2026-12-08T21:20:19.245Z",
-        "eventId": "germany-audi-restructuring-talks-20261207",
-        "title": "Audi Germany: works council challenges proposed job, pay and working-time cuts",
-        "state": "risk",
-        "description": "Added: Audi Germany: works council challenges proposed job, pay and working-time cuts",
-        "kind": "new"
-      },
-      {
-        "id": "a81669c5-7b69-4a8b-8a47-154858dbf825",
-        "date": "2026-12-08",
-        "updatedAt": "2026-12-08T11:59:37.244Z",
-        "eventId": "korea-rail-ballot-undated",
-        "title": "KORAIL: indefinite strike called from 10 December",
-        "state": "announced",
-        "description": "Updated: KORAIL: indefinite strike called from 10 December",
-        "kind": "changed"
-      },
-      {
-        "id": "63fcb874-3338-4779-823d-0f338702c124",
-        "date": "2026-12-08",
-        "updatedAt": "2026-12-08T11:59:37.244Z",
-        "eventId": "france-marseille-tug-extension-20261208",
-        "title": "Marseille-Fos: further 72-hour tug-strike notice",
-        "state": "ongoing",
-        "description": "Updated: Marseille-Fos: further 72-hour tug-strike notice (announced → ongoing)",
-        "kind": "changed"
-      },
-      {
-        "id": "ef536bdd-c7ef-494f-abfb-ac0fd6e0153d",
-        "date": "2026-12-08",
-        "updatedAt": "2026-12-08T11:59:37.244Z",
-        "eventId": "uk-pcs-civil-service-20261217",
-        "title": "UK: national civil-service strike",
-        "state": "announced",
-        "description": "Added: UK: national civil-service strike",
-        "kind": "new"
-      },
-      {
-        "id": "6c16ad8d-5306-44e7-afbd-7bf26c6c1b23",
-        "date": "2026-12-08",
-        "updatedAt": "2026-12-08T11:59:37.244Z",
-        "eventId": "france-adp-airports-20261217",
-        "title": "Paris airports: ADP staff strike call",
-        "state": "announced",
-        "description": "Added: Paris airports: ADP staff strike call",
-        "kind": "new"
-      },
-      {
-        "id": "50659617-bec5-4438-b39a-6b44a797b374",
-        "date": "2026-12-08",
-        "updatedAt": "2026-12-08T06:03:20.900Z",
-        "eventId": "korea-rail-ballot-undated",
-        "title": "KORAIL: indefinite strike called from 10 December",
-        "state": "announced",
-        "description": "Updated: KORAIL: indefinite strike called from 10 December",
-        "kind": "changed"
-      },
-      {
-        "id": "b3cc4065-36cc-406d-8e7a-dc4f379395d4",
-        "date": "2026-12-08",
-        "updatedAt": "2026-12-08T06:03:20.900Z",
-        "eventId": "italy-usb-haulage-20261207",
-        "title": "Italy: 24-hour stoppage called for general-goods hauliers",
-        "state": "ended",
-        "description": "Updated: Italy: 24-hour stoppage called for general-goods hauliers (ongoing → ended)",
-        "kind": "changed"
-      },
-      {
-        "id": "a4cd78c9-b40d-46ac-a62e-5435038804f6",
-        "date": "2026-12-08",
-        "updatedAt": "2026-12-08T06:03:20.900Z",
-        "eventId": "france-marseille-tug-extension-20261208",
-        "title": "Marseille-Fos: further 72-hour tug-strike notice",
-        "state": "announced",
-        "description": "Added: Marseille-Fos: further 72-hour tug-strike notice",
-        "kind": "new"
-      },
-      {
-        "id": "20a51d28-bce5-470a-9055-fc62cb3f1c03",
-        "date": "2026-12-08",
-        "updatedAt": "2026-12-08T06:03:20.900Z",
-        "eventId": "australia-qantaslink-pilot-bans-20261211",
-        "title": "QantasLink A220 pilots: protected work bans",
-        "state": "announced",
-        "description": "Added: QantasLink A220 pilots: protected work bans",
-        "kind": "new"
-      },
-      {
-        "id": "5d3f4c74-827a-492f-8bcf-342c63075104",
-        "date": "2026-12-08",
-        "updatedAt": "2026-12-08T06:03:20.900Z",
-        "eventId": "australia-qantaslink-pilots-undated-20261207",
-        "title": "QantasLink pilots: protected-action threat without dates",
-        "state": "ended",
-        "description": "Updated: QantasLink pilots: protected-action threat without dates (risk → ended)",
-        "kind": "changed"
-      },
-      {
-        "id": "1f45a573-e71c-4c10-b6f2-f19a92ff9506",
-        "date": "2026-12-08",
-        "updatedAt": "2026-12-08T06:03:20.900Z",
-        "eventId": "belgium-skeyes-notice-window-20261209",
-        "title": "Belgium air traffic control: month-long strike-notice window",
-        "state": "risk",
-        "description": "Added: Belgium air traffic control: month-long strike-notice window",
-        "kind": "new"
-      },
-      {
-        "id": "a06c8bf8-8be0-454e-ae90-73e154d73d36",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T18:25:51.572Z",
-        "eventId": "nigeria-apmt-apapa-dockworkers-20261202",
-        "title": "Nigeria: APM Terminals Apapa dockworkers strike (archival correction)",
-        "state": "ended",
-        "description": "Updated: Nigeria: APM Terminals Apapa dockworkers strike (archival correction) (ongoing → ended)",
-        "kind": "changed"
-      },
-      {
-        "id": "bd4210d1-51d7-49f2-9761-3524576d2dc9",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T18:00:18.319Z",
-        "eventId": "bolivia-national-transport-20261130",
-        "title": "Bolivia: indefinite national transport strike",
-        "state": "ongoing",
-        "description": "Updated: Bolivia: indefinite national transport strike",
-        "kind": "changed"
-      },
-      {
-        "id": "2ba1ab05-d0bc-4352-b5d8-375dabf22ece",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T18:00:18.319Z",
-        "eventId": "canada-pal-airlines-pilots-settlement-20261207",
-        "title": "PAL Airlines pilots: tentative agreement averts strike",
-        "state": "ended",
-        "description": "Added: PAL Airlines pilots: tentative agreement averts strike",
-        "kind": "new"
-      },
-      {
-        "id": "ca7e51ce-13a3-46b0-b89f-e7af2c8f26a6",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T18:00:18.319Z",
-        "eventId": "germany-volkswagen-wage-talks-20261204",
-        "title": "Volkswagen Germany: wage talks extend toward end of strike truce",
-        "state": "risk",
-        "description": "Updated: Volkswagen Germany: wage talks extend toward end of strike truce",
-        "kind": "changed"
-      },
-      {
-        "id": "0990bd8c-9add-4dbf-8ad4-2ee524b87f47",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T18:00:18.319Z",
-        "eventId": "canada-porter-pilots-risk-20261204",
-        "title": "Porter Airlines pilots: strike mandate without notice",
-        "state": "risk",
-        "description": "Added: Porter Airlines pilots: strike mandate without notice",
-        "kind": "new"
-      },
-      {
-        "id": "cfdb77c6-5b92-46ef-b3d5-ff61350f3ef1",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T12:05:23.004Z",
-        "eventId": "italy-usb-haulage-20261207",
-        "title": "Italy: 24-hour stoppage called for general-goods hauliers",
-        "state": "ongoing",
-        "description": "Updated: Italy: 24-hour stoppage called for general-goods hauliers (announced → ongoing)",
-        "kind": "changed"
-      },
-      {
-        "id": "ea407295-280e-4f4e-92d8-34192fb51994",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T12:05:23.004Z",
-        "eventId": "nigeria-apmt-apapa-dockworkers-20261202",
-        "title": "Nigeria: APM Terminals Apapa dockworkers strike",
-        "state": "ongoing",
-        "description": "Added: Nigeria: APM Terminals Apapa dockworkers strike",
-        "kind": "new"
-      },
-      {
-        "id": "afd0f4ca-cb35-4f9c-a996-927acb629656",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T12:05:23.004Z",
-        "eventId": "france-tgv-sud-est-asct-20261210",
-        "title": "France: TGV Sud-Est train managers strike notice",
-        "state": "announced",
-        "description": "Added: France: TGV Sud-Est train managers strike notice",
-        "kind": "new"
-      },
-      {
-        "id": "b1d5eebd-e612-4383-85a5-68156159113a",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T06:10:31.489Z",
-        "eventId": "italy-transport-sector-20261204",
-        "title": "Italy: nationwide transport-sector strike",
-        "state": "ended",
-        "description": "Updated: Italy: nationwide transport-sector strike (ongoing → ended)",
-        "kind": "changed"
-      },
-      {
-        "id": "1cf886a1-f4dd-4a34-ad06-77bf80131070",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T06:10:31.489Z",
-        "eventId": "italy-general-20261204",
-        "title": "Italy: grassroots-union general strike",
-        "state": "ended",
-        "description": "Updated: Italy: grassroots-union general strike (ongoing → ended)",
-        "kind": "changed"
-      },
-      {
-        "id": "37b6924d-9ceb-45d6-940f-263a9b6a51a6",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T06:10:31.489Z",
-        "eventId": "2026-12-02-france-port-tug-crews-strike",
-        "title": "France: nationwide indefinite port-tug strike expands",
-        "state": "ongoing",
-        "description": "Updated: France: nationwide indefinite port-tug strike expands",
-        "kind": "changed"
-      },
-      {
-        "id": "979b391d-319c-4207-a59c-57f47292f39d",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T06:10:31.489Z",
-        "eventId": "italy-usb-haulage-20261207",
-        "title": "Italy: 24-hour stoppage called for general-goods hauliers",
-        "state": "announced",
-        "description": "Updated: Italy: 24-hour stoppage called for general-goods hauliers",
-        "kind": "changed"
-      },
-      {
-        "id": "b52eac51-86a8-440c-936e-b654d0f6949c",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T06:10:31.489Z",
-        "eventId": "australia-virgin-cabin-crew-20261207",
-        "title": "Virgin Australia cabin crew: twice-daily stoppages",
-        "state": "cancelled",
-        "description": "Updated: Virgin Australia cabin crew: twice-daily stoppages (announced → cancelled)",
-        "kind": "changed"
-      },
-      {
-        "id": "db2e6671-20fd-4745-905c-e997a837a362",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T06:10:31.489Z",
-        "eventId": "bolivia-national-transport-20261130",
-        "title": "Bolivia: indefinite national transport strike",
-        "state": "ongoing",
-        "description": "Updated: Bolivia: indefinite national transport strike",
-        "kind": "changed"
-      },
-      {
-        "id": "f27c02f4-b309-4dbe-927d-9a3e0e3bfa9b",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T06:10:31.489Z",
-        "eventId": "korea-korail-tech-20261205",
-        "title": "South Korea: KORAIL TECH phased station-services strike",
-        "state": "cancelled",
-        "description": "Updated: South Korea: KORAIL TECH phased station-services strike (announced → cancelled)",
-        "kind": "changed"
-      },
-      {
-        "id": "df55ac7a-fe2d-4adc-be0e-1addcdc8fb85",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T06:10:31.489Z",
-        "eventId": "argentina-cgt-national-stoppage-20261221",
-        "title": "Argentina: CGT four-hour nationwide work stoppage",
-        "state": "announced",
-        "description": "Added: Argentina: CGT four-hour nationwide work stoppage",
-        "kind": "new"
-      },
-      {
-        "id": "4e1762af-3825-4a48-adcc-4be25aff503f",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T06:10:31.489Z",
-        "eventId": "argentina-cgt-december-2026-undated",
-        "title": "Argentina: CGT proposes four-hour national stoppage before 20 December",
-        "state": "ended",
-        "description": "Updated: Argentina: CGT proposes four-hour national stoppage before 20 December (risk → ended)",
-        "kind": "changed"
-      },
-      {
-        "id": "0caedf89-8129-4865-a3fc-6ddf242e9b63",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T06:10:31.489Z",
-        "eventId": "nigeria-nlc-national-strike-risk-20261204",
-        "title": "Nigeria: nationwide strike risk moves to 11 December payment deadline",
-        "state": "risk",
-        "description": "Updated: Nigeria: nationwide strike risk moves to 11 December payment deadline",
-        "kind": "changed"
-      },
-      {
-        "id": "99847372-a4cc-480f-9b6c-3644bc41c2a0",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T06:10:31.489Z",
-        "eventId": "germany-vw-subsidiary-talks-20261204",
-        "title": "Volkswagen subsidiaries: bargaining opens before January strike-risk window",
-        "state": "risk",
-        "description": "Added: Volkswagen subsidiaries: bargaining opens before January strike-risk window",
-        "kind": "new"
-      },
-      {
-        "id": "15a78787-9000-4ade-bc93-50d8090476cf",
-        "date": "2026-12-07",
-        "updatedAt": "2026-12-07T06:10:31.489Z",
-        "eventId": "australia-qantaslink-pilots-undated-20261207",
-        "title": "QantasLink pilots: protected-action threat without dates",
-        "state": "risk",
-        "description": "Added: QantasLink pilots: protected-action threat without dates",
-        "kind": "new"
-      },
-      {
-        "id": "da3d90cc-b5c8-43b6-9d22-a3561ba3beda",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T18:01:34.816Z",
-        "eventId": "korea-rail-work-to-rule-20261120",
-        "title": "South Korea: KORAIL work-to-rule delays freight trains",
-        "state": "ended",
-        "description": "Updated: South Korea: KORAIL work-to-rule delays freight trains (ongoing → ended)",
-        "kind": "changed"
-      },
-      {
-        "id": "30d8a3e1-e9db-4bf0-9f31-3cf82cf616b4",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T18:01:34.816Z",
-        "eventId": "italy-marelli-group-20261204",
-        "title": "Marelli Italy: two-hour group-wide strike",
-        "state": "ended",
-        "description": "Updated: Marelli Italy: two-hour group-wide strike (announced → ended)",
-        "kind": "changed"
-      },
-      {
-        "id": "db961c81-0c64-45ad-a00c-b49438145172",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T18:01:34.816Z",
-        "eventId": "germany-volkswagen-wage-talks-20261204",
-        "title": "Volkswagen Germany: wage talks extend toward end of strike truce",
-        "state": "risk",
-        "description": "Added: Volkswagen Germany: wage talks extend toward end of strike truce",
-        "kind": "new"
-      },
-      {
-        "id": "9a2ba89e-ebdb-4719-a81e-4260b718c35d",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T12:03:42.663Z",
-        "eventId": "korea-rail-ballot-undated",
-        "title": "KORAIL: indefinite strike called from 10 December",
-        "state": "announced",
-        "description": "Updated: KORAIL: indefinite strike called from 10 December",
-        "kind": "changed"
-      },
-      {
-        "id": "53e88d79-ca29-4f74-96f6-48827d75c7c1",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T12:03:42.663Z",
-        "eventId": "korea-rail-work-to-rule-20261120",
-        "title": "South Korea: KORAIL work-to-rule delays freight trains",
-        "state": "ongoing",
-        "description": "Updated: South Korea: KORAIL work-to-rule delays freight trains",
-        "kind": "changed"
-      },
-      {
-        "id": "a8c134f2-b7fb-4014-8ba7-8d7e9a81d86a",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T12:03:42.663Z",
-        "eventId": "2026-12-02-france-port-tug-crews-strike",
-        "title": "France: nationwide indefinite port-tug strike expands",
-        "state": "ongoing",
-        "description": "Updated: France: nationwide indefinite port-tug strike expands",
-        "kind": "changed"
-      },
-      {
-        "id": "5ea7e077-9263-4381-a0ea-1ded826b1857",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T12:03:42.663Z",
-        "eventId": "australia-armaguard-20261204",
-        "title": "Australia: first national cash-transport strike",
-        "state": "ended",
-        "description": "Updated: Australia: first national cash-transport strike (ongoing → ended)",
-        "kind": "changed"
-      },
-      {
-        "id": "a2d473b8-935e-44d1-9109-a87ce2110b9a",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T12:03:42.663Z",
-        "eventId": "korea-korail-tech-20261205",
-        "title": "South Korea: KORAIL TECH phased station-services strike",
-        "state": "announced",
-        "description": "Added: South Korea: KORAIL TECH phased station-services strike",
-        "kind": "new"
-      },
-      {
-        "id": "bd2a2309-078f-43ea-92ca-798bfc2173aa",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T06:09:27.102Z",
-        "eventId": "canada-hvc-20261024",
-        "title": "Teck HVC: copper strike and reported terminal effects",
-        "state": "ongoing",
-        "description": "Updated: Teck HVC: copper strike and reported terminal effects",
-        "kind": "changed"
-      },
-      {
-        "id": "f63f88cf-7357-43b1-b769-47aad394a0f0",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T06:09:27.102Z",
-        "eventId": "korea-rail-ballot-undated",
-        "title": "KORAIL: indefinite strike called from 10 December",
-        "state": "announced",
-        "description": "Updated: KORAIL: indefinite strike called from 10 December",
-        "kind": "changed"
-      },
-      {
-        "id": "79b1bb54-992f-49b8-80a2-b243bb94fb3d",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T06:09:27.102Z",
-        "eventId": "korea-rail-work-to-rule-20261120",
-        "title": "South Korea: KORAIL work-to-rule delays freight trains",
-        "state": "ongoing",
-        "description": "Updated: South Korea: KORAIL work-to-rule delays freight trains",
-        "kind": "changed"
-      },
-      {
-        "id": "1d78d476-38ad-4ca5-95a4-842a369867cb",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T06:09:27.102Z",
-        "eventId": "italy-transport-sector-20261204",
-        "title": "Italy: nationwide transport-sector strike",
-        "state": "ongoing",
-        "description": "Updated: Italy: nationwide transport-sector strike (announced → ongoing)",
-        "kind": "changed"
-      },
-      {
-        "id": "8bbd09d5-bf8b-447e-a2a8-472cd23f2631",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T06:09:27.102Z",
-        "eventId": "italy-general-20261204",
-        "title": "Italy: grassroots-union general strike",
-        "state": "ongoing",
-        "description": "Updated: Italy: grassroots-union general strike (announced → ongoing)",
-        "kind": "changed"
-      },
-      {
-        "id": "793f1f9a-74e1-4592-b98b-2c83a9a79df3",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T06:09:27.102Z",
-        "eventId": "india-idbi-bank-solidarity-20261203",
-        "title": "India: IDBI Bank and solidarity strike",
-        "state": "ended",
-        "description": "Updated: India: IDBI Bank and solidarity strike (ongoing → ended)",
-        "kind": "changed"
-      },
-      {
-        "id": "d95e1c0b-2c36-4889-9f91-1c66862ee7bb",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T06:09:27.102Z",
-        "eventId": "2026-12-02-france-port-tug-crews-strike",
-        "title": "France: nationwide indefinite port-tug strike expands",
-        "state": "ongoing",
-        "description": "Updated: France: nationwide indefinite port-tug strike expands",
-        "kind": "changed"
-      },
-      {
-        "id": "8f165a93-b79c-4697-86dc-332c4c8da355",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T06:09:27.102Z",
-        "eventId": "italy-marelli-group-20261204",
-        "title": "Marelli Italy: two-hour group-wide strike",
-        "state": "announced",
-        "description": "Updated: Marelli Italy: two-hour group-wide strike",
-        "kind": "changed"
-      },
-      {
-        "id": "3ff55cc2-879e-472a-91df-39e18a64eadd",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T06:09:27.102Z",
-        "eventId": "australia-armaguard-20261204",
-        "title": "Australia: first national cash-transport strike",
-        "state": "ongoing",
-        "description": "Updated: Australia: first national cash-transport strike (announced → ongoing)",
-        "kind": "changed"
-      },
-      {
-        "id": "445738a4-ac13-42b0-89b1-17ccfdaac3d7",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T06:09:27.102Z",
-        "eventId": "bolivia-national-transport-20261130",
-        "title": "Bolivia: indefinite national transport strike",
-        "state": "ongoing",
-        "description": "Updated: Bolivia: indefinite national transport strike",
-        "kind": "changed"
-      },
-      {
-        "id": "05f9b9ef-f05a-46a5-8a2e-55f4788de66d",
-        "date": "2026-12-04",
-        "updatedAt": "2026-12-04T06:09:27.102Z",
-        "eventId": "nigeria-nlc-national-strike-risk-20261204",
-        "title": "Nigeria: nationwide strike warning after 4 December payment deadline",
-        "state": "risk",
-        "description": "Updated: Nigeria: nationwide strike warning after 4 December payment deadline",
-        "kind": "changed"
-      },
-      {
-        "id": "c9a5a4ad-e7f9-4ea8-a5af-32055c351f5a",
-        "date": "2026-12-03",
-        "updatedAt": "2026-12-03T18:06:37.401Z",
-        "eventId": "india-idbi-bank-solidarity-20261203",
-        "title": "India: IDBI Bank and solidarity strike",
-        "state": "ongoing",
-        "description": "Updated: India: IDBI Bank and solidarity strike (announced → ongoing)",
-        "kind": "changed"
-      },
-      {
-        "id": "8a866816-88ff-407b-b5b8-48afb2ecd998",
-        "date": "2026-12-03",
-        "updatedAt": "2026-12-03T12:00:15.925Z",
-        "eventId": "canada-hvc-20261024",
-        "title": "Teck HVC: copper strike and reported terminal effects",
-        "state": "ongoing",
-        "description": "Updated: Teck HVC: copper strike and reported terminal effects",
-        "kind": "changed"
-      },
-      {
-        "id": "efa6a996-ff8b-4282-a4d3-df196b779ed0",
-        "date": "2026-12-03",
-        "updatedAt": "2026-12-03T12:00:15.925Z",
-        "eventId": "australia-armaguard-20261204",
-        "title": "Australia: first national cash-transport strike",
-        "state": "announced",
-        "description": "Updated: Australia: first national cash-transport strike",
-        "kind": "changed"
-      },
-      {
-        "id": "7052e19a-f31e-4ce1-b54e-da95916b0ee4",
-        "date": "2026-12-03",
-        "updatedAt": "2026-12-03T12:00:15.925Z",
-        "eventId": "bolivia-national-transport-20261130",
-        "title": "Bolivia: indefinite national transport strike",
-        "state": "ongoing",
-        "description": "Added: Bolivia: indefinite national transport strike",
-        "kind": "new"
-      },
-      {
-        "id": "abfd39ef-c9c2-4202-b7cd-29f088ba0eb8",
-        "date": "2026-12-03",
-        "updatedAt": "2026-12-03T12:00:15.925Z",
-        "eventId": "korea-incheon-airport-ballot-20261202",
-        "title": "Incheon Airport: strike mandate without a dated call",
-        "state": "risk",
-        "description": "Added: Incheon Airport: strike mandate without a dated call",
-        "kind": "new"
-      },
-      {
-        "id": "a39a51ec-da61-4f06-86a9-80ae8aaec0a5",
-        "date": "2026-12-03",
-        "updatedAt": "2026-12-03T06:07:32.964Z",
-        "eventId": "canada-hvc-20261024",
-        "title": "Teck HVC: copper strike and reported terminal effects",
-        "state": "ongoing",
-        "description": "Updated: Teck HVC: copper strike and reported terminal effects",
-        "kind": "changed"
-      },
-      {
-        "id": "00de3821-9f7b-4b1e-bd78-777c40705b04",
-        "date": "2026-12-03",
-        "updatedAt": "2026-12-03T06:07:32.964Z",
-        "eventId": "italy-general-20261204",
-        "title": "Italy: grassroots-union general strike",
-        "state": "announced",
-        "description": "Updated: Italy: grassroots-union general strike",
-        "kind": "changed"
-      },
-      {
-        "id": "f3d80ce3-862d-4181-86b9-58ce0549b79c",
-        "date": "2026-12-03",
-        "updatedAt": "2026-12-03T06:07:32.964Z",
-        "eventId": "india-idbi-bank-solidarity-20261203",
-        "title": "India: IDBI Bank and solidarity strike",
-        "state": "announced",
-        "description": "Updated: India: IDBI Bank and solidarity strike",
-        "kind": "changed"
-      },
-      {
-        "id": "5bc0b910-8fed-46ab-9863-18a4737b078c",
-        "date": "2026-12-03",
-        "updatedAt": "2026-12-03T06:07:32.964Z",
-        "eventId": "2026-12-02-france-port-tug-crews-strike",
-        "title": "French port tug crews call a renewable 72-hour strike",
-        "state": "ongoing",
-        "description": "Updated: French port tug crews call a renewable 72-hour strike",
-        "kind": "changed"
-      },
-      {
-        "id": "f327fa52-ba8c-4022-86e3-1228e4a8eddb",
-        "date": "2026-12-03",
-        "updatedAt": "2026-12-03T06:07:32.964Z",
-        "eventId": "australia-virgin-asu-fee-action-20261203",
-        "title": "Virgin Australia customer-service staff: fee-waiver action",
-        "state": "milestone",
-        "description": "Added: Virgin Australia customer-service staff: fee-waiver action",
-        "kind": "new"
-      },
-      {
-        "id": "a0a3cfc4-8c1e-47c8-90d5-771291945e74",
-        "date": "2026-12-03",
-        "updatedAt": "2026-12-03T06:07:32.964Z",
-        "eventId": "canada-stm-constables-strike-mandate-20261202",
-        "title": "Montréal transit constables approve undated strike mandate",
-        "state": "risk",
-        "description": "Added: Montréal transit constables approve undated strike mandate",
-        "kind": "new"
-      },
-      {
-        "id": "256a47ea-7b0e-4472-8b2d-7b73a72d706d",
-        "date": "2026-12-02",
-        "updatedAt": "2026-12-02T17:59:54.439Z",
-        "eventId": "korea-rail-work-to-rule-20261120",
-        "title": "South Korea: KORAIL work-to-rule delays freight trains",
-        "state": "ongoing",
-        "description": "Updated: South Korea: KORAIL work-to-rule delays freight trains",
-        "kind": "changed"
-      },
-      {
-        "id": "1f630a2e-f3d2-4b95-96e8-09bc6e845539",
-        "date": "2026-12-02",
-        "updatedAt": "2026-12-02T17:59:54.439Z",
-        "eventId": "australia-virgin-cabin-crew-20261207",
-        "title": "Virgin Australia cabin crew: twice-daily stoppages",
-        "state": "announced",
-        "description": "Updated: Virgin Australia cabin crew: twice-daily stoppages",
-        "kind": "changed"
-      },
-      {
-        "id": "ee0f775e-e690-43a8-b6ff-9e9225682402",
-        "date": "2026-12-02",
-        "updatedAt": "2026-12-02T17:59:54.439Z",
-        "eventId": "nigeria-nlc-national-strike-risk-20261204",
-        "title": "Nigeria: nationwide strike warning after 4 December payment deadline",
-        "state": "risk",
-        "description": "Added: Nigeria: nationwide strike warning after 4 December payment deadline",
-        "kind": "new"
-      },
-      {
-        "id": "33bb4a79-f8dc-45eb-87d3-7c0b546e56cf",
-        "date": "2026-12-02",
-        "updatedAt": "2026-12-02T06:02:03.918Z",
-        "eventId": "canada-hvc-20261024",
-        "title": "Teck HVC: copper strike and reported terminal effects",
-        "state": "ongoing",
-        "description": "Updated: Teck HVC: copper strike and reported terminal effects",
-        "kind": "changed"
-      },
-      {
-        "id": "1a0257ac-498c-43c8-b932-d3b51c461424",
-        "date": "2026-12-02",
-        "updatedAt": "2026-12-02T06:02:03.918Z",
-        "eventId": "korea-rail-work-to-rule-20261120",
-        "title": "South Korea: KORAIL work-to-rule delays freight trains",
-        "state": "ongoing",
-        "description": "Updated: South Korea: KORAIL work-to-rule delays freight trains",
-        "kind": "changed"
-      },
-      {
-        "id": "44709a99-cbe2-4664-b9e6-6d79c69df8a6",
-        "date": "2026-12-02",
-        "updatedAt": "2026-12-02T06:02:03.918Z",
-        "eventId": "france-public-sector-20261201",
-        "title": "France: nationwide public-sector strike day",
-        "state": "ended",
-        "description": "Updated: France: nationwide public-sector strike day (ongoing → ended)",
-        "kind": "changed"
-      },
-      {
-        "id": "9159b17a-70b4-4e03-80a1-079b19a555a1",
-        "date": "2026-12-02",
-        "updatedAt": "2026-12-02T06:02:03.918Z",
-        "eventId": "netherlands-regional-transit-20261203",
-        "title": "Netherlands regional transport: December strike block",
-        "state": "cancelled",
-        "description": "Updated: Netherlands regional transport: December strike block (announced → cancelled)",
-        "kind": "changed"
-      },
-      {
-        "id": "06f5ab95-51d1-4f98-a60e-ab7ba4df5843",
-        "date": "2026-12-02",
-        "updatedAt": "2026-12-02T06:02:03.918Z",
-        "eventId": "netherlands-regional-transit-20261214",
-        "title": "Netherlands regional transport: second December strike block",
-        "state": "cancelled",
-        "description": "Updated: Netherlands regional transport: second December strike block (announced → cancelled)",
-        "kind": "changed"
-      },
-      {
-        "id": "aa2d8912-07fe-457a-aee3-03aa3f6d7b8c",
-        "date": "2026-12-02",
-        "updatedAt": "2026-12-02T06:02:03.918Z",
-        "eventId": "netherlands-regional-transit-20261218",
-        "title": "Netherlands regional transport: final announced December strike day",
-        "state": "cancelled",
-        "description": "Updated: Netherlands regional transport: final announced December strike day (announced → cancelled)",
-        "kind": "changed"
-      },
-      {
-        "id": "5d3ae4b2-bd4f-4104-8988-f24f679e5c51",
-        "date": "2026-12-02",
-        "updatedAt": "2026-12-02T06:02:03.918Z",
-        "eventId": "france-cgt-wages-20261201",
-        "title": "France: CGT national public- and private-sector pay action",
-        "state": "ended",
-        "description": "Updated: France: CGT national public- and private-sector pay action (ongoing → ended)",
-        "kind": "changed"
-      },
-      {
-        "id": "032b5a9a-e749-412f-8387-5b76049f7271",
-        "date": "2026-12-02",
-        "updatedAt": "2026-12-02T06:02:03.918Z",
-        "eventId": "2026-10-27-bosch-vendome-steering-strike",
-        "title": "Open-ended strike at Bosch’s Vendôme steering-column plant",
-        "state": "ongoing",
-        "description": "Updated: Open-ended strike at Bosch’s Vendôme steering-column plant",
-        "kind": "changed"
-      },
-      {
-        "id": "5c1c1c44-15ac-4c29-bed9-a7b4dbb48db9",
-        "date": "2026-12-02",
-        "updatedAt": "2026-12-02T06:02:03.918Z",
-        "eventId": "2026-12-02-italy-road-freight-industrial-action",
-        "title": "Italian general-goods trucking action from 2 December",
-        "state": "ongoing",
-        "description": "Updated: Italian general-goods trucking action from 2 December (announced → ongoing)",
-        "kind": "changed"
-      },
-      {
-        "id": "22d292f2-564d-4e88-b5ce-c95c45466f32",
-        "date": "2026-12-02",
-        "updatedAt": "2026-12-02T06:02:03.918Z",
-        "eventId": "2026-12-02-france-port-tug-crews-strike",
-        "title": "French port tug crews call a renewable 72-hour strike",
-        "state": "ongoing",
-        "description": "Updated: French port tug crews call a renewable 72-hour strike (announced → ongoing)",
-        "kind": "changed"
-      },
-      {
-        "id": "111db439-5ebe-4434-8a3c-29f72354f456",
-        "date": "2026-12-02",
-        "updatedAt": "2026-12-02T06:02:03.918Z",
-        "eventId": "argentina-ate-anac-december-2026",
-        "title": "Argentina airports: ATE-ANAC month-long action plan",
-        "state": "ongoing",
-        "description": "Updated: Argentina airports: ATE-ANAC month-long action plan",
-        "kind": "changed"
-      },
-      {
-        "id": "884b7097-a4a5-470e-ab99-66d2fed6b291",
-        "date": "2026-12-02",
-        "updatedAt": "2026-12-02T06:02:03.918Z",
-        "eventId": "italy-marelli-group-20261204",
-        "title": "Marelli Italy: two-hour group-wide strike",
-        "state": "announced",
-        "description": "Added: Marelli Italy: two-hour group-wide strike",
-        "kind": "new"
-      },
-      {
-        "id": "3a30aeaa-45f1-4b70-be2a-f37c3541a6d1",
-        "date": "2026-12-02",
-        "updatedAt": "2026-12-02T06:02:03.918Z",
-        "eventId": "australia-armaguard-20261204",
-        "title": "Australia: first national cash-transport strike",
-        "state": "announced",
-        "description": "Added: Australia: first national cash-transport strike",
-        "kind": "new"
-      },
-      {
-        "id": "f1836a34-0368-404e-afca-220873c1c1e5",
-        "date": "2026-12-02",
-        "updatedAt": "2026-12-02T06:02:03.918Z",
-        "eventId": "australia-virgin-cabin-crew-20261207",
-        "title": "Virgin Australia cabin crew: twice-daily stoppages",
-        "state": "announced",
-        "description": "Added: Virgin Australia cabin crew: twice-daily stoppages",
-        "kind": "new"
-      },
-      {
-        "id": "687b533a-63ef-4879-aff3-13aafb37a1b0",
-        "date": "2026-12-01",
-        "updatedAt": "2026-12-01T06:04:07.434Z",
-        "eventId": "vw-zwickau-20261215",
-        "title": "VW AG–IG Metall talks · Zwickau",
-        "state": "milestone",
-        "description": "Updated: VW AG–IG Metall talks · Zwickau",
-        "kind": "changed"
-      },
-      {
-        "id": "8708a7c7-69aa-4dee-8370-f835dfaa58db",
-        "date": "2026-12-01",
-        "updatedAt": "2026-12-01T06:04:07.434Z",
-        "eventId": "korea-rail-work-to-rule-20261120",
-        "title": "South Korea: KORAIL work-to-rule delays freight trains",
-        "state": "ongoing",
-        "description": "Updated: South Korea: KORAIL work-to-rule delays freight trains",
-        "kind": "changed"
-      },
-      {
-        "id": "ac679790-9d57-4e4e-b032-3feb74232102",
-        "date": "2026-12-01",
-        "updatedAt": "2026-12-01T06:04:07.434Z",
-        "eventId": "france-public-sector-20261201",
-        "title": "France: nationwide public-sector strike day",
-        "state": "ongoing",
-        "description": "Updated: France: nationwide public-sector strike day (announced → ongoing)",
-        "kind": "changed"
-      },
-      {
-        "id": "0f793beb-e25d-4215-b6b7-1c54d7307792",
-        "date": "2026-12-01",
-        "updatedAt": "2026-12-01T06:04:07.434Z",
-        "eventId": "france-cgt-wages-20261201",
-        "title": "France: CGT national public- and private-sector pay action",
-        "state": "ongoing",
-        "description": "Updated: France: CGT national public- and private-sector pay action (announced → ongoing)",
-        "kind": "changed"
-      },
-      {
-        "id": "9ffa363b-d6de-4237-b37b-ea22ab57ad35",
-        "date": "2026-12-01",
-        "updatedAt": "2026-12-01T06:04:07.434Z",
-        "eventId": "italy-marelli-venaria-20261130",
-        "title": "Marelli Venaria: one-hour strike across all three shifts",
-        "state": "ended",
-        "description": "Added: Marelli Venaria: one-hour strike across all three shifts",
-        "kind": "new"
-      },
-      {
-        "id": "bb726026-f0b8-4618-8914-58b47dad8b3c",
-        "date": "2026-12-01",
-        "updatedAt": "2026-12-01T06:04:07.434Z",
-        "eventId": "nigeria-asup-state-polytechnics-20261112",
-        "title": "Nigeria: ASUP warning strikes across state polytechnics",
-        "state": "ongoing",
-        "description": "Added: Nigeria: ASUP warning strikes across state polytechnics",
-        "kind": "new"
-      },
-      {
-        "id": "e357cf67-399a-4db0-9f34-999dfbc9f452",
-        "date": "2026-12-01",
-        "updatedAt": "2026-12-01T06:04:07.434Z",
-        "eventId": "argentina-ate-anac-december-2026",
-        "title": "Argentina airports: ATE-ANAC month-long action plan",
-        "state": "ongoing",
-        "description": "Added: Argentina airports: ATE-ANAC month-long action plan",
-        "kind": "new"
-      },
-      {
-        "id": "dcb0ef52-48b7-40c4-8c6d-0196caab8ae3",
-        "date": "2026-11-30",
-        "updatedAt": "2026-11-30T13:17:19.236Z",
-        "eventId": "canada-hvc-20261024",
-        "title": "Teck HVC: copper strike and reported terminal effects",
-        "state": "ongoing",
-        "description": "Updated: Teck HVC: copper strike and reported terminal effects",
-        "kind": "changed"
-      },
-      {
-        "id": "d5e8fd60-de07-4352-9fcc-c4dc38561ca5",
-        "date": "2026-11-30",
-        "updatedAt": "2026-11-30T13:17:19.236Z",
-        "eventId": "german-me-20261101",
-        "title": "German metal/electrical sector: warning strikes begin",
-        "state": "ended",
-        "description": "Updated: German metal/electrical sector: warning strikes begin (ongoing → ended)",
-        "kind": "changed"
-      },
-      {
-        "id": "77045255-0689-4b0e-bacf-aad09aa790f2",
-        "date": "2026-11-30",
-        "updatedAt": "2026-11-30T13:17:19.236Z",
-        "eventId": "korea-posco-overtime-ban-20261110",
-        "title": "POSCO workers ratify revised pay deal",
-        "state": "ended",
-        "description": "Updated: POSCO workers ratify revised pay deal (ongoing → ended)",
-        "kind": "changed"
-      },
-      {
-        "id": "e77ed400-2255-4c44-b2bb-074fdef23da4",
-        "date": "2026-11-30",
-        "updatedAt": "2026-11-30T13:17:19.236Z",
-        "eventId": "vw-emden-20261124",
-        "title": "VW AG–IG Metall talks · Emden",
-        "state": "milestone",
-        "description": "Updated: VW AG–IG Metall talks · Emden",
-        "kind": "changed"
-      },
-      {
-        "id": "6bd30cf4-29fd-401e-ab58-8bff79340872",
-        "date": "2026-11-30",
-        "updatedAt": "2026-11-30T13:17:19.236Z",
-        "eventId": "korea-rail-ballot-undated",
-        "title": "KORAIL: indefinite strike called from 10 December",
-        "state": "announced",
-        "description": "Updated: KORAIL: indefinite strike called from 10 December",
-        "kind": "changed"
-      },
-      {
-        "id": "1fb31c54-81c3-495b-8894-66b99145234b",
-        "date": "2026-11-30",
-        "updatedAt": "2026-11-30T13:17:19.236Z",
-        "eventId": "vw-zwickau-20261215",
-        "title": "VW AG–IG Metall talks · Zwickau",
-        "state": "milestone",
-        "description": "Updated: VW AG–IG Metall talks · Zwickau",
-        "kind": "changed"
-      },
-      {
-        "id": "9987025b-1af4-4fec-8176-562cea79d2cc",
-        "date": "2026-11-30",
-        "updatedAt": "2026-11-30T13:17:19.236Z",
-        "eventId": "korea-rail-work-to-rule-20261120",
-        "title": "South Korea: KORAIL work-to-rule delays freight trains",
-        "state": "ongoing",
-        "description": "Updated: South Korea: KORAIL work-to-rule delays freight trains",
-        "kind": "changed"
       },
       {
-        "id": "28b261d8-582c-4e69-a6a0-7d4030d148e3",
-        "date": "2026-11-30",
-        "updatedAt": "2026-11-30T13:17:19.236Z",
-        "eventId": "uk-london-underground-20261126",
-        "title": "London Underground: network-wide strike action",
-        "state": "ended",
-        "description": "Updated: London Underground: network-wide strike action (announced → ended)",
-        "kind": "changed"
+        "name": "ATE · 24-airport action from 15–31 December",
+        "url": "https://ate.org.ar/261208-paro-aeropuertos/",
+        "published": "2026-12-09",
+        "region": "South America",
+        "priority": "Regional / nationwide"
       },
       {
-        "id": "f5312a95-5b7b-41db-86c4-101d556b3633",
-        "date": "2026-11-30",
-        "updatedAt": "2026-11-30T13:17:19.236Z",
-        "eventId": "italy-transport-sector-20261204",
-        "title": "Italy: nationwide transport-sector strike",
-        "state": "announced",
-        "description": "Updated: Italy: nationwide transport-sector strike",
-        "kind": "changed"
+        "name": "Transport Workers’ Union · Border Express NSW strike notice",
+        "url": "https://www.twu.com.au/wp-content/uploads/2026/12/BEX-NSW-Strike.pdf",
+        "published": "2026-12-07",
+        "region": "Australia / Oceania",
+        "priority": "Regional / nationwide"
       },
       {
-        "id": "bf5eada9-c6ea-4935-93d8-5c800a4f02ab",
-        "date": "2026-11-30",
-        "updatedAt": "2026-11-30T13:17:19.236Z",
-        "eventId": "france-public-sector-20261201",
-        "title": "France: nationwide public-sector strike day",
-        "state": "announced",
-        "description": "Updated: France: nationwide public-sector strike day",
-        "kind": "changed"
+        "name": "Actu Cameroun · road-transport strike notice and government talks",
+        "url": "https://actucameroun.com/2026/12/07/preavis-de-greve-dans-le-transport-routier-ngalle-bibehe-convoque-les-syndicats-a-une-concertation/",
+        "published": "2026-12-07",
+        "region": "Africa",
+        "priority": "Regional / nationwide"
       }
     ]
   }
