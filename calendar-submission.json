@@ -1,9 +1,9 @@
 {
-  "expectedRevision": 49,
+  "expectedRevision": 50,
   "snapshot": {
-    "asOf": "2026-12-09",
-    "rangeStart": "2026-12-09",
-    "rangeEnd": "2027-03-08",
+    "asOf": "2026-12-10",
+    "rangeStart": "2026-12-10",
+    "rangeEnd": "2027-03-09",
     "events": [
       {
         "id": "nigeria-apmt-apapa-dockworkers-20261202",
@@ -3186,7 +3186,7 @@
         "relevance": "logistics",
         "scope": "national-sector",
         "state": "postponed",
-        "lastChecked": "2026-12-09",
+        "lastChecked": "2026-12-10",
         "date": "2026-12-10",
         "country": "South Korea",
         "title": "KORAIL: 10 December strike put on hold after tentative agreement",
@@ -3261,6 +3261,11 @@
             "name": "MoneyToday · union suspends walkout and planned rallies after tentative agreement",
             "url": "https://www.mt.co.kr/amp/estate/2026/12/10/2026120923584218511",
             "published": "2026-12-09"
+          },
+          {
+            "name": "Yonhap · KORAIL strike postponed and normal service expected",
+            "url": "https://m-en.yna.co.kr/view/AEN20261210000300315?section=national%2Fnational",
+            "published": "2026-12-10"
           }
         ],
         "screening": {
@@ -3352,6 +3357,14 @@
               "https://www.yna.co.kr/view/AKR20261209187900063?section=industry%2Fall",
               "https://www.mt.co.kr/amp/estate/2026/12/10/2026120923584218511"
             ]
+          },
+          {
+            "checked": "2026-12-10",
+            "status": "10 December strike postponed; normal service expected",
+            "summary": "KORAIL and the Korean Railway Workers’ Union confirmed the planned 09:00 KST strike was postponed after a tentative agreement. Regional strike rallies were cancelled and normal train operations were expected.",
+            "sources": [
+              "https://m-en.yna.co.kr/view/AEN20261210000300315?section=national%2Fnational"
+            ]
           }
         ]
       },
@@ -3407,23 +3420,38 @@
         "relevance": "logistics",
         "scope": "logistics",
         "state": "milestone",
-        "status": "Contract expiry · no strike called",
-        "label": "Milestone · rail bargaining",
-        "summary": "CN's bargaining update identifies 31 December as the expiry of the TCRC collective agreement.",
+        "status": "Federal conciliation requested; agreement expires 31 December and no strike is called",
+        "label": "Milestone · federal conciliation requested",
+        "summary": "TCRC filed a notice of dispute on 8 December and requested federal conciliators after CN bargaining stalled over fatigue and rest provisions. The agreement expires on 31 December. This is a bargaining milestone, not a strike call, and no stoppage date or notice has been announced.",
         "impact": "Potential automotive rail-freight exposure. Contract expiry is not an automatic strike deadline; no affected VW route or shipment is established.",
         "sources": [
           {
             "name": "CN · bargaining update",
             "url": "https://www.cn.ca/en/media/cn-and-tcrc-bargaining-updates-/",
             "published": "2026-09-18"
+          },
+          {
+            "name": "Teamsters Canada · federal conciliation requested in CN talks",
+            "url": "https://teamsters.ca/blog/2026/12/09/teamsters-request-federal-conciliation-in-talks-with-cn/",
+            "published": "2026-12-09"
           }
         ],
-        "lastChecked": "2026-12-08",
+        "lastChecked": "2026-12-10",
         "screening": {
           "decision": "watch",
           "reason": "A ballot, negotiation milestone or threat is not confirmed stoppage.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-10",
+            "status": "Federal conciliation requested; agreement expires 31 December and no strike is called",
+            "summary": "TCRC filed a notice of dispute on 8 December and requested federal conciliators after CN bargaining stalled over fatigue and rest provisions. The agreement expires on 31 December. This is a bargaining milestone, not a strike call, and no stoppage date or notice has been announced.",
+            "sources": [
+              "https://teamsters.ca/blog/2026/12/09/teamsters-request-federal-conciliation-in-talks-with-cn/"
+            ]
+          }
+        ]
       },
       {
         "id": "vw-peace-20261231",
@@ -6951,7 +6979,7 @@
             "published": "2026-10-07"
           }
         ],
-        "lastChecked": "2026-12-08",
+        "lastChecked": "2026-12-10",
         "screening": {
           "decision": "internal",
           "reason": "Dated transport-sector strike notice within the planning window.",
@@ -7167,10 +7195,81 @@
             "published": "2026-12-07"
           }
         ],
-        "lastChecked": "2026-12-09",
+        "lastChecked": "2026-12-10",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated freight-carrier stoppage in New South Wales.",
+          "exposureVerified": false
+        }
+      },
+      {
+        "id": "france-air-france-transavia-crews-20261217",
+        "title": "Air France and Transavia: Christmas-period crew strike call",
+        "company": "Air France · Transavia France · SNPL · SPAF · UNAC · UNSA PNC/SNPNC-FO",
+        "site": "Air France and Transavia France networks",
+        "country": "France",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "airline sector",
+        "state": "announced",
+        "date": "2026-12-17",
+        "endDate": "2026-12-26",
+        "status": "Pilots and Air France cabin crew called to strike from 17–26 December",
+        "label": "Announced · airline crews over Christmas period",
+        "summary": "Pilot unions SNPL and SPAF called Air France and Transavia France pilots to strike from 00:00 on 17 December through 23:59 on 26 December. UNAC Air France and UNSA PNC/SNPNC-FO also called Air France cabin crew. The dispute concerns proposed taxation of end-of-career payments. No airline cancellation schedule or confirmed participation rate has been published.",
+        "impact": "Potential Air France and Transavia cancellations or delays during the Christmas travel period. This overlaps with the separate ADP airport-staff notices for 17–20 December; impacts must not be double-counted.",
+        "sources": [
+          {
+            "name": "SPAF · Air France and Transavia pilot strike call",
+            "url": "https://syndicatspaf.com/wp-content/uploads/2026/12/Preavis-de-greve-du-SPAF-%E2%80%93-Defendons-nos-indemnites-de-fin-de-carriere-Mobilisation-du-17-au-26-decembre-2026_compressed.pdf",
+            "published": "2026-12-08"
+          },
+          {
+            "name": "UNSA PNC · Air France cabin-crew strike notice",
+            "url": "https://www.unsa-pnc.com/fiscalisation-des-ics-appel-a-la-greve-du-17-au-26-decembre",
+            "published": "2026-12-08"
+          }
+        ],
+        "lastChecked": "2026-12-10",
+        "screening": {
+          "decision": "internal",
+          "reason": "Dated airline-sector strike call by multiple pilot and cabin-crew unions; participation and flight impact remain unconfirmed.",
+          "exposureVerified": false
+        }
+      },
+      {
+        "id": "italy-italo-national-rail-20261216",
+        "title": "Italy: nationwide Italo rail strikes",
+        "company": "Italo NTV · UILT-UIL · FILT-CGIL · FIT-CISL · UGL Ferrovieri · FAST-Confsal",
+        "site": "Italo high-speed rail network",
+        "country": "Italy",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "national rail sector",
+        "state": "announced",
+        "date": "2026-12-16",
+        "endDate": "2026-12-17",
+        "status": "Overlapping nationwide Italo actions called for 16 December",
+        "label": "Announced · national high-speed rail",
+        "summary": "UILT-UIL called Italo operating crews to strike from 03:00 on 16 December until 02:00 on 17 December. FILT-CGIL, FIT-CISL, UGL Ferrovieri and FAST-Confsal called overlapping action from 09:01 to 16:59 on 16 December. The calls concern Italo staff only; Trenitalia and Trenord are not included.",
+        "impact": "Potential cancellations and timetable disruption on Italo’s national high-speed network. Guaranteed-train details were not yet published at the check.",
+        "sources": [
+          {
+            "name": "FILT-CGIL · Italo strike declaration",
+            "url": "https://www.filtcgil.it/images/Italo_Dichiarazione_Sciopero.pdf",
+            "published": "2026-11-22"
+          },
+          {
+            "name": "FILT-CGIL · Italo strike notice",
+            "url": "https://www.filtcgil.it/notizie/2771-16-12-sciopero-italo.html"
+          }
+        ],
+        "lastChecked": "2026-12-10",
+        "screening": {
+          "decision": "internal",
+          "reason": "Dated nationwide rail-sector strike calls within the planning window.",
           "exposureVerified": false
         }
       }
@@ -7776,8 +7875,8 @@
     "coverage": [
       {
         "region": "Europe",
-        "checkedAt": "2026-12-09",
-        "note": "Rechecked VW/IG Metall, suppliers, national confederations and transport/port sources. No new VW or supplier strike call; Volkswagen talks remain scheduled for 15 December and the peace obligation still ends 31 December.",
+        "checkedAt": "2026-12-10",
+        "note": "Rechecked VW/IG Metall, suppliers, national confederations and transport sources. Added Air France/Transavia crew calls for 17–26 December and nationwide Italo rail action on 16 December. No new Volkswagen or supplier strike call was verified; VW talks remain scheduled for 15 December.",
         "sources": [
           {
             "name": "Transport for London · planned Underground strike dates",
@@ -7856,8 +7955,8 @@
       },
       {
         "region": "North America",
-        "checkedAt": "2026-12-09",
-        "note": "Rechecked automotive, national-sector, rail, port and aviation sources. No new confirmed strike call or settlement; no major US port cargo or rail strike is active.",
+        "checkedAt": "2026-12-10",
+        "note": "Rechecked automotive, national-sector, rail, port and aviation sources. TCRC requested federal conciliation in CN talks, but no strike has been called. No major US port or rail stoppage is active.",
         "sources": [
           {
             "name": "United Steelworkers Canada · Highland Valley workers rally",
@@ -7911,8 +8010,8 @@
       },
       {
         "region": "South America",
-        "checkedAt": "2026-12-09",
-        "note": "Rechecked national, transport, port and automotive sources. ATE formally dated partial operational and full administrative action at 24 Argentine airports for 15–31 December; Argentina’s 21 December CGT stoppage remains announced.",
+        "checkedAt": "2026-12-10",
+        "note": "Rechecked national, transport, port and automotive sources. Argentina’s 15–31 December ANAC airport action and 21 December CGT stoppage remain announced; no new cancellation or settlement was verified.",
         "sources": [
           {
             "name": "Infobae · interview with CGT co-leader Cristian Jerónimo",
@@ -7991,8 +8090,8 @@
       },
       {
         "region": "Asia",
-        "checkedAt": "2026-12-09",
-        "note": "Rechecked national, rail, transport and automotive sources. KORAIL’s 10 December walkout remains postponed after the tentative agreement; no new major call was verified elsewhere.",
+        "checkedAt": "2026-12-10",
+        "note": "Rechecked national, rail, transport and automotive sources. KORAIL confirmed the 10 December strike was postponed after a tentative agreement and normal service was expected. No new major call was verified elsewhere.",
         "sources": [
           {
             "name": "Yonhap · rail union and operator",
@@ -8073,8 +8172,8 @@
       },
       {
         "region": "Africa",
-        "checkedAt": "2026-12-09",
-        "note": "Rechecked national, industrial, freight and port sources. Cameroon’s undated road-transport strike notice moved to the watchlist ahead of 10 December government talks; no confirmed nationwide stoppage date was published.",
+        "checkedAt": "2026-12-10",
+        "note": "Rechecked national, industrial, freight and port sources. Cameroon’s road-transport notice remains undated ahead of 10 December talks. The apparently current APM Apapa article remains excluded as a recirculated historical report; no corroborated new terminal strike was verified.",
         "sources": [
           {
             "name": "The Guardian Nigeria · Joint National Public Service Negotiating Council",
@@ -8115,8 +8214,8 @@
       },
       {
         "region": "Australia / Oceania",
-        "checkedAt": "2026-12-09",
-        "note": "Rechecked national, aviation, transport and industrial sources. A 24-hour Border Express freight stoppage began in New South Wales on 10 December local time; QantasLink A220 work bans remain called from 11 December without a walkout.",
+        "checkedAt": "2026-12-10",
+        "note": "Rechecked national, aviation, transport and industrial sources. The Border Express NSW 24-hour stoppage is underway until 23:59 local on 10 December; QantasLink A220 work bans remain called from 11 December without a walkout.",
         "sources": [
           {
             "name": "ARTC · Fair Work Commission decision",
@@ -8171,8 +8270,8 @@
         ]
       }
     ],
-    "coverageNote": "Evening six-region review on 9 December: added the Border Express NSW 24-hour freight stoppage, updated Argentina’s ANAC airport action with the formal 15–31 December plan across 24 airports, and added Cameroon’s undated road-transport notice to the watchlist. No new VW or supplier strike call was verified.",
-    "refreshStatus": "Full six-region evening review completed on 2026-12-09.",
+    "coverageNote": "Morning six-region review on 10 December: added Air France/Transavia crew strike calls for 17–26 December and nationwide Italo rail action on 16 December; updated CN bargaining to federal conciliation without a strike call; confirmed KORAIL normal service after postponement. No new VW or supplier strike call was verified.",
+    "refreshStatus": "Full six-region morning review completed on 2026-12-10.",
     "dailyTime": "07:00 Europe/Prague",
     "sourceRegistry": [
       {
@@ -9959,6 +10058,41 @@
         "url": "https://actucameroun.com/2026/12/07/preavis-de-greve-dans-le-transport-routier-ngalle-bibehe-convoque-les-syndicats-a-une-concertation/",
         "published": "2026-12-07",
         "region": "Africa",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Yonhap · KORAIL strike postponed and normal service expected",
+        "url": "https://m-en.yna.co.kr/view/AEN20261210000300315?section=national%2Fnational",
+        "published": "2026-12-10",
+        "region": "Asia",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Teamsters Canada · federal conciliation requested in CN talks",
+        "url": "https://teamsters.ca/blog/2026/12/09/teamsters-request-federal-conciliation-in-talks-with-cn/",
+        "published": "2026-12-09",
+        "region": "North America",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "SPAF · Air France and Transavia pilot strike call",
+        "url": "https://syndicatspaf.com/wp-content/uploads/2026/12/Preavis-de-greve-du-SPAF-%E2%80%93-Defendons-nos-indemnites-de-fin-de-carriere-Mobilisation-du-17-au-26-decembre-2026_compressed.pdf",
+        "published": "2026-12-08",
+        "region": "Europe",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "UNSA PNC · Air France cabin-crew strike notice",
+        "url": "https://www.unsa-pnc.com/fiscalisation-des-ics-appel-a-la-greve-du-17-au-26-decembre",
+        "published": "2026-12-08",
+        "region": "Europe",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "FILT-CGIL · nationwide Italo strike declaration",
+        "url": "https://www.filtcgil.it/images/Italo_Dichiarazione_Sciopero.pdf",
+        "published": "2026-11-22",
+        "region": "Europe",
         "priority": "Regional / nationwide"
       }
     ]
