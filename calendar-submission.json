@@ -1,5 +1,5 @@
 {
-  "expectedRevision": 50,
+  "expectedRevision": 51,
   "snapshot": {
     "asOf": "2026-12-10",
     "rangeStart": "2026-12-10",
@@ -6193,24 +6193,39 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "national rail operator",
-        "state": "announced",
-        "status": "Two partial stoppage windows on 8 December",
-        "label": "Announced · passenger rail",
-        "summary": "SEMAF called Ouigo drivers to partial strikes on 8 December from 06:00–12:00 and 18:00–23:59.",
-        "impact": "Passenger-rail cancellations or timetable changes are possible. No freight or Volkswagen production impact is established.",
+        "state": "cancelled",
+        "status": "Cancelled on 5 November after agreement",
+        "label": "Cancelled · agreement reached",
+        "summary": "SEMAF and Ouigo signed an agreement on 5 November resolving the dispute and cancelling the remaining stoppages scheduled for 6 and 9 November and 4 and 8 December. The 8 December partial strikes therefore did not take place.",
+        "impact": "Normal scheduled Ouigo service was expected on 8 December. No freight or Volkswagen production impact was established.",
         "sources": [
           {
             "name": "Europa Press · Ouigo strike dates",
             "url": "https://www.europapress.es/economia/transportes-00343/noticia-maquinistas-convocan-seis-dias-paros-ouigo-puentes-octubre-noviembre-diciembre-20261008133736.html",
             "published": "2026-10-08"
+          },
+          {
+            "name": "SEMAF · Ouigo agreement cancels remaining strike dates",
+            "url": "https://www.semaf.org/informaciones/ouigo-firma-todas-reivindicaciones/",
+            "published": "2026-11-05"
           }
         ],
-        "lastChecked": "2026-12-08",
+        "lastChecked": "2026-12-10",
         "screening": {
-          "decision": "excluded",
-          "reason": "Retained source-list entry; no manufacturing, automotive supplier or freight interruption is established in the saved evidence.",
+          "decision": "closed",
+          "reason": "The scheduled 8 December action was cancelled by the union after an agreement on 5 November.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-10",
+            "status": "December action confirmed cancelled",
+            "summary": "The union’s 5 November agreement notice explicitly cancelled the 4 and 8 December stoppages along with the remaining November dates.",
+            "sources": [
+              "https://www.semaf.org/informaciones/ouigo-firma-todas-reivindicaciones/"
+            ]
+          }
+        ]
       },
       {
         "id": "australia-border-express-nsw-20261210",
@@ -6224,11 +6239,11 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "freight carrier",
-        "state": "ongoing",
-        "status": "24-hour protected stoppage underway in New South Wales",
-        "label": "Ongoing · 24-hour freight stoppage",
-        "summary": "TWU members at Border Express in New South Wales began a 24-hour protected stoppage at 00:00 local time on 10 December, scheduled to end at 23:59. The dispute concerns pay, job security, future-of-work provisions and the proposed agreement expiry.",
-        "impact": "Potential one-day disruption to Border Express freight handling and deliveries in New South Wales. No Volkswagen-specific shipment impact is confirmed.",
+        "state": "ended",
+        "status": "Scheduled 24-hour stoppage ended at 23:59 local on 10 December",
+        "label": "Ended · scheduled 24-hour freight stoppage",
+        "summary": "TWU members at Border Express in New South Wales held a 24-hour protected stoppage from 00:00 to 23:59 local time on 10 December. The published action window has ended; no settlement or further dated stoppage was verified in the evening review.",
+        "impact": "The recorded one-day disruption window has ended. Residual freight recovery delays are possible, but no Volkswagen-specific shipment impact is confirmed.",
         "sources": [
           {
             "name": "Transport Workers’ Union · Border Express NSW strike notice",
@@ -6238,10 +6253,20 @@
         ],
         "lastChecked": "2026-12-10",
         "screening": {
-          "decision": "internal",
-          "reason": "Confirmed dated freight-carrier stoppage in New South Wales.",
+          "decision": "closed",
+          "reason": "The confirmed 24-hour freight stoppage reached its scheduled end.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-10",
+            "status": "Scheduled action window ended",
+            "summary": "The union notice set the protected stoppage from 00:00 through 23:59 local time on 10 December; that published window is complete. No further dated action or settlement was verified.",
+            "sources": [
+              "https://www.twu.com.au/wp-content/uploads/2026/12/BEX-NSW-Strike.pdf"
+            ]
+          }
+        ]
       },
       {
         "id": "france-tgv-sud-est-asct-20261210",
@@ -7922,13 +7947,8 @@
       {
         "region": "Europe",
         "checkedAt": "2026-12-10",
-        "note": "Rechecked VW/IG Metall, suppliers, national confederations and transport sources. Added the indefinite Magna Seating Vigo strike from 10 December; reports identify a small Volkswagen project but do not quantify VW exposure, while the primary live contract is reported as Stellantis Vigo. Air France/Transavia and Italo calls remain scheduled; VW talks remain scheduled for 15 December.",
+        "note": "Rechecked VW/IG Metall, suppliers, national confederations and transport sources. Corrected the Ouigo 8 December entry to cancelled after SEMAF’s 5 November agreement; the indefinite Magna Seating Vigo strike remains recorded, with only small and unquantified Volkswagen exposure reported. No new VW strike call was verified.",
         "sources": [
-          {
-            "name": "CGT State · 1 December mobilisation",
-            "url": "https://etat.cgt.fr/actualites/1er-decembre-en-greve-et-en-manifestations-partout-en-france/",
-            "published": "2026-11-30"
-          },
           {
             "name": "CGT · 1 December public/private strike call",
             "url": "https://www.cgt.fr/actualites/france/interprofessionnel/mobilisation/le-1er-decembre-en-greve-et-en-manifestation-pour-nos-salaires",
@@ -7998,6 +8018,11 @@
             "name": "Atlántico · strike date and reported small Volkswagen project",
             "url": "https://www.atlantico.net/economia/convocada-huelga-indefinida-magna-seating-vigo_1_20261209-4524863.html",
             "published": "2026-12-09"
+          },
+          {
+            "name": "SEMAF · Ouigo agreement cancels remaining strike dates",
+            "url": "https://www.semaf.org/informaciones/ouigo-firma-todas-reivindicaciones/",
+            "published": "2026-11-05"
           }
         ]
       },
@@ -8263,7 +8288,7 @@
       {
         "region": "Australia / Oceania",
         "checkedAt": "2026-12-10",
-        "note": "Rechecked national, aviation, transport and industrial sources. The Border Express NSW 24-hour stoppage is underway until 23:59 local on 10 December; QantasLink A220 work bans remain called from 11 December without a walkout.",
+        "note": "Rechecked national, aviation, transport and industrial sources. The Border Express NSW 24-hour stoppage reached its scheduled end at 23:59 local on 10 December; no further dated action or settlement was verified. QantasLink A220 work bans remain called from 11 December without a walkout.",
         "sources": [
           {
             "name": "ARTC · Fair Work Commission decision",
@@ -8314,13 +8339,18 @@
             "name": "Transport Workers’ Union · QantasLink pilot action from 11 December",
             "url": "https://www.twu.com.au/press/all-qantas-group-pilot-unions-to-take-action-as-joyce-era-tactics-at-airline-remain/",
             "published": "2026-12-08"
+          },
+          {
+            "name": "Transport Workers’ Union · Border Express NSW strike notice",
+            "url": "https://www.twu.com.au/wp-content/uploads/2026/12/BEX-NSW-Strike.pdf",
+            "published": "2026-12-07"
           }
         ]
       }
     ],
-    "coverageNote": "Midday six-region follow-up on 10 December: added the indefinite Magna Seating Vigo supplier strike, with small reported Volkswagen projects but no verified VW production interruption. The morning review’s Air France/Transavia and Italo additions, CN conciliation update, and KORAIL postponement remain current.",
-    "refreshStatus": "Full six-region review refreshed on 2026-12-10; material supplier update added at midday.",
-    "dailyTime": "13:00 Europe/Prague",
+    "coverageNote": "Evening six-region review on 10 December: corrected the cancelled Ouigo 8 December action and closed the completed Border Express NSW 24-hour stoppage. Magna Seating Vigo remains the only new material supplier action identified today; no additional VW strike call or major general-strike change was verified.",
+    "refreshStatus": "Full six-region evening review completed on 2026-12-10; two transport records corrected or closed.",
+    "dailyTime": "19:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -10156,6 +10186,13 @@
         "published": "2026-12-09",
         "region": "Europe",
         "priority": "Volkswagen Group / supplier"
+      },
+      {
+        "name": "SEMAF · Ouigo agreement cancels remaining strike dates",
+        "url": "https://www.semaf.org/informaciones/ouigo-firma-todas-reivindicaciones/",
+        "published": "2026-11-05",
+        "region": "Europe",
+        "priority": "Regional / nationwide"
       }
     ]
   }
