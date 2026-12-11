@@ -29,9 +29,9 @@ The date timeline starts in **All dates** mode. Drag the slider, step a day, or 
 
 ## Supplier Atlas
 
-Supplier workspace: https://kaptinodium.github.io/automobilewatch/suppliers/
+The **Supplier Atlas** header link opens the [standalone supplier workspace](https://kaptinodium.github.io/supplier-atlas/).
 
-The Suppliers link opens a private shared supplier-map interface inside this GitHub Pages site. CSV/TSV import and Excel paste preserve supplier names and DUNS strings; city/country matching uses the bundled GeoNames gazetteer, with coordinate review, map filters, CSV export, and explicit shared saves. City matches are approximate, not verified factory positions.
+The [legacy supplier workspace](https://kaptinodium.github.io/automobilewatch/suppliers/) remains available in the footer. Its CSV/TSV import and Excel paste preserve supplier names and DUNS strings. City and country matching uses the bundled GeoNames gazetteer, with coordinate review, map filters, CSV export and explicit shared saves. City matches are approximate.
 
 **Owner password setup remains:** the Supabase project and supplier schema are provisioned, the owner Auth account has active owner membership, and this revision includes the project URL and browser-safe publishable key. Public sign-ups and anonymous sign-ins are disabled. Live database access, role, revocation, and revision-conflict checks passed; the owner still needs to choose a password using the private setup link, then verify normal sign-in and saving through the hosted page. Initial access is for the owner only; additional collaborators can be added later. See [account setup](suppliers/setup/README.md) for the remaining steps. No supplier records, passwords, administrator credentials, private setup links, or private keys belong in this public repository.
 

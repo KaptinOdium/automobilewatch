@@ -41,8 +41,6 @@
   }
   function updateTimelinePlayback(){
     const playing=!!timelineTimer;
-    if($('timeline-play-icon'))$('timeline-play-icon').textContent=playing?'Ⅱ':'▶';
-    if($('timeline-play-label'))$('timeline-play-label').textContent=playing?'Pause':'Play';
     if($('timeline-play')){$('timeline-play').setAttribute('aria-label',playing?'Pause timeline playback':'Play timeline day by day');$('timeline-play').setAttribute('aria-pressed',String(playing));}
     if($('timeline'))$('timeline').classList.toggle('is-playing',playing);
   }
@@ -68,11 +66,15 @@
     if($('timeline-next'))$('timeline-next').disabled=index>=length;
     $('timeline-play').disabled=length===0;
     const active=selected.filter(isActive),strikes=active.filter(e=>e.category==='strike').length,other=active.filter(e=>e.category==='milestone'||e.category==='risk').length,inactive=selected.length-active.length;
-    $('timeline-summary').textContent=strikes+' strike '+(strikes===1?'call':'calls')+' · '+other+' milestones / risks'+(inactive?' · '+inactive+' inactive / unverified':'')+(timelineDay?' on this date':' across the planning window');
+    $('timeline-summary').textContent=strikes+' strike '+(strikes===1?'call':'calls')+' · '+other+' milestones / risks'+(inactive?' · '+inactive+' inactive / unverified':'');
     $('timeline-note').textContent='Published dates and known ranges only. Unknown end dates are not extended; reported ongoing strikes also appear today. Undated watch items stay separate.';
     const ticks=new Map();
     events.filter(e=>visibleWindow(e)&&matches(e)&&e.date>=data.rangeStart&&e.date<=data.rangeEnd).forEach(e=>{if(!ticks.has(e.date))ticks.set(e.date,[]);ticks.get(e.date).push(e);});
-    $('timeline-ticks').innerHTML=[...ticks].sort((a,b)=>a[0].localeCompare(b[0])).map(([day,list])=>{const position=length?timelineIndex(day)/length*100:0,kind=markerKind(list);return '<span class="timeline-tick '+kind+'" style="--tick-position:'+position+'%;left:'+position+'%" title="'+esc(fmt(day)+': '+list.length+' dated '+(list.length===1?'entry':'entries')+' starts')+'"></span>';}).join('');
+    $('timeline-ticks').innerHTML=[...ticks].sort((a,b)=>a[0].localeCompare(b[0])).map(([day,list])=>{
+      const position=length?timelineIndex(day)/length*100:0;
+      const height=Math.min(17,4+list.length*3);
+      return '<span class="timeline-tick '+markerKind(list)+'" style="height:'+height+'px;left:'+position+'%"></span>';
+    }).join('');
     updateTimelinePlayback();
   }
   if($('timeline-date')){
@@ -166,24 +168,61 @@
     const width=Math.max(110,Math.min(1000,bounds[2])),height=width*.45;
     return [Math.max(0,Math.min(1000-width,bounds[0])),Math.max(0,Math.min(450-height,bounds[1])),width,height];
   }
+  // Keep markers legible at different zoom levels and separate close neighbours.
+  // A line connects displaced markers to their original country coordinates.
+  function positionMarkers(svg){
+    const units=Math.min(svg.clientWidth/camera[2],svg.clientHeight/camera[3])||1;
+    const size=svg.clientWidth<540 ? .83 : 1;
+    const scale=size/units, gap=25*scale;
+    const points=[];
+    $('map-markers').querySelectorAll('[data-map-country]').forEach(marker=>{
+      const x=+marker.dataset.x,y=+marker.dataset.y;
+      const inView=x>=camera[0]&&x<=camera[0]+camera[2]&&y>=camera[1]&&y<=camera[1]+camera[3];
+      marker.setAttribute('tabindex',inView?'0':'-1');
+      marker.style.display=inView?'':'none';
+      if(inView){
+        marker.removeAttribute('aria-hidden');
+        points.push({marker,x,y});
+      }else marker.setAttribute('aria-hidden','true');
+    });
+    for(let pass=0;pass<12;pass++){
+      let overlaps=false;
+      for(let i=0;i<points.length;i++){
+        for(let j=0;j<i;j++){
+          const a=points[i],b=points[j];
+          const x=a.x-b.x,y=a.y-b.y,distance=Math.hypot(x,y);
+          if(distance>=gap-.01)continue;
+          overlaps=true;
+          const push=(gap-distance)/2;
+          const dx=distance?x/distance*push:push,dy=distance?y/distance*push:0;
+          a.x+=dx;a.y+=dy;b.x-=dx;b.y-=dy;
+        }
+      }
+      if(!overlaps)break;
+    }
+    for(const {marker,x,y} of points){
+      marker.setAttribute('transform','translate('+x+' '+y+') scale('+scale+')');
+      const line=marker.querySelector('.map-line');
+      line.setAttribute('x2',(+marker.dataset.x-x)/scale);
+      line.setAttribute('y2',(+marker.dataset.y-y)/scale);
+    }
+    return points.length;
+  }
+  if(typeof ResizeObserver!=='undefined'){
+    new ResizeObserver(()=>positionMarkers($('world-map'))).observe($('world-map'));
+  }
   function updateMapCamera(announce=false){
-    const svg=$('world-map'),scale=camera[2]/1000;
+    const svg=$('world-map');
     svg.setAttribute('viewBox',camera.map(n=>n.toFixed(3)).join(' '));
     svg.classList.toggle('is-zoomed',camera[2]<999);
-    let visible=0;
-    $('map-markers').querySelectorAll('[data-map-country]').forEach(marker=>{
-      const x=+marker.dataset.x,y=+marker.dataset.y,inView=x>=camera[0]&&x<=camera[0]+camera[2]&&y>=camera[1]&&y<=camera[1]+camera[3];
-      marker.setAttribute('transform','translate('+x+' '+y+') scale('+scale+')');
-      marker.setAttribute('tabindex',inView?'0':'-1');
-      if(inView){marker.removeAttribute('aria-hidden');visible++;}else marker.setAttribute('aria-hidden','true');
-    });
+    const visible=positionMarkers(svg);
     ['world','europe'].forEach(mode=>{$('map-'+mode).classList.toggle('active',mapExtent===mode);$('map-'+mode).setAttribute('aria-pressed',String(mapExtent===mode));});
     if($('map-zoom-level'))$('map-zoom-level').textContent=(1000/camera[2]).toFixed(1)+'×';
     if($('map-zoom-in'))$('map-zoom-in').disabled=camera[2]<=110.1;
     if($('map-zoom-out'))$('map-zoom-out').disabled=camera[2]>=999.9;
     if(announce){
       const total=$('map-markers').children.length,count=[...mapGroups.values()].reduce((n,list)=>n+list.length,0);
-      const label=mapExtent==='world'?total+' mapped '+(total===1?'country':'countries'):(mapExtent==='europe'?'Europe view':mapExtent==='country'?$('country').value:'Map view')+' · '+visible+' of '+total+' mapped countries';
+      const label=(mapExtent==='world'?total:visible+' of '+total)+' '+(total===1?'country':'countries');
       $('map-summary').textContent=label+' · '+count+' dated '+(count===1?'entry':'entries');
       const unmapped=[...mapGroups].reduce((n,[country,list])=>{const point=lookupCountry(country);return n+(!point||!Number.isFinite(point.lon)||!Number.isFinite(point.lat)?list.length:0);},0);
       let note='';
@@ -231,30 +270,44 @@
     const groups=[...new Set(list.map(e=>e.company).filter(Boolean))];
     const counts=[strikes+' strike '+(strikes===1?'call':'calls'),risks?risks+' risk '+(risks===1?'window':'windows'):'',milestones?milestones+' '+(milestones===1?'milestone':'milestones'):''].filter(Boolean);
     tip.innerHTML='<span class="map-tooltip-eyebrow">COUNTRY PREVIEW</span><strong class="map-tooltip-title">'+esc(marker.dataset.mapCountry)+'</strong><div class="map-tooltip-counts">'+counts.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div><p class="map-tooltip-date">'+(ongoing?'<span class="map-tooltip-live">'+ongoing+' reported ongoing</span>':'')+(next?'<span>Next strike call · '+esc(fmt(next.date))+'</span>':!ongoing?'<span>No upcoming strike call in this selection</span>':'')+'</p><p class="map-tooltip-sectors"><span>Affected groups</span>'+esc(groups.slice(0,2).join(' · ')||'See source brief')+(groups.length>2?' <small>+'+(groups.length-2)+' more</small>':'')+'</p><span class="map-tooltip-hint">Select dot to zoom and explore · Country-level location</span>';
-    tip.hidden=false;marker.setAttribute('aria-describedby','map-tooltip');
-    const viewport=tip.parentElement.getBoundingClientRect(),anchor=marker.getBoundingClientRect(),width=tip.offsetWidth,height=tip.offsetHeight;
-    let left=anchor.left-viewport.left+anchor.width/2-width/2,top=anchor.top-viewport.top-height-12;
-    if(top<8)top=anchor.bottom-viewport.top+12;
+    tip.hidden=false;tip.style.maxHeight='';
+    marker.setAttribute('aria-describedby','map-tooltip');
+    const viewport=tip.parentElement.getBoundingClientRect(),anchor=marker.getBoundingClientRect();
+    const width=tip.offsetWidth,height=tip.offsetHeight;
+    const leftSpace=anchor.left-viewport.left-12,rightSpace=viewport.right-anchor.right-12;
+    const above=anchor.top-viewport.top-12,below=viewport.bottom-anchor.bottom-12;
+    let left=anchor.left-viewport.left+(anchor.width-width)/2,top;
+    if(Math.max(leftSpace,rightSpace)>=width+8){
+      left=rightSpace>leftSpace?viewport.width-rightSpace:leftSpace-width;
+      top=anchor.top-viewport.top+(anchor.height-height)/2;
+    }else{
+      tip.style.maxHeight=Math.max(0,Math.max(above,below)-8)+'px';
+      top=above>below?above-tip.offsetHeight:viewport.height-below;
+    }
     tip.style.left=Math.max(8,Math.min(viewport.width-width-8,left))+'px';
-    tip.style.top=Math.max(8,Math.min(viewport.height-height-8,top))+'px';
+    tip.style.top=Math.max(8,Math.min(viewport.height-tip.offsetHeight-8,top))+'px';
   }
   function renderMap(selected){
     hideMapTooltip();
     const chosen=$('country').value, groups=new Map();
     selected.forEach(e=>{if(!groups.has(e.country))groups.set(e.country,[]);groups.get(e.country).push(e);});
     mapGroups=groups;
-    const bounds=camera;
     const geometryWithEvents=new Set(),chosenGeometry=lookupCountry(chosen);
     const markers=[...groups].sort((a,b)=>a[0].localeCompare(b[0])).map(([country,list])=>{
       const point=lookupCountry(country);
       if(!point||!Number.isFinite(point.lon)||!Number.isFinite(point.lat))return '';
       geometryWithEvents.add(point.code);
       const x=(point.lon+180)*1000/360,y=(90-point.lat)*1000/360;
-      const visible=x>=bounds[0]&&x<=bounds[0]+bounds[2]&&y>=bounds[1]&&y<=bounds[1]+bounds[3];
-      const kind=markerKind(list),scale=camera[2]/1000,ongoing=list.some(e=>e.category==='strike'&&stateOf(e)==='ongoing');
+      const kind=markerKind(list),ongoing=list.some(e=>e.category==='strike'&&stateOf(e)==='ongoing');
       const strikes=list.filter(e=>e.category==='strike'&&isActive(e)).length;
       const description=country+': '+list.length+' dated '+(list.length===1?'entry':'entries')+', '+strikes+' active strike '+(strikes===1?'call':'calls')+'. Select to filter. Approximate country marker.';
-      return '<g class="map-marker '+kind+(ongoing?' is-ongoing':'')+(chosen===country?' is-selected':'')+'" data-map-country="'+esc(country)+'" data-x="'+x.toFixed(2)+'" data-y="'+y.toFixed(2)+'" role="button" tabindex="'+(visible?'0':'-1')+'" aria-label="'+esc(description)+(ongoing?' Reported ongoing strike.':'')+'" aria-pressed="'+String(chosen===country)+'"'+(visible?'':' aria-hidden="true"')+' transform="translate('+x.toFixed(2)+' '+y.toFixed(2)+') scale('+scale+')" style="--marker-color:'+markerColors[kind]+'"><circle class="map-hit" r="16" fill="transparent"/>'+(ongoing?'<circle class="map-pulse" r="10" aria-hidden="true"/>':'')+'<circle class="map-halo" r="12" fill="'+markerColors[kind]+'" opacity=".12"/><circle class="map-dot" r="'+(list.length>1?'7':'5.5')+'" fill="'+markerColors[kind]+'" stroke="var(--map-stroke, #101720)" stroke-width="2"/>'+(list.length>1?'<text class="map-dot-count" text-anchor="middle" dominant-baseline="central" font-size="8" font-weight="700" style="fill:var(--map)">'+list.length+'</text>':'')+'</g>';
+      return '<g class="map-marker '+kind+(ongoing?' is-ongoing':'')+(chosen===country?' is-selected':'')+'"'+
+        ' data-map-country="'+esc(country)+'" data-x="'+x.toFixed(2)+'" data-y="'+y.toFixed(2)+'" role="button"'+
+        ' aria-label="'+esc(description)+(ongoing?' Reported ongoing strike.':'')+'" aria-pressed="'+String(chosen===country)+'" style="--marker-color:'+markerColors[kind]+'">'+
+        '<line class="map-line"/><circle class="map-hit" r="13" fill="transparent"/>'+
+        (ongoing?'<circle class="map-pulse" r="14" aria-hidden="true"/>':'')+
+        '<circle class="map-halo" r="15"/><circle class="map-dot" r="'+(list.length>1?'10':'7')+'"/>'+
+        (list.length>1?'<text class="map-dot-count">'+list.length+'</text>':'')+'</g>';
     }).join('');
     $('map-markers').innerHTML=markers;
     $('country-paths').querySelectorAll('[data-country-code]').forEach(path=>{
@@ -263,11 +316,17 @@
     });
     updateMapCamera(true);
     $('map-description').textContent='Dots group dated entries by approximate country location, not exact plants. Color shows strike calls first, then milestones, then risk windows. Only reported ongoing strikes pulse. Hover or focus a dot for a preview; select to zoom and filter. Use plus and minus to zoom and arrow keys or drag to pan. A dot does not confirm production loss.';
-    $('map-selection-title').textContent=chosen==='all'?($('state').value==='active'?'Upcoming & ongoing':'Matching entries'):chosen;
+    $('map-selection-title').textContent=chosen==='all'?($('state').value==='active'?'Upcoming & ongoing':'Event feed'):chosen;
+    $('feed-count').textContent=selected.length;
     $('clear-map-selection').hidden=chosen==='all';
     $('map-events').innerHTML=selected.length?selected.map(e=>{
       const kind=isActive(e)?e.category:'inactive';
-      return '<button type="button" class="map-event '+esc(kind)+'" data-event="'+esc(e.id)+'"><span class="map-event-top"><span>'+esc(e.country)+'</span><time datetime="'+esc(e.date)+'">'+esc(stateOf(e)==='ongoing'?'Ongoing':fmt(e.date,{day:'numeric',month:'short'}))+'</time></span><strong class="map-event-title">'+esc(e.title)+'</strong><span class="map-event-meta"><span><i class="swatch '+esc(kind)+'" aria-hidden="true"></i>'+esc(stateNames[stateOf(e)]||typeNames[e.category])+'</span><span aria-hidden="true">↗</span></span></button>';
+      return '<button type="button" class="map-event '+esc(kind)+'" data-event="'+esc(e.id)+'">'+
+        '<span class="map-event-top"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>'+esc(e.country)+'</span>'+
+        '<time datetime="'+esc(e.date)+'">'+esc(fmt(e.date,{day:'numeric',month:'short'}))+'</time></span>'+
+        '<strong class="map-event-title">'+esc(e.title)+'</strong>'+
+        '<span class="map-event-meta"><i class="swatch" aria-hidden="true"></i>'+esc(stateNames[stateOf(e)]||typeNames[e.category])+'</span>'+
+        '<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>';
     }).join(''):'<div class="empty"><strong>'+(timelineDay?'No dated entries on '+esc(fmt(timelineDay))+'.':'No dated entries match.')+'</strong>'+(timelineDay?'Choose another date or All dates, or adjust your filters.':'Try another country or reset your filters.')+' An empty result does not establish that there is no strike risk.</div>';
   }
   async function loadMap(){
@@ -351,17 +410,62 @@
   let savedTheme='dark';try{savedTheme=localStorage.getItem('auto-strike-watch-theme')||'dark';}catch{}
   setTheme(savedTheme);
   $('theme-toggle').addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
+  function closeMenu(menu){
+    menu.open=false;
+    menu.querySelector('summary').focus({preventScroll:true});
+  }
+  document.addEventListener('click',event=>{
+    const target=event.target;
+    document.querySelectorAll('.menu[open]').forEach(menu=>{
+      if(!menu.contains(target))menu.open=false;
+      else if(target.closest('.popover button'))closeMenu(menu);
+    });
+    const link=target.closest('a[href="#watch-section"], a[href="#research"]');
+    if(link)document.querySelector(link.hash+' details').open=true;
+  });
+  document.addEventListener('keydown',event=>{
+    if(event.key==='Escape')document.querySelectorAll('.menu[open]').forEach(closeMenu);
+  });
+  function followSection(){
+    const hash=location.hash;
+    if(hash==='#watch-section'||hash==='#research')document.querySelector(hash+' details').open=true;
+    document.querySelectorAll('.site-header nav a').forEach(link=>{
+      if(link.hash===(hash||'#dashboard'))link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('hashchange',followSection);
+  if(location.hash)followSection();
   function eventButton(e){const s=stateOf(e),inactive=!isActive(e),kind=s==='ongoing'?'ONGOING':inactive?stateNames[s].toUpperCase():typeNames[e.category].toUpperCase();return '<button class="calendar-event '+esc(inactive?'inactive':e.category)+'" data-event="'+esc(e.id)+'" aria-label="'+esc(dateRange(e)+', '+stateNames[s]+': '+e.title)+'"><span class="event-type">'+esc(kind)+'</span><span class="event-title">'+esc(e.title)+'</span><span class="event-country">'+esc(e.country)+'</span></button>';}
   function renderCalendar(selected){
     $('month-title').textContent=new Intl.DateTimeFormat('en-GB',{month:'long',year:'numeric',timeZone:'UTC'}).format(month);$('prev-month').disabled=!!timelineDay||month<=minMonth;$('next-month').disabled=!!timelineDay||month>=maxMonth;
     const first=new Date(month);first.setUTCDate(1-((first.getUTCDay()+6)%7));const last=new Date(Date.UTC(month.getUTCFullYear(),month.getUTCMonth()+1,0,12)),cells=Math.ceil((((month.getUTCDay()+6)%7)+last.getUTCDate())/7)*7;
     let html=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(day=>'<div class="weekday">'+day+'</div>').join(''),count=0;
     for(let i=0;i<cells;i++){const d=new Date(first);d.setUTCDate(first.getUTCDate()+i);const iso=isoDate(d),outside=d.getUTCMonth()!==month.getUTCMonth(),unavailable=iso<data.rangeStart||iso>data.rangeEnd,entries=unavailable||(timelineDay&&iso!==timelineDay)?[]:selected.filter(e=>eventOccursOn(e,iso));if(!outside)count+=entries.length;
-      html+='<div class="day'+(outside?' outside':'')+(unavailable?' unavailable':'')+(iso===currentDay()?' today':'')+(timelineDay?(iso===timelineDay?' timeline-selected':' timeline-muted'):'')+'" aria-label="'+esc(fmt(iso))+(unavailable?' — outside planning window':'')+(timelineDay===iso?' — selected timeline date':'')+'"><span class="day-number">'+d.getUTCDate()+'</span>'+entries.map(eventButton).join('')+'</div>';
+      const dayClass='day'+(outside?' outside':'')+(unavailable?' unavailable':'')+(iso===currentDay()?' today':'')+(timelineDay?(iso===timelineDay?' timeline-selected':' timeline-muted'):'');
+      const dayLabel=fmt(iso)+(unavailable?' — outside planning window':'')+(timelineDay===iso?' — selected timeline date':'');
+      const dayNumber='<span class="day-number">'+d.getUTCDate()+'</span>';
+      const compact=entries.length?
+        '<button class="day-focus" data-day="'+iso+'" aria-label="'+esc(dayLabel)+', '+entries.length+' entries">'+
+          dayNumber+'<span class="day-total '+markerKind(entries)+'">'+entries.length+'</span></button>':'';
+      html+='<div class="'+dayClass+'" aria-label="'+esc(dayLabel)+'">'+compact+dayNumber+entries.map(eventButton).join('')+'</div>';
     }
     if(!count)html+='<div class="empty"><strong>'+(timelineDay?'No dated entries match '+esc(fmt(timelineDay))+'.':'No dated entries in this month for these filters.')+'</strong>'+(timelineDay?'Choose another date or All dates.':'Use List for matching entries across the planning window.')+' An empty result does not establish that there is no strike risk.</div>';
+    if(count){
+      html+='<div class="compact-events">'+(timelineDay?
+        '<h3>'+esc(fmt(timelineDay))+'</h3>'+selected.map(eventButton).join(''):
+        '<p>Select a date with entries to see the events.</p>')+'</div>';
+    }
     $('calendar').innerHTML=html;
   }
+  $('calendar').addEventListener('click',event=>{
+    const day=event.target.closest('[data-day]');
+    if(!day)return;
+    pauseTimeline();
+    selectTimelineDay(day.dataset.day);
+    const first=$('calendar').querySelector('.compact-events .calendar-event');
+    first?.focus();
+  });
   function renderAgenda(selected){let previous='';$('agenda').innerHTML=selected.length?selected.map(e=>{const key=e.date.slice(0,7),heading=key!==previous?'<h4 class="agenda-month">'+esc(fmt(e.date,{month:'long',year:'numeric'}))+'</h4>':'';previous=key;return heading+'<button class="agenda-row" data-event="'+esc(e.id)+'"><span class="agenda-date">'+esc(e.date.slice(8,10))+'<small>'+esc(fmt(e.date,{month:'short'}))+'</small></span><span class="agenda-main">'+badge(e)+'<strong>'+esc(e.title)+'</strong><small>'+esc(e.company)+(e.site?' · '+esc(e.site):'')+' · '+esc(stateNames[stateOf(e)])+'</small></span><span class="agenda-country">'+esc(e.country)+'</span><span aria-hidden="true">↗</span></button>';}).join(''):'<div class="empty"><strong>No dated entries match these filters.</strong>Choose All dates or adjust your filters.</div>';}
   function renderWatch(selected){$('watchlist').innerHTML=selected.length?selected.map(e=>'<button class="watch-card" data-watch="'+esc(e.id)+'"><div class="watch-top"><span>'+esc(e.company)+'</span><span>'+esc(e.country)+'</span></div><h3>'+esc(e.title)+'</h3><p>'+esc(e.summary)+'</p><span class="read-brief">Read source brief ↗</span></button>').join(''):'<div class="empty"><strong>No undated watch items match these filters.</strong>Unscheduled signals are kept separate from dated strikes.</div>';}
   function renderChanges(){const changes=Array.isArray(data.changes)?data.changes.slice(0,12):[];$('recent-changes').innerHTML=changes.length?changes.map(c=>'<article class="change-item"><div><span class="change-date">'+esc(fmt(c.date))+'</span>'+(c.state?'<span class="change-state">'+esc(stateNames[c.state]||c.state)+'</span>':'')+'</div><strong>'+esc(c.title)+'</strong><p>'+esc(c.description)+'</p></article>').join(''):'<p class="panel-empty">No change log is available yet. New calls, date changes, cancellations and ended action will appear here after a verified update.</p>';
@@ -369,6 +473,11 @@
   function render(){
     if(!month)return;
     const selected=selectedEvents(),undated=selectedWatch();
+    const extras=['country','category','state','screening'].filter(id=>$(id).value!=='all').length;
+    $('filter-count').hidden=!extras;
+    $('filter-count').textContent=extras;
+    $('reset').hidden=!(extras||timelineDay||$('search').value||$('region').value!=='all'||$('relevance').value!=='all');
+    $('nav-count').textContent=undated.length;
     $('strike-count').textContent=selected.filter(e=>e.category==='strike'&&isActive(e)).length;
     $('watch-count').textContent=selected.filter(e=>e.category!=='strike'&&isActive(e)).length;
     $('undated-count').textContent=undated.length;

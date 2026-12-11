@@ -1,53 +1,304 @@
 <!doctype html>
 <html lang="en" data-theme="dark">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark light"><meta name="theme-color" content="#0b1018">
-<meta name="description" content="A clear, sourced view of automotive and supply-chain strikes worldwide. Explore the map, filter disruptions and follow Volkswagen exposure.">
-<title>Auto Strike Watch — Global strike monitor</title><link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./styles.css?v=screening-20261112">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0b101b">
+  <meta name="description" content="Monitor automotive and supply chain strikes worldwide. Explore events by date, check evidence and review potential Volkswagen exposure.">
+  <title>Auto Strike Watch — Global strike monitor</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css?v=20261211-1">
 </head>
-<body>
+<body id="dashboard">
 <header class="site-header">
-<a class="brand" href="#dashboard" aria-label="Auto Strike Watch overview"><span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><path d="M4 20 11 7h6l7 13M8 15h12M11 20h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>AUTO<span class="brand-light"> STRIKE WATCH</span></span></a>
-<nav aria-label="Main navigation"><a class="nav-active" href="#dashboard">Overview</a><a href="#watch-section">Watchlist</a><a href="#research">Research</a><a href="./suppliers/">Suppliers</a></nav>
-<button id="theme-toggle" class="theme-button" aria-label="Switch to light mode"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span id="theme-label">Light mode</span></button>
+  <a class="brand" href="#dashboard" aria-label="Auto Strike Watch overview">
+    <img src="./favicon.svg" width="36" height="36" alt="">Auto Strike Watch
+  </a>
+  <nav aria-label="Main navigation">
+    <a href="#dashboard" aria-current="location">Overview</a>
+    <a href="#watch-section">Watchlist <span id="nav-count" class="count"></span></a>
+    <a href="#research">Research</a>
+  </nav>
+  <div class="header-actions">
+    <a class="atlas-link" href="https://kaptinodium.github.io/supplier-atlas/">
+      Supplier Atlas
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg>
+    </a>
+    <button id="theme-toggle" class="icon-button" aria-label="Switch to light mode">
+      <svg class="icon sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      <svg class="icon moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 14A9 9 0 0 1 10 3a9 9 0 1 0 10 11Z"/></svg>
+      <span class="sr-only" id="theme-label">Light mode</span>
+    </button>
+  </div>
 </header>
-<main id="dashboard">
-<section class="heading"><div><div class="eyebrow"><span class="status-dot"></span> GLOBAL LABOUR INTELLIGENCE</div><h1>Disruption, in focus<span>.</span></h1><p>Track strikes. Understand exposure. Stay ahead.</p></div><div class="snapshot"><div><span id="refresh-label">Loading research…</span><strong id="as-of"></strong></div><span class="snapshot-tag">VW GROUP + SUPPLY CHAIN</span></div></section>
-<div id="refresh-banner" class="refresh-banner" role="status" hidden></div>
-<section class="metrics" aria-label="Filtered planning-window statistics">
-<article><div><span class="swatch strike"></span>Strike calls / ongoing</div><strong id="strike-count">—</strong><small>Announced or reported ongoing</small></article>
-<article><div><span class="swatch milestone"></span>Dated watch entries</div><strong id="watch-count">—</strong><small>Milestones &amp; risk windows</small></article>
-<article><div><span class="swatch risk"></span>Undated signals</div><strong id="undated-count">—</strong><small>No confirmed action date</small></article>
-<article><div><span class="vw-mark">VW</span>VW-related entries</div><strong id="vw-count">—</strong><small>Direct or potential exposure</small></article>
-</section>
-<section class="workspace" aria-label="Disruption explorer">
-<div class="workspace-top"><div><h2>Global overview</h2><p id="result-count" aria-live="polite">Loading planning window…</p></div><div class="exports"><button id="export-ics" class="button secondary" title="Download filtered dated entries as a calendar snapshot">↓ Calendar</button><button id="export-csv" class="button secondary">↓ CSV</button></div></div>
-<div class="filter-bar"><label class="search-label"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><span class="sr-only">Search company, location or event</span><input id="search" type="search" placeholder="Search company, country or event"></label>
-<label><span class="sr-only">Region</span><select id="region"><option value="all">All regions</option><option>Europe</option><option>North America</option><option>South America</option><option>Asia</option><option>Africa</option><option>Australia / Oceania</option></select></label>
-<label><span class="sr-only">Relevance</span><select id="relevance"><option value="all">All sectors</option><option value="vw">VW-related</option><option value="supplier">Suppliers</option><option value="industry">Wider automotive</option><option value="nationwide">Nationwide / general</option><option value="logistics">Logistics</option></select></label>
-<details class="filter-more"><summary>More filters <span aria-hidden="true">⌄</span></summary><div class="filter-popover"><label>Country<select id="country"><option value="all">All countries</option></select></label><label>Entry type<select id="category"><option value="all">All entry types</option><option value="strike">Strike calls</option><option value="milestone">Milestones</option><option value="risk">Risk windows</option></select></label><label>FWS screening<select id="screening"><option value="all">All decisions</option><option value="candidate">FWS exposure check</option><option value="internal">Preliminary internal alert</option><option value="watch">Watch / reconfirm</option><option value="excluded">Outside FWS scope</option><option value="closed">Closed / changed action</option><option value="unreviewed">Screening pending</option></select></label><label>Status<select id="state"><option value="all">All statuses</option><option value="active">Active / upcoming</option><option value="announced">Announced</option><option value="ongoing">Ongoing</option><option value="cancelled">Cancelled</option><option value="suspended">Suspended</option><option value="postponed">Postponed</option><option value="ended">Ended</option><option value="unverified">Needs confirmation</option><option value="past">Past date / outcome unknown</option></select></label></div></details><button class="reset" id="reset">Reset</button></div>
-<div class="view-toolbar"><div class="view-switch" aria-label="Display view"><button id="map-view" class="active" aria-pressed="true">◎ Map</button><button id="month-view" aria-pressed="false">▦ Calendar</button><button id="agenda-view" aria-pressed="false">☰ List</button></div><div class="planning-label"><span>PLANNING WINDOW</span><strong id="planning-window">Loading dates…</strong></div></div>
-<section id="timeline" class="timeline" aria-label="Date timeline">
-<div class="timeline-heading"><div class="timeline-date-block"><label class="eyebrow" for="timeline-date">EXPLORE BY DATE</label><output id="timeline-current" for="timeline-date">All dates</output></div><p id="timeline-summary">Drag the timeline to explore scheduled entries.</p><button id="timeline-all" class="timeline-all active" aria-pressed="true">All dates</button></div>
-<div class="timeline-transport"><button id="timeline-play" class="timeline-play" aria-label="Play timeline" aria-pressed="false" disabled><span id="timeline-play-icon" aria-hidden="true">▶</span><span id="timeline-play-label">Play</span></button><div class="timeline-step"><button id="timeline-prev" aria-label="Previous day" title="Previous day" disabled>‹</button><button id="timeline-next" aria-label="Next day" title="Next day" disabled>›</button></div><div class="timeline-track"><div id="timeline-ticks" class="timeline-ticks" aria-hidden="true"></div><input id="timeline-date" type="range" min="0" max="1" value="0" step="1" aria-describedby="timeline-note" disabled><div class="timeline-endpoints"><span id="timeline-start">—</span><span id="timeline-end">—</span></div></div></div>
-<p id="timeline-note" class="timeline-note">Choose a date to see scheduled entries. All dates restores the full planning window.</p>
-</section>
-<div id="map-panel" class="map-panel"><div class="map-canvas">
-<div class="map-topline"><div><span class="eyebrow">DISRUPTION MAP</span><p id="map-summary" aria-live="polite">Locating entries…</p></div><div class="map-zoom" aria-label="Map extent"><button id="map-world" class="active" aria-pressed="true">World</button><button id="map-europe" aria-pressed="false">Europe</button></div></div>
-<div class="map-viewport">
-<svg id="world-map" viewBox="0 0 1000 450" role="group" tabindex="0" aria-labelledby="map-title map-description"><title id="map-title">World map of dated disruptions</title><desc id="map-description">Country markers show approximate geographic scope, not exact plant locations. Hover or focus a marker for a preview; select it to zoom and filter entries. Use zoom controls or drag to explore.</desc><g id="country-paths"></g><g id="map-markers"></g></svg>
-<div id="map-tooltip" class="map-tooltip" role="tooltip" hidden></div>
-<div class="map-controls" role="group" aria-label="Map navigation"><span id="map-zoom-level" class="map-zoom-level" aria-hidden="true">1×</span><button id="map-zoom-in" aria-label="Zoom in" title="Zoom in">+</button><button id="map-zoom-out" aria-label="Zoom out" title="Zoom out">−</button><button id="map-reset-view" aria-label="Reset map view" title="Reset map view"><svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 7V3h4m6 0h4v4m0 6v4h-4m-6 0H3v-4"/></svg></button></div>
-</div>
-<div class="map-bottomline"><div class="legend"><span><i class="swatch strike"></i>Strike</span><span><i class="swatch milestone"></i>Milestone</span><span><i class="swatch risk"></i>Risk</span><span title="A pulsing ring means a strike is reported ongoing"><i class="ongoing-key"></i>Ongoing</span></div><span class="map-credit">Map: Natural Earth</span></div><p class="map-note">Country-level locations · Hover to preview · Select to focus · Drag to explore <span id="map-unmapped"></span></p></div>
-<aside class="map-sidebar" aria-label="Map event list"><div class="sidebar-heading"><div><span class="eyebrow">ON THE RADAR</span><h3 id="map-selection-title">Worldwide</h3></div><button id="clear-map-selection" class="reset" hidden>Clear</button></div><div id="map-events" class="map-events"></div></aside></div>
-<div class="calendar-toolbar"><div class="month-navigation" hidden><button id="prev-month" class="icon-button" aria-label="Previous month">‹</button><h3 id="month-title"></h3><button id="next-month" class="icon-button" aria-label="Next month">›</button></div></div>
-<div id="calendar" class="calendar" hidden></div><div id="agenda" class="agenda" hidden></div><div class="calendar-foot"><span>A strike call does not confirm production loss. <strong>Select an entry for evidence.</strong></span><span>Exports are filtered snapshots.</span></div>
-</section>
-<section id="watch-section" class="watch-section" aria-labelledby="watchlist-title"><details class="fold-section"><summary><div><span class="eyebrow">EARLY SIGNALS</span><h2 id="watchlist-title">The watchlist</h2><p>Developing situations without a confirmed action date.</p></div><span class="fold-action">Explore signals <span aria-hidden="true">＋</span></span></summary><div id="watchlist" class="watchlist"></div></details></section>
-<section id="research" class="research-section"><details class="fold-section"><summary><div><span class="eyebrow">BEHIND THE DATA</span><h2>Research &amp; recent changes</h2><p>Regional coverage, original sources and refresh information.</p></div><span class="fold-action">View research <span aria-hidden="true">＋</span></span></summary><div class="insight-grid"><div class="insight-panel"><h3>Recent updates</h3><div id="recent-changes"></div></div><div class="insight-panel"><h3>Worldwide review</h3><div id="region-coverage"></div></div></div><div class="research-notes"><h3>Screening rules</h3><p id="screening-rules"></p><p id="schedule-note"></p><p id="coverage-note"></p><p>Blank dates or regions do not guarantee no disruption. Local event dates are shown; calendar exports use all-day entries with published times in their descriptions.</p></div></details></section>
-<footer><span>AUTO STRIKE WATCH <span class="footer-divider">/</span> Sources over speculation.</span><span>Worldwide coverage · Volkswagen focus · <a href="./suppliers/">Supplier Atlas</a></span></footer>
-</main>
-<dialog id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-header"><span class="eyebrow">EVENT BRIEF</span><button id="close-dialog" class="icon-button" aria-label="Close event details">×</button></div><div id="detail-content"></div></dialog><div id="toast" role="status" class="toast" hidden></div><script src="./data.js"></script><script src="./strike-core.js?v=calendar-20261208"></script><script src="./app.js?v=calendar-20261208"></script>
-</body></html>
+<main>
+  <section class="heading" aria-labelledby="page-title">
+    <div>
+      <h1 id="page-title">Strike monitor</h1>
+      <div class="planning">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>
+        <span class="sr-only">Planning window</span>
+        <span id="planning-window">Loading dates…</span>
+      </div>
+    </div>
+    <div class="snapshot">
+      <span id="refresh-label">Loading research…</span>
+      <strong id="as-of"></strong>
+    </div>
+    <details class="menu exports">
+      <summary class="button primary">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg>
+        Export
+        <svg class="icon caret" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+      </summary>
+      <div class="popover">
+        <p>Filtered dated entries</p>
+        <button id="export-csv">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18m-12 0v10m6-10v10M3 15h18"/></svg>
+          Spreadsheet <span>.csv</span>
+        </button>
+        <button id="export-ics">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></svg>
+          Calendar <span>.ics</span>
+        </button>
+      </div>
+    </details>
+  </section>
+  <div id="refresh-banner" class="refresh-banner" role="status" hidden></div>
 
+  <section class="metrics" aria-label="Filtered planning-window statistics">
+    <article class="strike">
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 13h5l3-10 4 18 3-10 1 2h4"/></svg>
+      <strong id="strike-count">—</strong>
+      <div><h2>Strike calls</h2><p>Announced or ongoing</p></div>
+    </article>
+    <article class="milestone">
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-10 5h2"/></svg>
+      <strong id="watch-count">—</strong>
+      <div><h2>Dated watches</h2><p>Milestones and risk windows</p></div>
+    </article>
+    <article class="risk">
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M8 16a5.7 5.7 0 0 1 0-8m8 0a5.7 5.7 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></svg>
+      <strong id="undated-count">—</strong>
+      <div><h2>Undated signals</h2><p>No confirmed action date</p></div>
+    </article>
+    <article>
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m4 11 2.4-5.2A2 2 0 0 1 8 5h8a2 2 0 0 1 1.6.8L20 11m-16 0h16l1 2v5H3v-5l1-2Zm0 0-2-2m18 2 2-2M6 14h2m8 0h2M5 18v2m14-2v2"/></svg>
+      <strong id="vw-count">—</strong>
+      <div><h2>VW-related</h2><p>Direct or potential exposure</p></div>
+    </article>
+  </section>
+
+  <section class="workspace" aria-label="Disruption explorer">
+    <div class="toolbar">
+      <div class="view-switch" role="group" aria-label="Display view">
+        <button id="map-view" class="active" aria-pressed="true">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6-14v16"/></svg>Map
+        </button>
+        <button id="month-view" aria-pressed="false">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5h.2m3.7 0h.2m3.7 0h.2"/></svg>Calendar
+        </button>
+        <button id="agenda-view" aria-pressed="false">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.3M3 12h.3M3 19h.3"/></svg>List
+        </button>
+      </div>
+      <label class="search-label">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+        <span class="sr-only">Search company, country or event</span>
+        <input id="search" type="search" placeholder="Search company, country or event">
+      </label>
+      <label><span class="sr-only">Region</span><select id="region"><option value="all">All regions</option>
+          <option>Europe</option>
+          <option>North America</option>
+          <option>South America</option>
+          <option>Asia</option>
+          <option>Africa</option>
+          <option>Australia / Oceania</option></select></label>
+      <label><span class="sr-only">Relevance</span><select id="relevance"><option value="all">All sectors</option>
+          <option value="vw">VW-related</option>
+          <option value="supplier">Suppliers</option>
+          <option value="industry">Wider automotive</option>
+          <option value="nationwide">Nationwide / general</option>
+          <option value="logistics">Logistics</option></select></label>
+      <details class="menu filter-more">
+        <summary class="button">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg>
+          More filters <span class="count" id="filter-count" hidden></span>
+        </summary>
+        <div class="popover">
+          <label>Country<select id="country"><option value="all">All countries</option></select></label>
+          <label>Entry type<select id="category"><option value="all">All entry types</option>
+            <option value="strike">Strike calls</option>
+            <option value="milestone">Milestones</option>
+            <option value="risk">Risk windows</option></select></label>
+          <label>FWS screening<select id="screening"><option value="all">All decisions</option>
+            <option value="candidate">FWS exposure check</option>
+            <option value="internal">Preliminary internal alert</option>
+            <option value="watch">Watch / reconfirm</option>
+            <option value="excluded">Outside FWS scope</option>
+            <option value="closed">Closed / changed action</option>
+            <option value="unreviewed">Screening pending</option></select></label>
+          <label>Status<select id="state"><option value="all">All statuses</option>
+            <option value="active">Active / upcoming</option>
+            <option value="announced">Announced</option>
+            <option value="ongoing">Ongoing</option>
+            <option value="cancelled">Cancelled</option>
+            <option value="suspended">Suspended</option>
+            <option value="postponed">Postponed</option>
+            <option value="ended">Ended</option>
+            <option value="unverified">Needs confirmation</option>
+            <option value="past">Past date / outcome unknown</option></select></label>
+          <button class="button primary" id="close-filters">Done</button>
+        </div>
+      </details>
+      <button class="reset" id="reset" hidden>Reset</button>
+    </div>
+    <p id="result-count" class="sr-only" aria-live="polite">Loading planning window…</p>
+    <div class="views">
+      <div id="map-panel" class="map-panel">
+        <div class="map-canvas">
+          <div class="map-topline">
+            <div class="map-zoom" role="group" aria-label="Map extent">
+              <button id="map-world" class="active" aria-pressed="true">World</button>
+              <button id="map-europe" aria-pressed="false">Europe</button>
+            </div>
+            <p id="map-summary" aria-live="polite">Locating entries…</p>
+          </div>
+          <div class="map-viewport">
+            <svg id="world-map" viewBox="0 0 1000 450" role="group" tabindex="0" aria-labelledby="map-title map-description">
+              <title id="map-title">World map of dated disruptions</title>
+              <desc id="map-description">Markers show approximate country locations. Hover or focus to preview, then select to filter. Use zoom controls or drag to explore.</desc>
+              <g aria-hidden="true" class="ocean-labels" text-anchor="middle">
+                <text x="128" y="221">Pacific Ocean</text>
+                <text x="439" y="345">Atlantic Ocean</text>
+                <text x="698" y="305">Indian Ocean</text>
+              </g>
+              <g id="country-paths"></g>
+              <g id="map-markers"></g>
+            </svg>
+            <div id="map-tooltip" class="map-tooltip" role="tooltip" hidden></div>
+            <div class="map-controls" role="group" aria-label="Map navigation">
+              <button id="map-zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+              <button id="map-zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+              <button id="map-reset-view" aria-label="Reset map view" title="Reset map view">
+                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
+              </button>
+              <span id="map-zoom-level" aria-hidden="true">1×</span>
+            </div>
+          </div>
+          <div class="map-bottomline">
+            <div class="legend">
+              <span><i class="swatch strike"></i>Strike</span>
+              <span><i class="swatch milestone"></i>Milestone</span>
+              <span><i class="swatch risk"></i>Risk</span>
+              <span><i class="swatch inactive"></i>Inactive or unverified</span>
+              <span title="A pulsing ring means a strike is reported ongoing"><i class="ongoing-key"></i>Ongoing</span>
+            </div>
+            <a class="map-credit" href="https://www.naturalearthdata.com/" rel="noopener" target="_blank">Natural Earth</a>
+          </div>
+          <p id="map-unmapped" role="status" hidden></p>
+        </div>
+
+        <aside class="map-sidebar" aria-label="Map event list">
+          <div class="sidebar-heading">
+            <h2 id="map-selection-title">Event feed</h2>
+            <span class="count" id="feed-count"></span>
+            <button id="clear-map-selection" class="reset" hidden>Clear</button>
+          </div>
+          <div id="map-events" class="map-events"></div>
+        </aside>
+      </div>
+
+      <section id="timeline" class="timeline" aria-label="Date timeline">
+        <div class="timeline-heading">
+          <label for="timeline-date">Timeline</label>
+          <output id="timeline-current" for="timeline-date">All dates</output>
+          <p id="timeline-summary">Drag the timeline to explore scheduled entries.</p>
+          <button id="timeline-all" class="timeline-all active" aria-pressed="true">All dates</button>
+        </div>
+        <div class="timeline-transport">
+          <div class="timeline-step">
+            <button id="timeline-prev" aria-label="Previous day" title="Previous day" disabled>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg>
+            </button>
+            <button id="timeline-play" class="timeline-play" aria-label="Play timeline" aria-pressed="false" disabled>
+              <svg class="icon play" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg>
+              <svg class="icon pause" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+            </button>
+            <button id="timeline-next" aria-label="Next day" title="Next day" disabled>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+            </button>
+          </div>
+          <div class="timeline-track">
+            <div id="timeline-ticks" class="timeline-ticks" aria-hidden="true"></div>
+            <input id="timeline-date" type="range" min="0" max="1" value="0" step="1" aria-describedby="timeline-note" disabled>
+            <div class="timeline-endpoints"><span id="timeline-start">—</span><span id="timeline-end">—</span></div>
+          </div>
+        </div>
+      </section>
+      <div class="month-navigation" hidden>
+        <button id="prev-month" class="icon-button" aria-label="Previous month">‹</button>
+        <h2 id="month-title"></h2>
+        <button id="next-month" class="icon-button" aria-label="Next month">›</button>
+      </div>
+      <div id="calendar" class="calendar" hidden></div>
+      <div id="agenda" class="agenda" hidden></div>
+    </div>
+
+    <div class="calendar-foot">
+      <span>A strike call does not confirm production loss. Select an entry for evidence.</span>
+      <details class="guide">
+        <summary>How to read this view</summary>
+        <p>Markers group events at approximate country locations. Select one to focus the map and filter entries. Use the zoom controls, then drag or use the arrow keys to pan.</p>
+        <p id="timeline-note">Choose a date to see scheduled entries. All dates restores the full planning window.</p>
+        <p>Timeline bars show when events start. Downloads include filtered dated entries as a snapshot.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="watch-section" aria-labelledby="watchlist-title">
+    <details class="fold-section">
+      <summary>
+        <div><h2 id="watchlist-title">Watchlist</h2><p>Developing situations without a confirmed action date</p></div>
+        <svg class="icon caret" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+      </summary>
+      <div id="watchlist" class="watchlist"></div>
+    </details>
+  </section>
+  <section id="research">
+    <details class="fold-section">
+      <summary>
+        <div><h2>Research and recent changes</h2><p>Coverage by region, screening rules and source checks</p></div>
+        <svg class="icon caret" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+      </summary>
+      <div class="insight-grid">
+        <div class="insight-panel"><h3>Recent updates</h3><div id="recent-changes"></div></div>
+        <div class="insight-panel"><h3>Worldwide review</h3><div id="region-coverage"></div></div>
+      </div>
+      <div class="research-notes">
+        <h3>Screening rules</h3>
+        <p id="screening-rules"></p>
+        <p id="schedule-note"></p>
+        <p id="coverage-note"></p>
+        <p>Blank dates or regions do not guarantee there is no disruption. The calendar uses local event dates. Calendar exports use all-day entries and include published times in the descriptions.</p>
+      </div>
+    </details>
+  </section>
+  <footer>
+    <a class="back-top" href="#dashboard">Auto Strike Watch ↑</a>
+    <span>Automotive and supply chain coverage · Volkswagen focus</span>
+    <a href="./suppliers/">Legacy supplier workspace ↗</a>
+  </footer>
+</main>
+<dialog id="detail-dialog" aria-labelledby="detail-title">
+  <div class="dialog-header"><span>Event brief</span><button id="close-dialog" class="icon-button" aria-label="Close event details">×</button></div>
+  <div id="detail-content"></div>
+</dialog>
+<div id="toast" role="status" class="toast" hidden></div>
+<script src="./data.js"></script>
+<script src="./strike-core.js?v=calendar-20261208"></script>
+<script src="./app.js?v=20261211-1"></script>
+</body>
+</html>

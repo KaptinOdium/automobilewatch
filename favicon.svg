@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#102b3b"/><text x="10" y="42" font-family="Arial" font-size="29" font-weight="bold" fill="white">A<tspan fill="#56c9bb">W</tspan></text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <defs>
+    <linearGradient id="road" x2=".95" y2=".6">
+      <stop stop-color="#98d8ff"/><stop offset="1" stop-color="#4482ff"/>
+    </linearGradient>
+  </defs>
+  <path fill="#3165fa" d="M15.5 5h9L40 34H30z"/>
+  <path fill="url(#road)" d="M0 34 15.5 5h9L10 34z"/>
+  <path fill="#80baff" d="M18 25h5l5 9H13z"/>
+</svg>
