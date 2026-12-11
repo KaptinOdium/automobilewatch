@@ -1,5 +1,5 @@
 {
-  "expectedRevision": 52,
+  "expectedRevision": 53,
   "snapshot": {
     "asOf": "2026-12-11",
     "rangeStart": "2026-12-11",
@@ -6655,6 +6655,52 @@
         ]
       },
       {
+        "id": "italy-rome-airports-services-20261214",
+        "date": "2026-12-14",
+        "endDate": "2026-12-14",
+        "title": "Rome airports: ground-handling and security strikes",
+        "company": "Aviation Services · ADR Security · FAST-Confsal",
+        "site": "Rome Fiumicino and Ciampino airports",
+        "country": "Italy",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "airport services",
+        "state": "announced",
+        "status": "Aviation Services 24-hour strike plus ADR Security 10:00–18:00 on 14 December",
+        "label": "Announced · Rome airport services",
+        "summary": "Italy’s transport-strike register lists a 24-hour FAST-Confsal strike by Aviation Services staff at Rome Fiumicino and Ciampino on 14 December, alongside an eight-hour ADR Security stoppage from 10:00 to 18:00. These are airport ground-handling and security actions at the two named Rome airports, not a nationwide aviation shutdown.",
+        "impact": "Potential check-in, baggage, boarding and security delays at Fiumicino and Ciampino. Flight cancellations are not automatic, protected flight windows apply, and no Volkswagen freight impact is confirmed.",
+        "sources": [
+          {
+            "name": "Italian Ministry of Infrastructure and Transport · official strike register",
+            "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
+            "published": "2026-10-08"
+          },
+          {
+            "name": "Fiumicino.it · Rome airport strike register summary",
+            "url": "https://www.fiumicino.it/scioperi"
+          }
+        ],
+        "lastChecked": "2026-12-11",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed dated airport-services actions at Rome’s two main airports; scope is site-specific despite national register classification.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-11",
+            "status": "Two Rome airport-service strike notices remain listed",
+            "summary": "The official register lists a 24-hour Aviation Services action and a 10:00–18:00 ADR Security action at Fiumicino and Ciampino on 14 December.",
+            "sources": [
+              "https://scioperi.mit.gov.it/mit2/public/scioperi",
+              "https://www.fiumicino.it/scioperi"
+            ]
+          }
+        ]
+      },
+      {
         "id": "vw-zwickau-20261215",
         "date": "2026-12-15",
         "title": "VW AG–IG Metall talks · Zwickau",
@@ -6874,13 +6920,13 @@
         "company": "USB Autisti Riuniti",
         "date": "2026-12-18",
         "state": "announced",
-        "status": "Announced · road haulage",
-        "label": "Announced · road haulage",
-        "lastChecked": "2026-12-08",
+        "status": "24-hour essential-road-freight stoppage maintained for 18 December",
+        "label": "Announced · national essential-road-freight services",
+        "lastChecked": "2026-12-11",
         "region": "Europe",
         "relevance": "logistics",
         "category": "strike",
-        "summary": "The formal USB notice calls a full 24-hour stoppage on 2026-12-18 for essential-road-freight services. The two sectors have different dates; the overtime restrictions from 2 December are a separate element of the same dispute. Check carrier participation and minimum-service rules.",
+        "summary": "USB Lavoro Privato calls a 24-hour national stoppage on 18 December for road-freight services subject to Italy’s essential-services law, with minimum-service obligations. Separate overtime restrictions run from 15–19 December for these services; the union distinguishes them from the completed 7 December general-freight stoppage.",
         "sources": [
           {
             "name": "USB Lavoro Privato",
@@ -6891,6 +6937,11 @@
             "name": "Confetra and formal USB notice",
             "url": "https://www.confetra.com/wp-content/uploads/circ277-2026.pdf",
             "published": "2026-11-24"
+          },
+          {
+            "name": "USB Lavoro Privato · December freight mobilisation and strike dates",
+            "url": "https://www.usb.it/leggi-notizia/trasporto-merci-e-logistica-dal-2-al-31-dicembre-al-via-la-mobilitazione-nazionale-di-usb-autisti-riuniti-online-il-vademecum-e-i-moduli-scaricabili-per-agire-in-totale-tutela-legale-e-sindacale-1207.html",
+            "published": "2026-12-04"
           }
         ],
         "screening": {
@@ -6900,7 +6951,19 @@
         },
         "endDate": "2026-12-18",
         "scope": "national sector",
-        "site": "Participating road carriers"
+        "site": "Participating road carriers",
+        "impact": "Potential nationwide road-freight delays in participating essential-service operations, subject to legal minimum services. Carrier participation and Volkswagen-specific exposure remain unverified.",
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-11",
+            "status": "18 December essential-freight call reverified",
+            "summary": "USB’s current mobilisation notice retains the 24-hour 18 December stoppage for essential road-freight services and separate overtime restrictions from 15–19 December.",
+            "sources": [
+              "https://www.usb.it/leggi-notizia/trasporto-merci-e-logistica-dal-2-al-31-dicembre-al-via-la-mobilitazione-nazionale-di-usb-autisti-riuniti-online-il-vademecum-e-i-moduli-scaricabili-per-agire-in-totale-tutela-legale-e-sindacale-1207.html",
+              "https://www.confetra.com/wp-content/uploads/circ277-2026.pdf"
+            ]
+          }
+        ]
       },
       {
         "id": "netherlands-regional-transit-20261218",
@@ -8004,23 +8067,8 @@
       {
         "region": "Europe",
         "checkedAt": "2026-12-11",
-        "note": "Rechecked VW/IG Metall, suppliers, national confederations and transport sources. VW talks remain scheduled for 15 December and the peace obligation ends 31 December; no dated VW strike is called. Magna Seating Vigo remains recorded as ongoing, but no new primary-source status or Volkswagen disruption was verified.",
+        "note": "Midday recheck of VW/IG Metall, suppliers, national confederations and transport sources. Added the confirmed 14 December Aviation Services and ADR Security actions at Rome Fiumicino/Ciampino and reverified Italy’s 18 December essential-road-freight stoppage. No new VW strike call or supplier escalation was verified.",
         "sources": [
-          {
-            "name": "CGT · 1 December public/private strike call",
-            "url": "https://www.cgt.fr/actualites/france/interprofessionnel/mobilisation/le-1er-decembre-en-greve-et-en-manifestation-pour-nos-salaires",
-            "published": "2026-11-30"
-          },
-          {
-            "name": "UILM · Marelli national update",
-            "url": "https://www.uilmnazionale.it/marelli-ficco-uilm-chiediamo-chiarezza-su-destino-dei-lavoratori/",
-            "published": "2026-11-30"
-          },
-          {
-            "name": "Mer et Marine · nationwide port-towage strike begins",
-            "url": "https://www.meretmarine.com/fr/marine-marchande/remorquage-portuaire-la-greve-pour-le-pavillon-francais-debute-les-armateurs-aux-cotes-des-marins",
-            "published": "2026-12-02"
-          },
           {
             "name": "9292 · all December regional-transport strikes cancelled",
             "url": "https://9292.nl/en/news/staking-streekvervoer-december-public-transport-strike/",
@@ -8080,6 +8128,20 @@
             "name": "SEMAF · Ouigo agreement cancels remaining strike dates",
             "url": "https://www.semaf.org/informaciones/ouigo-firma-todas-reivindicaciones/",
             "published": "2026-11-05"
+          },
+          {
+            "name": "Italian Ministry of Infrastructure and Transport · official strike register",
+            "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
+            "published": "2026-10-08"
+          },
+          {
+            "name": "Fiumicino.it · Rome airport strike register summary",
+            "url": "https://www.fiumicino.it/scioperi"
+          },
+          {
+            "name": "USB Lavoro Privato · December freight mobilisation and strike dates",
+            "url": "https://www.usb.it/leggi-notizia/trasporto-merci-e-logistica-dal-2-al-31-dicembre-al-via-la-mobilitazione-nazionale-di-usb-autisti-riuniti-online-il-vademecum-e-i-moduli-scaricabili-per-agire-in-totale-tutela-legale-e-sindacale-1207.html",
+            "published": "2026-12-04"
           }
         ]
       },
@@ -8420,9 +8482,9 @@
         ]
       }
     ],
-    "coverageNote": "Morning six-region review on 11 December: rolled the calendar window forward; updated ongoing Teck bargaining, QantasLink work bans, Argentina’s transport-participation nuance and Nigeria’s still-undated deadline risk. No new dated Volkswagen strike or additional material supplier stoppage was verified.",
-    "refreshStatus": "Full six-region morning review completed on 2026-12-11.",
-    "dailyTime": "07:00 Europe/Prague",
+    "coverageNote": "Midday six-region follow-up on 11 December: added Rome airport ground-handling/security strikes for 14 December and refreshed the confirmed Italian essential-road-freight call for 18 December. No new VW/supplier strike, major general-strike change, settlement or cancellation was verified.",
+    "refreshStatus": "Full six-region review refreshed at midday on 2026-12-11; one transport event added and one reverified.",
+    "dailyTime": "13:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -8686,7 +8748,8 @@
         "name": "Italian Transport Ministry · official strike registry",
         "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
         "region": "Europe",
-        "priority": "Transport / logistics"
+        "priority": "Transport / logistics",
+        "published": "2026-10-08"
       },
       {
         "name": "UGT SEAT · workplace announcement",
@@ -10292,6 +10355,19 @@
         "url": "https://guardian.ng/news/public-sector-workers-threaten-showdown-if-fg-misses-dec-11-allowance-deadline/",
         "published": "2026-12-07",
         "region": "Africa",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Fiumicino.it · Rome airport strike register summary",
+        "url": "https://www.fiumicino.it/scioperi",
+        "region": "Europe",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "USB Lavoro Privato · December freight mobilisation and strike dates",
+        "url": "https://www.usb.it/leggi-notizia/trasporto-merci-e-logistica-dal-2-al-31-dicembre-al-via-la-mobilitazione-nazionale-di-usb-autisti-riuniti-online-il-vademecum-e-i-moduli-scaricabili-per-agire-in-totale-tutela-legale-e-sindacale-1207.html",
+        "published": "2026-12-04",
+        "region": "Europe",
         "priority": "Regional / nationwide"
       }
     ]
