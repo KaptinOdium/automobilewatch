@@ -1,9 +1,9 @@
 {
-  "expectedRevision": 51,
+  "expectedRevision": 52,
   "snapshot": {
-    "asOf": "2026-12-10",
-    "rangeStart": "2026-12-10",
-    "rangeEnd": "2027-03-09",
+    "asOf": "2026-12-11",
+    "rangeStart": "2026-12-11",
+    "rangeEnd": "2027-03-10",
     "events": [
       {
         "id": "nigeria-apmt-apapa-dockworkers-20261202",
@@ -95,10 +95,10 @@
         "relevance": "supplier",
         "scope": "named-sites",
         "state": "ongoing",
-        "status": "Strike continues; five bargaining days scheduled from 7 December",
-        "summary": "More than 1,200 workers remain on strike at Highland Valley Copper. Teck and USW Local 7619 have scheduled five bargaining days beginning 7 December, and the union has paused its Section 68 labour-board complaint while talks proceed. No settlement or return-to-work date has been announced.",
+        "status": "Strike continues; bargaining reports progress and may extend into weekend",
+        "summary": "More than 1,200 workers remain on strike at Highland Valley Copper. USW Local 7619 reported productive bargaining on pensions, contracting out and outstanding issues, and said talks could extend into the weekend if needed. No tentative agreement, ratification vote or return-to-work date has been announced.",
         "impact": "Confirmed copper and molybdenum supply disruption with reduced-capacity operations and previously reported terminal spillovers. Current Volkswagen purchasing exposure and any delivery loss remain unverified.",
-        "lastChecked": "2026-12-08",
+        "lastChecked": "2026-12-11",
         "reviewedAt": "2026-11-11T14:02:00+01:00",
         "sources": [
           {
@@ -166,6 +166,11 @@
             "name": "Castanet · HVC workers await resumed bargaining",
             "url": "https://www.castanetkamloops.net/news/Kamloops/639889/Striking-Highland-Valley-Copper-workers-cautiously-optimistic-as-negotiations-set-to-resume",
             "published": "2026-12-03"
+          },
+          {
+            "name": "Castanet · HVC bargaining reports progress and possible weekend extension",
+            "url": "https://www.castanetkamloops.net/news/Kamloops/640733/Highland-Valley-Copper-union-reports-progress-after-resumption-of-contract-talks",
+            "published": "2026-12-10"
           }
         ],
         "screening": {
@@ -216,6 +221,14 @@
             "sources": [
               "https://cfjctoday.com/2026/12/02/five-days-of-bargaining-scheduled-as-usw-7619-teck-resources-prepare-for-discussions/",
               "https://lrb.my.salesforce-sites.com/hearings"
+            ]
+          },
+          {
+            "checked": "2026-12-11",
+            "status": "Strike continues; bargaining reports progress",
+            "summary": "USW Local 7619 said talks were productive and could extend into the weekend, but no tentative agreement or return-to-work arrangement had been announced.",
+            "sources": [
+              "https://www.castanetkamloops.net/news/Kamloops/640733/Highland-Valley-Copper-union-reports-progress-after-resumption-of-contract-talks"
             ]
           }
         ],
@@ -6544,13 +6557,13 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "airline",
-        "state": "announced",
+        "state": "ongoing",
         "date": "2026-12-11",
         "endDate": null,
-        "status": "Protected work bans called from 11 December; no walkout announced",
-        "label": "Announced · work bans, not a stoppage",
-        "summary": "National Jet Systems pilots operating QantasLink A220 services will begin protected industrial action on 11 December. The notified measures ban work on rostered days off or annual leave, duties beginning earlier or ending later than rostered, and tasks outside rostered hours. No work stoppage or flight-cancellation schedule has been announced, so this is recorded as dated industrial action rather than a walkout.",
-        "impact": "Potential roster-driven delays on QantasLink A220 routes; blanket grounding and international disruption are not established.",
+        "status": "Protected work bans began on 11 December; no walkout",
+        "label": "Ongoing · work bans, not a stoppage",
+        "summary": "About 250 National Jet Systems pilots operating QantasLink A220 services began protected industrial action on 11 December. Measures ban work on rostered days off or leave, duties beginning earlier or ending later than rostered, and tasks outside rostered hours. No work stoppage is called and Qantas says it does not expect customer impact.",
+        "impact": "Potential roster-driven delays on QantasLink A220 routes; no blanket grounding, confirmed cancellations or international disruption are established.",
         "sources": [
           {
             "name": "Transport Workers’ Union · QantasLink pilot action from 11 December",
@@ -6561,14 +6574,30 @@
             "name": "ABC News · National Jet Systems pilot action and Qantas response",
             "url": "https://www.abc.net.au/news/2026-12-07/christmas-travel-disruption-looms-qantaslink-pilot-strike/107468886",
             "published": "2026-12-07"
+          },
+          {
+            "name": "Kalkine · QantasLink A220 work bans begin",
+            "url": "https://kalkine.com.au/news/travel/qantas-airways-asxqan-how-will-a220-pilot-work-bans-affect-qantaslink",
+            "published": "2026-12-11"
           }
         ],
-        "lastChecked": "2026-12-09",
+        "lastChecked": "2026-12-11",
         "screening": {
           "decision": "internal",
           "reason": "Dated protected work bans; explicitly not a work stoppage at this stage.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-11",
+            "status": "Protected work bans began",
+            "summary": "The dated partial work bans began on 11 December. They do not include a walkout, and no confirmed flight-cancellation programme was reported.",
+            "sources": [
+              "https://www.twu.com.au/press/all-qantas-group-pilot-unions-to-take-action-as-joyce-era-tactics-at-airline-remain/",
+              "https://kalkine.com.au/news/travel/qantas-airways-asxqan-how-will-a220-pilot-work-bans-affect-qantaslink"
+            ]
+          }
+        ]
       },
       {
         "id": "netherlands-regional-transit-20261214",
@@ -6647,7 +6676,7 @@
           }
         ],
         "state": "milestone",
-        "lastChecked": "2026-12-08",
+        "lastChecked": "2026-12-11",
         "scope": "company",
         "screening": {
           "decision": "watch",
@@ -6977,8 +7006,8 @@
         "state": "announced",
         "status": "Four-hour nationwide stoppage called for 10:00–14:00 on 21 December",
         "label": "Announced · nationwide four-hour stoppage",
-        "summary": "Argentina’s CGT unanimously called a nationwide protest with work stoppages from 10:00 to 14:00 on 21 December. Workers are to hold assemblies and remain at workplaces; the confederation chose this four-hour format instead of a conventional full-day general strike. Individual factory and transport participation is not yet established.",
-        "impact": "Major national-sector action; operational and Volkswagen-specific exposure remain unverified.",
+        "summary": "Argentina’s CGT has called nationwide workplace stoppages and assemblies from 10:00 to 14:00 on 21 December. It is a four-hour cessation rather than a conventional full-day general strike. Sector participation is uneven: the UTA leadership said bus drivers would work normally, while rail, metro and aviation arrangements remained unresolved in the latest reviewed reporting.",
+        "impact": "Major nationwide workplace action remains called, but transport disruption cannot be assumed uniformly. Volkswagen-specific participation or exposure has not been verified.",
         "sources": [
           {
             "name": "TN · CGT fixes four-hour nationwide stoppage for 21 December",
@@ -6989,14 +7018,29 @@
             "name": "Infobae · CGT national workplace assemblies and four-hour cessation",
             "url": "https://www.infobae.com/politica/2026/12/03/la-cgt-hara-el-lunes-21-de-diciembre-una-nueva-protesta-de-cuatro-horas-contra-el-gobierno/",
             "published": "2026-12-03"
+          },
+          {
+            "name": "Infobae · transport-union participation remains uneven",
+            "url": "https://www.infobae.com/politica/2026/12/06/la-proxima-protesta-de-la-cgt-agita-el-debate-entre-los-gremios-del-transporte-mientras-otros-sectores-anticipan-medidas-mas-amplias/",
+            "published": "2026-12-06"
           }
         ],
-        "lastChecked": "2026-12-08",
+        "lastChecked": "2026-12-11",
         "screening": {
           "decision": "internal",
           "reason": "Dated nationwide cessation of work.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-11",
+            "status": "Nationwide four-hour call maintained; transport participation uneven",
+            "summary": "The CGT call remains in place, but UTA leadership said buses would run normally and other transport unions had not finalized a common operating plan.",
+            "sources": [
+              "https://www.infobae.com/politica/2026/12/06/la-proxima-protesta-de-la-cgt-agita-el-debate-entre-los-gremios-del-transporte-mientras-otros-sectores-anticipan-medidas-mas-amplias/"
+            ]
+          }
+        ]
       },
       {
         "id": "spain-road-transport-20261223",
@@ -7096,7 +7140,7 @@
           }
         ],
         "state": "milestone",
-        "lastChecked": "2026-12-08",
+        "lastChecked": "2026-12-11",
         "scope": "company",
         "screening": {
           "decision": "watch",
@@ -7131,7 +7175,7 @@
           }
         ],
         "state": "risk",
-        "lastChecked": "2026-12-08",
+        "lastChecked": "2026-12-11",
         "scope": "company",
         "screening": {
           "decision": "watch",
@@ -7618,7 +7662,7 @@
         "region": "Africa",
         "relevance": "nationwide",
         "title": "Nigeria: nationwide strike risk moves to 11 December payment deadline",
-        "summary": "Organised labour is treating 11 December as the new deadline for the government to begin paying the N70,000 transport allowance and continues nationwide mobilisation. No strike date has been declared; the item remains a risk rather than a confirmed nationwide action.",
+        "summary": "Organised labour treats 11 December as the deadline for the government to begin paying the N70,000 transport allowance and continues mobilisation. No dated strike call had been declared in the morning review, so this remains a risk rather than confirmed nationwide action.",
         "sources": [
           {
             "name": "Vanguard · joint labour bulletin and 4 December deadline",
@@ -7634,10 +7678,15 @@
             "name": "Vanguard · labour monitors new 11 December payment deadline",
             "url": "https://www.vanguardngr.com/2026/12/n70000-transport-relief-others-enough-of-broken-promises-labour-issues-friday-strike-notice/amp/",
             "published": "2026-12-06"
+          },
+          {
+            "name": "The Guardian Nigeria · labour monitors 11 December payment deadline",
+            "url": "https://guardian.ng/news/public-sector-workers-threaten-showdown-if-fg-misses-dec-11-allowance-deadline/",
+            "published": "2026-12-07"
           }
         ],
         "state": "risk",
-        "lastChecked": "2026-12-09",
+        "lastChecked": "2026-12-11",
         "category": "risk",
         "screening": {
           "decision": "watch",
@@ -7660,9 +7709,17 @@
             "sources": [
               "https://www.vanguardngr.com/2026/12/n70000-transport-relief-others-enough-of-broken-promises-labour-issues-friday-strike-notice/amp/"
             ]
+          },
+          {
+            "checked": "2026-12-11",
+            "status": "Payment deadline reached; no dated strike declared",
+            "summary": "The deadline fell on 11 December, but the morning review found no formal strike date or confirmed walkout. Continue watching for payment confirmation or a dated call.",
+            "sources": [
+              "https://guardian.ng/news/public-sector-workers-threaten-showdown-if-fg-misses-dec-11-allowance-deadline/"
+            ]
           }
         ],
-        "status": "Government payment deadline extended to 11 December; no strike declared"
+        "status": "11 December payment deadline reached; no dated strike declared in the morning review"
       },
       {
         "id": "canada-stm-constables-strike-mandate-20261202",
@@ -7946,8 +8003,8 @@
     "coverage": [
       {
         "region": "Europe",
-        "checkedAt": "2026-12-10",
-        "note": "Rechecked VW/IG Metall, suppliers, national confederations and transport sources. Corrected the Ouigo 8 December entry to cancelled after SEMAF’s 5 November agreement; the indefinite Magna Seating Vigo strike remains recorded, with only small and unquantified Volkswagen exposure reported. No new VW strike call was verified.",
+        "checkedAt": "2026-12-11",
+        "note": "Rechecked VW/IG Metall, suppliers, national confederations and transport sources. VW talks remain scheduled for 15 December and the peace obligation ends 31 December; no dated VW strike is called. Magna Seating Vigo remains recorded as ongoing, but no new primary-source status or Volkswagen disruption was verified.",
         "sources": [
           {
             "name": "CGT · 1 December public/private strike call",
@@ -8028,8 +8085,8 @@
       },
       {
         "region": "North America",
-        "checkedAt": "2026-12-10",
-        "note": "Rechecked automotive, national-sector, rail, port and aviation sources. TCRC requested federal conciliation in CN talks, but no strike has been called. No major US port or rail stoppage is active.",
+        "checkedAt": "2026-12-11",
+        "note": "Rechecked automotive, national-sector, rail, port and aviation sources. Highland Valley Copper remains on strike; the union reports productive bargaining that may extend into the weekend, but no tentative agreement or return-to-work date. CN conciliation remains a milestone, not a strike call.",
         "sources": [
           {
             "name": "United Steelworkers Canada · Highland Valley workers rally",
@@ -8078,19 +8135,19 @@
             "name": "ALPA · Porter pilots authorize strike if talks fail",
             "url": "https://www.alpa.org/press-room/2026/12/porter-pilots-vote-to-authorize-strike",
             "published": "2026-12-04"
+          },
+          {
+            "name": "Castanet · HVC bargaining reports progress and possible weekend extension",
+            "url": "https://www.castanetkamloops.net/news/Kamloops/640733/Highland-Valley-Copper-union-reports-progress-after-resumption-of-contract-talks",
+            "published": "2026-12-10"
           }
         ]
       },
       {
         "region": "South America",
-        "checkedAt": "2026-12-10",
-        "note": "Rechecked national, transport, port and automotive sources. Argentina’s 15–31 December ANAC airport action and 21 December CGT stoppage remain announced; no new cancellation or settlement was verified.",
+        "checkedAt": "2026-12-11",
+        "note": "Rechecked national, transport, port and automotive sources. Argentina’s 21 December CGT four-hour stoppage remains called, but transport participation is uneven: UTA leadership says buses will operate normally and other modal plans remain unresolved.",
         "sources": [
-          {
-            "name": "Infobae · interview with CGT co-leader Cristian Jerónimo",
-            "url": "https://www.infobae.com/politica/2026/11/29/la-cgt-ratifico-una-protesta-antes-de-fin-de-ano-y-advirtio-que-puede-terminar-una-medida-mucho-mas-grande/",
-            "published": "2026-11-29"
-          },
           {
             "name": "El Liberal · CGT plan before 20 December",
             "url": "https://www.elliberal.com.ar/nota/99552/2026/11/la-cgt-preve-jornada-nacional-de-protesta-antes-del-2012",
@@ -8158,13 +8215,18 @@
             "name": "Ciudad Prensa · drivers lift indefinite stoppage after agreement",
             "url": "https://ciudadprensa.com/nacional/choferes-levantan-paro-indefinido-tras-llegar-a-un-acuerdo-con-el-gobierno/",
             "published": "2026-12-08"
+          },
+          {
+            "name": "Infobae · transport-union participation remains uneven",
+            "url": "https://www.infobae.com/politica/2026/12/06/la-proxima-protesta-de-la-cgt-agita-el-debate-entre-los-gremios-del-transporte-mientras-otros-sectores-anticipan-medidas-mas-amplias/",
+            "published": "2026-12-06"
           }
         ]
       },
       {
         "region": "Asia",
-        "checkedAt": "2026-12-10",
-        "note": "Rechecked national, rail, transport and automotive sources. KORAIL confirmed the 10 December strike was postponed after a tentative agreement and normal service was expected. No new major call was verified elsewhere.",
+        "checkedAt": "2026-12-11",
+        "note": "Rechecked national, rail, transport and automotive sources. KORAIL services remain normal after the tentative agreement postponed the 10 December walkout; the member vote is still a ratification step, not a new strike call.",
         "sources": [
           {
             "name": "Yonhap · rail union and operator",
@@ -8245,8 +8307,8 @@
       },
       {
         "region": "Africa",
-        "checkedAt": "2026-12-10",
-        "note": "Rechecked national, industrial, freight and port sources. Cameroon’s road-transport notice remains undated ahead of 10 December talks. The apparently current APM Apapa article remains excluded as a recirculated historical report; no corroborated new terminal strike was verified.",
+        "checkedAt": "2026-12-11",
+        "note": "Rechecked national, industrial, freight and port sources. Nigeria’s 11 December allowance-payment deadline has arrived, but no dated strike was declared by the morning cutoff. Cameroon’s road-transport notice remains undated; no verified outcome from the 10 December talks was found.",
         "sources": [
           {
             "name": "The Guardian Nigeria · Joint National Public Service Negotiating Council",
@@ -8282,13 +8344,18 @@
             "name": "Vanguard · labour monitors new 11 December payment deadline",
             "url": "https://www.vanguardngr.com/2026/12/n70000-transport-relief-others-enough-of-broken-promises-labour-issues-friday-strike-notice/amp/",
             "published": "2026-12-06"
+          },
+          {
+            "name": "The Guardian Nigeria · labour monitors 11 December payment deadline",
+            "url": "https://guardian.ng/news/public-sector-workers-threaten-showdown-if-fg-misses-dec-11-allowance-deadline/",
+            "published": "2026-12-07"
           }
         ]
       },
       {
         "region": "Australia / Oceania",
-        "checkedAt": "2026-12-10",
-        "note": "Rechecked national, aviation, transport and industrial sources. The Border Express NSW 24-hour stoppage reached its scheduled end at 23:59 local on 10 December; no further dated action or settlement was verified. QantasLink A220 work bans remain called from 11 December without a walkout.",
+        "checkedAt": "2026-12-11",
+        "note": "Rechecked national, aviation, transport and industrial sources. QantasLink A220 pilot work bans began on 11 December, but no walkout or confirmed cancellation programme is reported. Border Express NSW’s 24-hour stoppage remains ended.",
         "sources": [
           {
             "name": "ARTC · Fair Work Commission decision",
@@ -8344,13 +8411,18 @@
             "name": "Transport Workers’ Union · Border Express NSW strike notice",
             "url": "https://www.twu.com.au/wp-content/uploads/2026/12/BEX-NSW-Strike.pdf",
             "published": "2026-12-07"
+          },
+          {
+            "name": "Kalkine · QantasLink A220 work bans begin",
+            "url": "https://kalkine.com.au/news/travel/qantas-airways-asxqan-how-will-a220-pilot-work-bans-affect-qantaslink",
+            "published": "2026-12-11"
           }
         ]
       }
     ],
-    "coverageNote": "Evening six-region review on 10 December: corrected the cancelled Ouigo 8 December action and closed the completed Border Express NSW 24-hour stoppage. Magna Seating Vigo remains the only new material supplier action identified today; no additional VW strike call or major general-strike change was verified.",
-    "refreshStatus": "Full six-region evening review completed on 2026-12-10; two transport records corrected or closed.",
-    "dailyTime": "19:00 Europe/Prague",
+    "coverageNote": "Morning six-region review on 11 December: rolled the calendar window forward; updated ongoing Teck bargaining, QantasLink work bans, Argentina’s transport-participation nuance and Nigeria’s still-undated deadline risk. No new dated Volkswagen strike or additional material supplier stoppage was verified.",
+    "refreshStatus": "Full six-region morning review completed on 2026-12-11.",
+    "dailyTime": "07:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -10192,6 +10264,34 @@
         "url": "https://www.semaf.org/informaciones/ouigo-firma-todas-reivindicaciones/",
         "published": "2026-11-05",
         "region": "Europe",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Castanet · HVC bargaining reports progress and possible weekend extension",
+        "url": "https://www.castanetkamloops.net/news/Kamloops/640733/Highland-Valley-Copper-union-reports-progress-after-resumption-of-contract-talks",
+        "published": "2026-12-10",
+        "region": "North America",
+        "priority": "VW / supplier"
+      },
+      {
+        "name": "Kalkine · QantasLink A220 work bans begin",
+        "url": "https://kalkine.com.au/news/travel/qantas-airways-asxqan-how-will-a220-pilot-work-bans-affect-qantaslink",
+        "published": "2026-12-11",
+        "region": "Australia / Oceania",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Infobae · transport-union participation remains uneven",
+        "url": "https://www.infobae.com/politica/2026/12/06/la-proxima-protesta-de-la-cgt-agita-el-debate-entre-los-gremios-del-transporte-mientras-otros-sectores-anticipan-medidas-mas-amplias/",
+        "published": "2026-12-06",
+        "region": "South America",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "The Guardian Nigeria · labour monitors 11 December payment deadline",
+        "url": "https://guardian.ng/news/public-sector-workers-threaten-showdown-if-fg-misses-dec-11-allowance-deadline/",
+        "published": "2026-12-07",
+        "region": "Africa",
         "priority": "Regional / nationwide"
       }
     ]
