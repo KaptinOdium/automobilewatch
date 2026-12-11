@@ -1,5 +1,5 @@
 {
-  "expectedRevision": 53,
+  "expectedRevision": 54,
   "snapshot": {
     "asOf": "2026-12-11",
     "rangeStart": "2026-12-11",
@@ -6511,9 +6511,9 @@
         "category": "strike",
         "relevance": "supplier",
         "region": "Europe",
-        "status": "Indefinite strike began on 10 December",
+        "status": "Indefinite strike continues; no settlement reported",
         "label": "Ongoing · automotive supplier",
-        "summary": "Workers at Magna Seating Vigo were called to an indefinite strike from 10 December after nine dismissals. CIG and CCOO called the action and CUT joined it. The plant has about 400 workers and makes metal seat structures and mechanisms. Local reporting identifies its main live production as seat frames for Stellantis Vigo, while also reporting two small projects for Volkswagen and Mercedes-Benz.",
+        "summary": "Workers at Magna Seating Vigo remain in an indefinite strike that began on 10 December after nine dismissals. CIG and CCOO called the action and CUT joined it. The plant has about 400 workers and makes metal seat structures and mechanisms. Local reporting identifies its main live production as seat frames for Stellantis Vigo, while also reporting two small projects for Volkswagen and Mercedes-Benz. A same-day follow-up still reported the strike but provided no participation figures, negotiation result or settlement.",
         "impact": "Potential supplier disruption at the named plant. The scale and destination of any Volkswagen production are not verified, and no Volkswagen line stoppage or delivery loss has been reported; the primary identified live contract is for Stellantis Vigo.",
         "sources": [
           {
@@ -6525,10 +6525,15 @@
             "name": "Atlántico · strike date and reported small Volkswagen project",
             "url": "https://www.atlantico.net/economia/convocada-huelga-indefinida-magna-seating-vigo_1_20261209-4524863.html",
             "published": "2026-12-09"
+          },
+          {
+            "name": "OcioVigo · same-day follow-up says indefinite strike remains active",
+            "url": "https://ociovigo.com/noticias/huelga-indefinida-magna-seating-vigo-porrino-despidos",
+            "published": "2026-12-11"
           }
         ],
         "state": "ongoing",
-        "lastChecked": "2026-12-10",
+        "lastChecked": "2026-12-11",
         "scope": "named-site",
         "screening": {
           "decision": "included",
@@ -6543,6 +6548,14 @@
             "sources": [
               "https://cadenaser.com/galicia/2026/12/09/magna-seating-vigo-convoca-una-huelga-indefinida-a-raiz-de-la-ola-de-despidos-radio-vigo/",
               "https://www.atlantico.net/economia/convocada-huelga-indefinida-magna-seating-vigo_1_20261209-4524863.html"
+            ]
+          },
+          {
+            "checked": "2026-12-11",
+            "status": "Indefinite strike continues; no settlement reported",
+            "summary": "A same-day follow-up still reports the indefinite action. It provides no participation figure, negotiation result, settlement or verified Volkswagen production impact.",
+            "sources": [
+              "https://ociovigo.com/noticias/huelga-indefinida-magna-seating-vigo-porrino-despidos"
             ]
           }
         ]
@@ -7725,7 +7738,7 @@
         "region": "Africa",
         "relevance": "nationwide",
         "title": "Nigeria: nationwide strike risk moves to 11 December payment deadline",
-        "summary": "Organised labour treats 11 December as the deadline for the government to begin paying the N70,000 transport allowance and continues mobilisation. No dated strike call had been declared in the morning review, so this remains a risk rather than confirmed nationwide action.",
+        "summary": "The 11 December deadline for the government to begin paying the N70,000 transport allowance has expired. As of the afternoon review, no official payment confirmation and no dated nationwide strike call had been identified, so this remains a risk rather than confirmed action.",
         "sources": [
           {
             "name": "Vanguard · joint labour bulletin and 4 December deadline",
@@ -7746,6 +7759,11 @@
             "name": "The Guardian Nigeria · labour monitors 11 December payment deadline",
             "url": "https://guardian.ng/news/public-sector-workers-threaten-showdown-if-fg-misses-dec-11-allowance-deadline/",
             "published": "2026-12-07"
+          },
+          {
+            "name": "Nigeria Startup Act · deadline expires without payment confirmation",
+            "url": "https://www.nigeriastartupact.ng/fg-%E2%82%A670000-transport-allowance-deadline-expires-today-as-nlc-threatens-nationwide-strike/",
+            "published": "2026-12-11"
           }
         ],
         "state": "risk",
@@ -7780,9 +7798,17 @@
             "sources": [
               "https://guardian.ng/news/public-sector-workers-threaten-showdown-if-fg-misses-dec-11-allowance-deadline/"
             ]
+          },
+          {
+            "checked": "2026-12-11",
+            "status": "Payment deadline expired; no dated strike announced",
+            "summary": "The 11 December deadline expired without an identified official payment confirmation. Labour had not announced a start date for nationwide action in the afternoon review.",
+            "sources": [
+              "https://www.nigeriastartupact.ng/fg-%E2%82%A670000-transport-allowance-deadline-expires-today-as-nlc-threatens-nationwide-strike/"
+            ]
           }
         ],
-        "status": "11 December payment deadline reached; no dated strike declared in the morning review"
+        "status": "11 December deadline expired; no payment confirmation or dated strike announced"
       },
       {
         "id": "canada-stm-constables-strike-mandate-20261202",
@@ -8061,19 +8087,56 @@
           "reason": "National road-transport strike notice is undated; monitor the 10 December talks for a dated call or settlement.",
           "exposureVerified": false
         }
+      },
+      {
+        "id": "ireland-aer-lingus-ballot-20261215",
+        "company": "Aer Lingus · Fórsa",
+        "country": "Ireland",
+        "region": "Europe",
+        "relevance": "logistics",
+        "scope": "airline",
+        "category": "risk",
+        "state": "ballot",
+        "title": "Aer Lingus: Fórsa industrial-action ballot",
+        "status": "Ballot closes 15 December; no action called",
+        "summary": "Fórsa is balloting Aer Lingus cabin crew and office staff over threatened compulsory redundancies. Voting closes at noon on 15 December. A positive vote would authorise industrial action up to and including strike, but no dated action has been announced; 22 December is only the earliest possible date under notice rules.",
+        "lastChecked": "2026-12-11",
+        "sources": [
+          {
+            "name": "Fórsa · official Aer Lingus ballot notice",
+            "url": "https://www.forsa.ie/aer-lingus-ballot-opens-over-compulsory-redundancy-threat/",
+            "published": "2026-12-10"
+          },
+          {
+            "name": "RTÉ · ballot timing and earliest possible action date",
+            "url": "https://www.rte.ie/news/business/2026/1211/1548567-aer-lingus-industrial-action/",
+            "published": "2026-12-11"
+          }
+        ],
+        "screening": {
+          "decision": "watch",
+          "reason": "A ballot authorises possible action but is not a confirmed strike call.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-11",
+            "status": "Ballot open; no strike called",
+            "summary": "The ballot closes on 15 December. Any industrial action would require a positive result and notice; no action date has been declared.",
+            "sources": [
+              "https://www.forsa.ie/aer-lingus-ballot-opens-over-compulsory-redundancy-threat/",
+              "https://www.rte.ie/news/business/2026/1211/1548567-aer-lingus-industrial-action/"
+            ]
+          }
+        ]
       }
     ],
     "coverage": [
       {
         "region": "Europe",
         "checkedAt": "2026-12-11",
-        "note": "Midday recheck of VW/IG Metall, suppliers, national confederations and transport sources. Added the confirmed 14 December Aviation Services and ADR Security actions at Rome Fiumicino/Ciampino and reverified Italy’s 18 December essential-road-freight stoppage. No new VW strike call or supplier escalation was verified.",
+        "note": "Evening recheck of VW/IG Metall, suppliers, national confederations and transport sources. Magna Seating Vigo remains on indefinite strike, but no participation figure, settlement or verified Volkswagen disruption was reported. Aer Lingus is conducting a ballot that closes 15 December; no action has been called. Existing dated transport actions remain unchanged.",
         "sources": [
-          {
-            "name": "9292 · all December regional-transport strikes cancelled",
-            "url": "https://9292.nl/en/news/staking-streekvervoer-december-public-transport-strike/",
-            "published": "2026-12-01"
-          },
           {
             "name": "FIM-CISL · Marelli group-wide strike call",
             "url": "https://www.fim-cisl.it/2026/12/01/marelli-sciopero-di-gruppo-per-chiedere-trasparenza-e-responsabilita-sul-futuro-piano-industriale/",
@@ -8083,11 +8146,6 @@
             "name": "CGT Loir-et-Cher · sixth week of Bosch Vendôme strike",
             "url": "https://www.cgtud41.fr/actus/c/0/i/98857901/1er-decembre-2026-poursuite-de-la-journee-bosch",
             "published": "2026-12-01"
-          },
-          {
-            "name": "Rai News · 4 December Italian general strike",
-            "url": "https://www.rainews.it/articoli/2026/12/domani-4-dicembre-sciopero-generale-scuola-e-trasporti-chi-si-ferma-90f43303-0a81-4f19-84e4-8eecd58d1a3e.html",
-            "published": "2026-12-04"
           },
           {
             "name": "Qualitair&Sea · Marseille-Fos tug notices from 8 and 11 December",
@@ -8142,6 +8200,16 @@
             "name": "USB Lavoro Privato · December freight mobilisation and strike dates",
             "url": "https://www.usb.it/leggi-notizia/trasporto-merci-e-logistica-dal-2-al-31-dicembre-al-via-la-mobilitazione-nazionale-di-usb-autisti-riuniti-online-il-vademecum-e-i-moduli-scaricabili-per-agire-in-totale-tutela-legale-e-sindacale-1207.html",
             "published": "2026-12-04"
+          },
+          {
+            "name": "OcioVigo · same-day Magna Seating Vigo strike follow-up",
+            "url": "https://ociovigo.com/noticias/huelga-indefinida-magna-seating-vigo-porrino-despidos",
+            "published": "2026-12-11"
+          },
+          {
+            "name": "Fórsa · official Aer Lingus industrial-action ballot",
+            "url": "https://www.forsa.ie/aer-lingus-ballot-opens-over-compulsory-redundancy-threat/",
+            "published": "2026-12-10"
           }
         ]
       },
@@ -8370,7 +8438,7 @@
       {
         "region": "Africa",
         "checkedAt": "2026-12-11",
-        "note": "Rechecked national, industrial, freight and port sources. Nigeria’s 11 December allowance-payment deadline has arrived, but no dated strike was declared by the morning cutoff. Cameroon’s road-transport notice remains undated; no verified outcome from the 10 December talks was found.",
+        "note": "Evening recheck of national, industrial, freight and port sources. Nigeria’s 11 December allowance-payment deadline expired without identified payment confirmation, but labour had not announced a dated nationwide strike; the item remains a risk. No other new confirmed action, cancellation or settlement was verified.",
         "sources": [
           {
             "name": "The Guardian Nigeria · Joint National Public Service Negotiating Council",
@@ -8411,6 +8479,11 @@
             "name": "The Guardian Nigeria · labour monitors 11 December payment deadline",
             "url": "https://guardian.ng/news/public-sector-workers-threaten-showdown-if-fg-misses-dec-11-allowance-deadline/",
             "published": "2026-12-07"
+          },
+          {
+            "name": "Nigeria Startup Act · allowance deadline expires",
+            "url": "https://www.nigeriastartupact.ng/fg-%E2%82%A670000-transport-allowance-deadline-expires-today-as-nlc-threatens-nationwide-strike/",
+            "published": "2026-12-11"
           }
         ]
       },
@@ -8482,9 +8555,9 @@
         ]
       }
     ],
-    "coverageNote": "Midday six-region follow-up on 11 December: added Rome airport ground-handling/security strikes for 14 December and refreshed the confirmed Italian essential-road-freight call for 18 December. No new VW/supplier strike, major general-strike change, settlement or cancellation was verified.",
-    "refreshStatus": "Full six-region review refreshed at midday on 2026-12-11; one transport event added and one reverified.",
-    "dailyTime": "13:00 Europe/Prague",
+    "coverageNote": "Evening six-region review on 11 December: rechecked Volkswagen Group, suppliers, general/national-sector and transport action. Magna Seating Vigo remains on indefinite strike without a reported settlement or verified VW disruption; Aer Lingus remains a ballot, not a strike call; Nigeria’s payment deadline expired without a dated general-strike declaration. No other material change was verified.",
+    "refreshStatus": "Full six-region evening review refreshed on 2026-12-11; one supplier status reverified and two undated risks clarified.",
+    "dailyTime": "19:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -10369,6 +10442,38 @@
         "published": "2026-12-04",
         "region": "Europe",
         "priority": "Regional / nationwide"
+      },
+      {
+        "name": "OcioVigo · same-day Magna Seating Vigo strike follow-up",
+        "url": "https://ociovigo.com/noticias/huelga-indefinida-magna-seating-vigo-porrino-despidos",
+        "published": "2026-12-11",
+        "region": "Europe",
+        "country": "Spain",
+        "priority": "Volkswagen Group / supplier"
+      },
+      {
+        "name": "Fórsa · official Aer Lingus industrial-action ballot",
+        "url": "https://www.forsa.ie/aer-lingus-ballot-opens-over-compulsory-redundancy-threat/",
+        "published": "2026-12-10",
+        "region": "Europe",
+        "country": "Ireland",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "RTÉ · Aer Lingus ballot and earliest possible action date",
+        "url": "https://www.rte.ie/news/business/2026/1211/1548567-aer-lingus-industrial-action/",
+        "published": "2026-12-11",
+        "region": "Europe",
+        "country": "Ireland",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Nigeria Startup Act · allowance deadline expires",
+        "url": "https://www.nigeriastartupact.ng/fg-%E2%82%A670000-transport-allowance-deadline-expires-today-as-nlc-threatens-nationwide-strike/",
+        "published": "2026-12-11",
+        "region": "Africa",
+        "country": "Nigeria",
+        "priority": "Nationwide / cross-sector"
       }
     ]
   }
