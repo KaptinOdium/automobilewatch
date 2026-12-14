@@ -1,5 +1,5 @@
 {
-  "expectedRevision": 55,
+  "expectedRevision": 56,
   "snapshot": {
     "asOf": "2026-12-14",
     "rangeStart": "2026-12-14",
@@ -96,7 +96,7 @@
         "scope": "named-sites",
         "state": "ongoing",
         "status": "Strike continues; bargaining resumes on 14 December after progress but no deal",
-        "summary": "More than 1,200 workers remain on strike at Highland Valley Copper. The parties made progress during five days of bargaining, paused for the weekend and agreed to resume talks on 14 December. Several major issues remain unresolved; no tentative agreement, ratification vote or return-to-work date has been announced.",
+        "summary": "More than 1,200 workers remain on strike at Highland Valley Copper while bargaining resumes on 14 December. A labour-arbitration decision made public this weekend found that Teck had relied too heavily on outside contractors, one of the dispute’s central issues. Several major bargaining items remain unresolved; no tentative agreement, ratification vote or return-to-work date has been announced.",
         "impact": "Confirmed copper and molybdenum supply disruption with reduced-capacity operations and previously reported terminal spillovers. Current Volkswagen purchasing exposure and any delivery loss remain unverified.",
         "lastChecked": "2026-12-14",
         "reviewedAt": "2026-11-11T14:02:00+01:00",
@@ -144,10 +144,6 @@
             "published": "2026-11-26"
           },
           {
-            "name": "British Columbia Labour Relations Board · scheduled hearings",
-            "url": "https://lrb.my.salesforce-sites.com/hearings"
-          },
-          {
             "name": "CFJC Today · Teck and USW agree to resume bargaining",
             "url": "https://cfjctoday.com/2026/12/01/usw-7619-teck-resources-set-to-resume-bargaining-next-week/",
             "published": "2026-12-01"
@@ -171,6 +167,11 @@
             "name": "CFJC Today · HVC talks pause after fruitful week and resume 14 December",
             "url": "https://cfjctoday.com/2026/12/11/contract-talks-between-usw-7619-teck-resources-to-continue-monday-after-fruitful-week/",
             "published": "2026-12-11"
+          },
+          {
+            "name": "Castanet · HVC workers win contracting-out arbitration",
+            "url": "https://www.castanetkamloops.net/news/Kamloops/640958/Striking-Highland-Valley-Copper-workers-win-arbitration-over-contracted-work",
+            "published": "2026-12-14"
           }
         ],
         "screening": {
@@ -259,7 +260,7 @@
         "scope": "named-site",
         "category": "strike",
         "state": "ongoing",
-        "summary": "Reporting on 10 December says a large majority of the Bosch Vendôme workforce remains mobilised after seven weeks against the proposed sale of the steering-column site without firm activity or employment guarantees. French parliamentary debate on 8 December also described the indefinite strike as continuing while negotiations resumed and the state monitored the proposed buyer. Stellantis is a named customer; Volkswagen exposure and current outbound-delivery loss remain unverified.",
+        "summary": "Bosch Vendôme’s indefinite strike remains active after seven weeks. On 14 December, the CGT called supporters to the picket for 15 December, when Bosch management is expected to announce its decision on the proposed sale of the steering-column plant. The union continues to demand firm activity and employment guarantees. Stellantis is a named customer; Volkswagen exposure and current outbound-delivery loss remain unverified.",
         "screening": {
           "decision": "candidate",
           "reason": "The named plant has an ongoing strike and restricted gate access. Check the exact Vendôme site in P-Mat orders for the last 12 months and ask about outbound deliveries.",
@@ -300,6 +301,11 @@
             "name": "French National Assembly · government response on continuing Bosch Vendôme strike",
             "url": "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-mardi-08-decembre-2026",
             "published": "2026-12-08"
+          },
+          {
+            "name": "CGT Loir-et-Cher · Bosch picket ahead of management decision",
+            "url": "https://www.cgtud41.fr/actus/c/0/i/98995892/bosch-les-salarie-es-en-lutte-comptent-sur-vous",
+            "published": "2026-12-14"
           }
         ],
         "region": "Europe",
@@ -6778,17 +6784,22 @@
         "region": "Europe",
         "status": "Confirmed negotiation date",
         "label": "Confirmed negotiation date",
-        "summary": "Volkswagen confirms a further negotiating round on 15 December in Zwickau.",
+        "summary": "Volkswagen and IG Metall hold the second bargaining round in Zwickau on 15 December. IG Metall is demanding binding long-term product and site commitments and has called a rally alongside the talks. The peace obligation runs through 31 December; the rally and negotiations are not a current strike call.",
         "impact": "Direct VW bargaining checkpoint before the reported expiry of the peace obligation. This announcement does not schedule a strike.",
         "sources": [
           {
             "name": "Volkswagen Group · company announcement",
             "url": "https://www.volkswagen-group.com/en/press-releases/second-revision-talk-volkswagen-ag-and-ig-metall-agree-to-open-negotiations-20757",
             "published": "2026-10-23"
+          },
+          {
+            "name": "IG Metall · demands before second Volkswagen bargaining round",
+            "url": "https://nieder-sachsen-anhalt.igmetall.de/Aktuelles/2026/2026-12-14-ig-metall-fordert-vom-vorstand-ein-belastbares-bekenntnis-zu-made-in-germany",
+            "published": "2026-12-14"
           }
         ],
         "state": "milestone",
-        "lastChecked": "2026-12-11",
+        "lastChecked": "2026-12-14",
         "scope": "company",
         "screening": {
           "decision": "watch",
@@ -7676,6 +7687,32 @@
           "reason": "Dated logistics action at a named freight site; operational impact remains unverified.",
           "exposureVerified": false
         }
+      },
+      {
+        "id": "liberia-national-transport-20261214",
+        "title": "Liberia: nationwide commercial-transport shutdown",
+        "company": "National Collaborating Transport Unions of Liberia",
+        "country": "Liberia",
+        "region": "Africa",
+        "relevance": "logistics",
+        "category": "strike",
+        "state": "ongoing",
+        "date": "2026-12-14",
+        "endDate": "2026-12-14",
+        "lastChecked": "2026-12-14",
+        "summary": "Liberia’s national transport coalition ordered commercial motorbikes, tricycles, taxis, buses, trucks, tankers and heavy equipment off the road from 06:00 to 18:00 on 14 December over alleged excessive ticketing, checkpoints, towing fees and vehicle impoundment. Same-day local reporting described commuters facing a day without taxis, buses and motorbikes, while police accepted voluntary withdrawal of services but warned against road obstruction. Participation and freight losses were not yet quantified; no Volkswagen-specific impact was reported.",
+        "sources": [
+          {
+            "name": "FrontPage Africa · nationwide transport shutdown call and police response",
+            "url": "https://frontpageafricaonline.com/liberia-faces-nationwide-transport-shutdown-as-union-protests-police-checkpoints-ticketing-practices/",
+            "published": "2026-12-14"
+          },
+          {
+            "name": "The People News · NCTUL 06:00–18:00 nationwide withdrawal",
+            "url": "https://thepeoplenewsonline.com/fifth-protest-in-less-than-2yr-the-same-anger-commercial-drivers-set-to-strike-again/",
+            "published": "2026-12-14"
+          }
+        ]
       }
     ],
     "watchlist": [
@@ -8108,7 +8145,7 @@
         "scope": "company collective bargaining",
         "state": "risk",
         "status": "No strike call; talks continue as the no-strike obligation ends 31 December",
-        "summary": "IG Metall says a settlement before year-end is unrealistic and has proposed 7 January 2027 for a third bargaining round, after the already scheduled 15 December meeting in Zwickau. The contractual no-strike obligation runs through 31 December. This is a negotiation risk, not a strike call; no Volkswagen stoppage date has been declared.",
+        "summary": "IG Metall says the 15 December Zwickau meeting is the second and likely final bargaining round before the peace obligation ends on 31 December. It is demanding binding product and site commitments and warns that warning strikes are possible from January if Volkswagen does not change course. This remains a negotiation risk, not a dated strike call.",
         "impact": "Potential Volkswagen labour risk from January; no dated action or production interruption is confirmed.",
         "sources": [
           {
@@ -8125,9 +8162,14 @@
             "name": "IG Metall Zwickau · no VW agreement expected before year-end",
             "url": "https://zwickau.igmetall.de/aktuelles/2026/20261207einigungvw-haustarifrunde2026nochnichtrealistisch",
             "published": "2026-12-07"
+          },
+          {
+            "name": "IG Metall · demands before second Volkswagen bargaining round",
+            "url": "https://nieder-sachsen-anhalt.igmetall.de/Aktuelles/2026/2026-12-14-ig-metall-fordert-vom-vorstand-ein-belastbares-bekenntnis-zu-made-in-germany",
+            "published": "2026-12-14"
           }
         ],
-        "lastChecked": "2026-12-09",
+        "lastChecked": "2026-12-14",
         "screening": {
           "decision": "watch",
           "reason": "Talks and an expiring no-strike obligation do not establish a dated stoppage.",
@@ -8467,13 +8509,8 @@
       {
         "region": "Europe",
         "checkedAt": "2026-12-14",
-        "note": "Rechecked VW bargaining, automotive suppliers, national confederations and transport. Bosch Vendôme remains in a seventh strike week; Magna and Teijin have no verified settlement or new VW delivery impact. Added Chiltern Rail’s 14 December action, France’s 15 December Social Security-sector call and the GLS Pratosardo freight-site entry; Rome airport actions reached their scheduled date.",
+        "note": "Rechecked VW bargaining, automotive suppliers, national confederations and transport. Bosch Vendôme’s indefinite strike remains active before a 15 December management decision; the 15 December Volkswagen meeting is still talks plus a rally, not a strike call. Magna and Teijin have no verified settlement or new VW delivery impact.",
         "sources": [
-          {
-            "name": "BX1 / Belga · skeyes conciliation begins after strike notice",
-            "url": "https://bx1.be/categories/news/debut-de-la-procedure-de-conciliation-chez-skeyes/",
-            "published": "2026-12-02"
-          },
           {
             "name": "Maritima · Marseille-Fos tug stoppage begins 8 December",
             "url": "https://maritima.fr/actualites/social/bouches-du-rhone/17308/port-de-marseille-fos-nouvelle-greve-de-72-heures-reconductible-des-remorqueurs",
@@ -8498,11 +8535,6 @@
             "name": "Atlántico · strike date and reported small Volkswagen project",
             "url": "https://www.atlantico.net/economia/convocada-huelga-indefinida-magna-seating-vigo_1_20261209-4524863.html",
             "published": "2026-12-09"
-          },
-          {
-            "name": "SEMAF · Ouigo agreement cancels remaining strike dates",
-            "url": "https://www.semaf.org/informaciones/ouigo-firma-todas-reivindicaciones/",
-            "published": "2026-11-05"
           },
           {
             "name": "Italian Ministry of Infrastructure and Transport · official strike register",
@@ -8542,13 +8574,23 @@
             "name": "Mediapart · Bosch Vendôme strike enters seventh week",
             "url": "https://www.mediapart.fr/journal/economie-et-social/101226/l-usine-bosch-de-vendome-sept-semaines-de-greve-contre-une-vente-aux-allures-d-enterrement",
             "published": "2026-12-10"
+          },
+          {
+            "name": "IG Metall · demands before second Volkswagen bargaining round",
+            "url": "https://nieder-sachsen-anhalt.igmetall.de/Aktuelles/2026/2026-12-14-ig-metall-fordert-vom-vorstand-ein-belastbares-bekenntnis-zu-made-in-germany",
+            "published": "2026-12-14"
+          },
+          {
+            "name": "CGT Loir-et-Cher · Bosch picket ahead of management decision",
+            "url": "https://www.cgtud41.fr/actus/c/0/i/98995892/bosch-les-salarie-es-en-lutte-comptent-sur-vous",
+            "published": "2026-12-14"
           }
         ]
       },
       {
         "region": "North America",
         "checkedAt": "2026-12-14",
-        "note": "Rechecked automotive, national-sector, rail, port and aviation sources. Highland Valley Copper remains on strike and bargaining resumes 14 December after progress but without a deal. Porter pilots reached a legal strike position, but no required 72-hour notice or dated action was announced. CN conciliation remains talks, not a strike call.",
+        "note": "Rechecked automotive, national-sector, rail, port and aviation sources. Highland Valley Copper remains on strike; a new arbitration ruling favored the union on contracting out while bargaining resumed, but no settlement was announced. Porter pilots still had no required 72-hour notice. CN conciliation remains talks, not a strike call.",
         "sources": [
           {
             "name": "United Steelworkers Canada · Highland Valley workers rally",
@@ -8612,13 +8654,18 @@
             "name": "PAX News · Porter talks continue without strike notice",
             "url": "https://www.paxnews.com/news/airline/porter-pilots-no-strike-notice-yet-talks-continue-whats-next",
             "published": "2026-12-12"
+          },
+          {
+            "name": "Castanet · HVC workers win contracting-out arbitration",
+            "url": "https://www.castanetkamloops.net/news/Kamloops/640958/Striking-Highland-Valley-Copper-workers-win-arbitration-over-contracted-work",
+            "published": "2026-12-14"
           }
         ]
       },
       {
         "region": "South America",
         "checkedAt": "2026-12-14",
-        "note": "Rechecked national confederations, transport, ports and automotive sources. Argentina’s 21 December CGT four-hour stoppage remains called; no cancellation or broader general-strike conversion was verified. A same-day report of an interior bus stoppage was not added because date/day details conflicted and authoritative corroboration was incomplete.",
+        "note": "Rechecked national confederations, transport, ports and automotive sources. Argentina’s 21 December CGT four-hour stoppage remains called, with regional participation confirmed; no cancellation or broader general-strike conversion was verified. No fresh major port or automotive stoppage was confirmed.",
         "sources": [
           {
             "name": "El Liberal · CGT plan before 20 December",
@@ -8698,7 +8745,7 @@
       {
         "region": "Asia",
         "checkedAt": "2026-12-14",
-        "note": "Rechecked national, rail, port, aviation, automotive and commercial-transport sources. KORAIL’s 10 December strike remains postponed after tentative agreement. Assam’s commercial-transport deadline is retained only as a watch risk because no fresh confirmation of strike resumption on 14 December was found.",
+        "note": "Rechecked national, rail, port, aviation, automotive and commercial-transport sources. KORAIL’s 10 December strike remains postponed after tentative agreement. No fresh confirmation that Assam’s commercial-transport action resumed on 14 December was found, so the deadline remains a watch risk rather than a strike entry.",
         "sources": [
           {
             "name": "Yonhap · union ratification result",
@@ -8780,7 +8827,7 @@
       {
         "region": "Africa",
         "checkedAt": "2026-12-14",
-        "note": "Rechecked national, public-service, road-freight, port and aviation sources. Nigeria’s federal allowance payments commenced, easing the immediate trigger, but an undated end-December risk remains. The Douala–N’Djamena/Bangui freight strike ended after a government agreement. Kenya’s threatened aviation notice remains a risk until formally issued.",
+        "note": "Rechecked national, public-service, road-freight, port and aviation sources. Added Liberia’s 14 December nationwide commercial-transport shutdown. Nigeria’s federal allowance payments have begun but an end-December risk remains undated; Kenya’s threatened aviation notice remains a risk until formally issued.",
         "sources": [
           {
             "name": "The Guardian Nigeria · Joint National Public Service Negotiating Council",
@@ -8841,13 +8888,23 @@
             "name": "The Star Kenya · KAWU notice deadline",
             "url": "https://www.the-star.co.ke/news/2026-12-11-kawu-threatens-fresh-strike-as-talks-with-kcaa-stall",
             "published": "2026-12-11"
+          },
+          {
+            "name": "FrontPage Africa · Liberia nationwide transport shutdown",
+            "url": "https://frontpageafricaonline.com/liberia-faces-nationwide-transport-shutdown-as-union-protests-police-checkpoints-ticketing-practices/",
+            "published": "2026-12-14"
+          },
+          {
+            "name": "The People News · Liberia 06:00–18:00 transport withdrawal",
+            "url": "https://thepeoplenewsonline.com/fifth-protest-in-less-than-2yr-the-same-anger-commercial-drivers-set-to-strike-again/",
+            "published": "2026-12-14"
           }
         ]
       },
       {
         "region": "Australia / Oceania",
         "checkedAt": "2026-12-14",
-        "note": "Rechecked national, aviation, transport, freight and industrial sources. QantasLink A220 pilot work bans continue without stoppages or confirmed customer disruption. No new major strike, settlement or cancellation was verified in Australia or New Zealand.",
+        "note": "Rechecked aviation, national-sector, transport and port sources. QantasLink A220 pilots’ protected work bans continue without a reported stoppage, cancellation or new end date; no additional major strike call or Volkswagen-specific disruption was verified.",
         "sources": [
           {
             "name": "ARTC · Fair Work Commission decision",
@@ -8917,9 +8974,9 @@
         ]
       }
     ],
-    "coverageNote": "Morning six-region review on 14 December: advanced the three-month window; rechecked Volkswagen/IG Metall, key suppliers, general and national-sector action, and transport/logistics. Bosch Vendôme and Teck HVC remain on strike without settlement or verified VW disruption. Nigeria’s immediate payment trigger eased, Cameroon’s cross-border freight strike ended, and new dated UK rail, French Social Security-sector and Italian freight-site actions were added. Ballots, threatened notices and unconfirmed deadline resumptions remain in watchlist.",
-    "refreshStatus": "Full six-region morning review refreshed on 2026-12-14; three events added, one ended freight action reconstructed, and active/undated risks reclassified.",
-    "dailyTime": "07:00 Europe/Prague",
+    "coverageNote": "Follow-up six-region review on 14 December: added Liberia’s nationwide commercial-transport shutdown; confirmed Bosch Vendôme’s indefinite strike remains active before a 15 December management decision; and recorded a union-favourable contracting-out ruling during the ongoing Teck HVC strike. Volkswagen’s 15 December Zwickau round remains talks and a rally, with any warning-strike risk separated into January.",
+    "refreshStatus": "Full six-region follow-up refreshed on 2026-12-14; one transport event added and three material VW/supplier records updated without converting talks, rallies or ballots into strike calls.",
+    "dailyTime": "13:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
