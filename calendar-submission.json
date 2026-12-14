@@ -1,5 +1,5 @@
 {
-  "expectedRevision": 56,
+  "expectedRevision": 57,
   "snapshot": {
     "asOf": "2026-12-14",
     "rangeStart": "2026-12-14",
@@ -7696,11 +7696,11 @@
         "region": "Africa",
         "relevance": "logistics",
         "category": "strike",
-        "state": "ongoing",
+        "state": "cancelled",
         "date": "2026-12-14",
         "endDate": "2026-12-14",
         "lastChecked": "2026-12-14",
-        "summary": "Liberia’s national transport coalition ordered commercial motorbikes, tricycles, taxis, buses, trucks, tankers and heavy equipment off the road from 06:00 to 18:00 on 14 December over alleged excessive ticketing, checkpoints, towing fees and vehicle impoundment. Same-day local reporting described commuters facing a day without taxis, buses and motorbikes, while police accepted voluntary withdrawal of services but warned against road obstruction. Participation and freight losses were not yet quantified; no Volkswagen-specific impact was reported.",
+        "summary": "The National Collaborating Transport Unions of Liberia called off the nationwide 06:00–18:00 transport shutdown planned for 14 December after the transport minister met union leaders and requested 48 hours to engage police, justice and traffic-management authorities. The cancellation report says the stoppage was prevented; earlier same-day reports that treated the call as active are retained for history. No Volkswagen-specific impact was reported.",
         "sources": [
           {
             "name": "FrontPage Africa · nationwide transport shutdown call and police response",
@@ -7711,8 +7711,88 @@
             "name": "The People News · NCTUL 06:00–18:00 nationwide withdrawal",
             "url": "https://thepeoplenewsonline.com/fifth-protest-in-less-than-2yr-the-same-anger-commercial-drivers-set-to-strike-again/",
             "published": "2026-12-14"
+          },
+          {
+            "name": "Independent Probe News · transport unions call off nationwide strike",
+            "url": "https://independentprobenews.com/2026/12/14/liberia-transport-unions-call-off-mondays-nationwide-strike-after-transport-ministers-intervention/",
+            "published": "2026-12-14"
           }
-        ]
+        ],
+        "status": "Called off after ministerial intervention",
+        "label": "Cancelled",
+        "impact": "The planned nationwide withdrawal of taxis, buses, trucks and tankers was called off before the reported action window produced a verified shutdown."
+      },
+      {
+        "id": "india-assam-transport-20261222",
+        "date": "2026-12-22",
+        "endDate": "2026-12-23",
+        "title": "India: Assam 48-hour statewide commercial-transport shutdown",
+        "country": "India",
+        "company": "All Assam Motor Transport Association",
+        "site": "Assam",
+        "category": "strike",
+        "relevance": "logistics",
+        "region": "Asia",
+        "status": "Conditional 48-hour strike call",
+        "label": "Announced",
+        "summary": "The All Assam Motor Transport Association announced a conditional 48-hour statewide chakka bandh for 22–23 December if the state government does not resolve disputes over vehicle-location tracking devices, speed limiters, installation costs, fitness certification and related enforcement within seven days. This replaces the earlier unconfirmed warning of resumption from 14 December.",
+        "impact": "Potential statewide disruption to commercial passenger and freight transport in Assam. No Volkswagen-specific exposure or production impact has been verified.",
+        "sources": [
+          {
+            "name": "Asomiya Pratidin · AAMTA announces conditional 48-hour shutdown from 22 December",
+            "url": "https://www.asomiyapratidin.in/homepage/aamta-pressmeet-breaking-12909013",
+            "published": "2026-12-14"
+          },
+          {
+            "name": "Indian Opinion · 22–23 December Assam transport call",
+            "url": "https://indianopinion.org/assam-transport-association-threatens-48-hour-bandh-from-22-december/",
+            "published": "2026-12-14"
+          }
+        ],
+        "state": "announced",
+        "lastChecked": "2026-12-14",
+        "scope": "subnational",
+        "screening": {
+          "decision": "monitor",
+          "reason": "A dated statewide commercial-transport strike call is confirmed; cancellation or settlement remains possible.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": []
+      },
+      {
+        "id": "vw-hannover-20270107",
+        "date": "2027-01-07",
+        "title": "VW AG–IG Metall talks · Hannover",
+        "country": "Germany",
+        "company": "Volkswagen AG",
+        "site": "Hannover",
+        "category": "milestone",
+        "relevance": "vw",
+        "region": "Europe",
+        "status": "Reported negotiation date",
+        "label": "Negotiation date",
+        "summary": "Volkswagen and IG Metall are reported to have scheduled a further bargaining round in Hannover for 7 January, after the 15 December Zwickau meeting and after the peace obligation expires on 31 December. This is a negotiation milestone, not a strike call.",
+        "impact": "Direct Volkswagen bargaining checkpoint during the January warning-strike risk window; no stoppage date has been announced.",
+        "sources": [
+          {
+            "name": "Handelsblatt · VW talks scheduled to continue 7 January in Hannover",
+            "url": "https://www.handelsblatt.com/unternehmen/industrie/volkswagen-dieses-suv-verschaerft-den-tarifstreit-bei-vw/100275960.html",
+            "published": "2026-12-14"
+          },
+          {
+            "name": "IG Metall · Volkswagen bargaining background and January risk window",
+            "url": "https://www.igmetall.de/tarif/tarifrunden/tarifrunde-volkswagen-2026"
+          }
+        ],
+        "state": "milestone",
+        "lastChecked": "2026-12-14",
+        "scope": "company",
+        "screening": {
+          "decision": "watch",
+          "reason": "A negotiation milestone is not confirmed stoppage.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": []
       }
     ],
     "watchlist": [
@@ -8145,7 +8225,7 @@
         "scope": "company collective bargaining",
         "state": "risk",
         "status": "No strike call; talks continue as the no-strike obligation ends 31 December",
-        "summary": "IG Metall says the 15 December Zwickau meeting is the second and likely final bargaining round before the peace obligation ends on 31 December. It is demanding binding product and site commitments and warns that warning strikes are possible from January if Volkswagen does not change course. This remains a negotiation risk, not a dated strike call.",
+        "summary": "The 15 December Zwickau meeting is the second bargaining round before the peace obligation ends on 31 December. IG Metall demands binding product and site commitments and warns that warning strikes are possible from January if Volkswagen does not change course. Current reporting now lists 7 January in Hannover as the next scheduled round. This remains negotiation risk, not a dated strike call.",
         "impact": "Potential Volkswagen labour risk from January; no dated action or production interruption is confirmed.",
         "sources": [
           {
@@ -8166,6 +8246,11 @@
           {
             "name": "IG Metall · demands before second Volkswagen bargaining round",
             "url": "https://nieder-sachsen-anhalt.igmetall.de/Aktuelles/2026/2026-12-14-ig-metall-fordert-vom-vorstand-ein-belastbares-bekenntnis-zu-made-in-germany",
+            "published": "2026-12-14"
+          },
+          {
+            "name": "Handelsblatt · VW talks scheduled to continue 7 January in Hannover",
+            "url": "https://www.handelsblatt.com/unternehmen/industrie/volkswagen-dieses-suv-verschaerft-den-tarifstreit-bei-vw/100275960.html",
             "published": "2026-12-14"
           }
         ],
@@ -8487,14 +8572,19 @@
         "region": "Asia",
         "relevance": "logistics",
         "scope": "statewide commercial transport",
-        "state": "risk",
-        "status": "Association threatened resumption from 14 December; fresh confirmation not found",
-        "summary": "AAMTA temporarily suspended its late-November statewide commercial-transport strike after a 45-day compliance reprieve and set 11 December as the deadline for remaining demands, warning it could resume action from 14 December. The morning review found no fresh source confirming that the strike actually resumed, so it remains a risk rather than an active event.",
+        "state": "ended",
+        "status": "Superseded by dated 22–23 December call",
+        "summary": "The earlier undated warning that Assam commercial-transport action could resume from 14 December did not materialise as a verified stoppage on that date. AAMTA has instead announced a conditional 48-hour statewide chakka bandh for 22–23 December; the dated call is tracked separately.",
         "sources": [
           {
             "name": "NorthEast Now · AAMTA suspends strike and sets 11 December deadline",
             "url": "https://nenow.in/north-east-news/assam/assam-transport-association-withdraws-statewide-strike-gives-government-until-december-11-to-meet-demands.html",
             "published": "2026-11-27"
+          },
+          {
+            "name": "Asomiya Pratidin · AAMTA announces conditional 48-hour shutdown from 22 December",
+            "url": "https://www.asomiyapratidin.in/homepage/aamta-pressmeet-breaking-12909013",
+            "published": "2026-12-14"
           }
         ],
         "lastChecked": "2026-12-14",
@@ -8502,14 +8592,15 @@
           "decision": "watch",
           "reason": "The deadline passed, but actual resumption has not been verified.",
           "exposureVerified": false
-        }
+        },
+        "label": "Superseded"
       }
     ],
     "coverage": [
       {
         "region": "Europe",
         "checkedAt": "2026-12-14",
-        "note": "Rechecked VW bargaining, automotive suppliers, national confederations and transport. Bosch Vendôme’s indefinite strike remains active before a 15 December management decision; the 15 December Volkswagen meeting is still talks plus a rally, not a strike call. Magna and Teijin have no verified settlement or new VW delivery impact.",
+        "note": "Evening recheck: Volkswagen’s 15 December Zwickau round remains talks plus a rally, not a strike. Reporting now lists 7 January in Hannover as the next bargaining date after the peace obligation expires. Bosch Vendôme remains active before tomorrow’s management decision; no Magna or Teijin settlement was verified.",
         "sources": [
           {
             "name": "Maritima · Marseille-Fos tug stoppage begins 8 December",
@@ -8590,7 +8681,7 @@
       {
         "region": "North America",
         "checkedAt": "2026-12-14",
-        "note": "Rechecked automotive, national-sector, rail, port and aviation sources. Highland Valley Copper remains on strike; a new arbitration ruling favored the union on contracting out while bargaining resumed, but no settlement was announced. Porter pilots still had no required 72-hour notice. CN conciliation remains talks, not a strike call.",
+        "note": "Evening recheck: Highland Valley Copper remains on strike with no tentative agreement or return-to-work announcement found after talks resumed. Porter pilots still had no verified 72-hour strike notice. No fresh major US, Canadian or Mexican port, rail or automotive stoppage was confirmed.",
         "sources": [
           {
             "name": "United Steelworkers Canada · Highland Valley workers rally",
@@ -8665,7 +8756,7 @@
       {
         "region": "South America",
         "checkedAt": "2026-12-14",
-        "note": "Rechecked national confederations, transport, ports and automotive sources. Argentina’s 21 December CGT four-hour stoppage remains called, with regional participation confirmed; no cancellation or broader general-strike conversion was verified. No fresh major port or automotive stoppage was confirmed.",
+        "note": "Evening recheck: Argentina’s 21 December CGT four-hour nationwide stoppage remains called; no cancellation, settlement or conversion into a full-day general strike was verified. No fresh major port or automotive stoppage was confirmed.",
         "sources": [
           {
             "name": "El Liberal · CGT plan before 20 December",
@@ -8745,17 +8836,12 @@
       {
         "region": "Asia",
         "checkedAt": "2026-12-14",
-        "note": "Rechecked national, rail, port, aviation, automotive and commercial-transport sources. KORAIL’s 10 December strike remains postponed after tentative agreement. No fresh confirmation that Assam’s commercial-transport action resumed on 14 December was found, so the deadline remains a watch risk rather than a strike entry.",
+        "note": "Evening recheck: AAMTA replaced its unconfirmed 14 December resumption warning with a conditional 48-hour Assam commercial-transport shutdown for 22–23 December. KORAIL’s 10 December strike remains postponed after tentative agreement; no additional major automotive or port action was confirmed.",
         "sources": [
           {
             "name": "Yonhap · union ratification result",
             "url": "https://en.yna.co.kr/view/AEN20261128001800320",
             "published": "2026-11-28"
-          },
-          {
-            "name": "GMA News · MANIBELA strike window",
-            "url": "https://www.gmanetwork.com/news/topstories/nation/1010564/manibela-extends-transport-strike-until-wednesday-november-25-2026/story/",
-            "published": "2026-11-24"
           },
           {
             "name": "Aju Press · 2 December KORAIL delay update",
@@ -8821,13 +8907,18 @@
             "name": "NorthEast Now · Assam strike suspension and resumption warning",
             "url": "https://nenow.in/north-east-news/assam/assam-transport-association-withdraws-statewide-strike-gives-government-until-december-11-to-meet-demands.html",
             "published": "2026-11-27"
+          },
+          {
+            "name": "Asomiya Pratidin · AAMTA announces 22–23 December shutdown",
+            "url": "https://www.asomiyapratidin.in/homepage/aamta-pressmeet-breaking-12909013",
+            "published": "2026-12-14"
           }
         ]
       },
       {
         "region": "Africa",
         "checkedAt": "2026-12-14",
-        "note": "Rechecked national, public-service, road-freight, port and aviation sources. Added Liberia’s 14 December nationwide commercial-transport shutdown. Nigeria’s federal allowance payments have begun but an end-December risk remains undated; Kenya’s threatened aviation notice remains a risk until formally issued.",
+        "note": "Evening recheck corrected Liberia’s 14 December nationwide commercial-transport call to cancelled after transport-minister intervention. Nigeria’s end-December risk and Kenya’s threatened aviation notice remain undated risks, not confirmed strikes.",
         "sources": [
           {
             "name": "The Guardian Nigeria · Joint National Public Service Negotiating Council",
@@ -8898,13 +8989,18 @@
             "name": "The People News · Liberia 06:00–18:00 transport withdrawal",
             "url": "https://thepeoplenewsonline.com/fifth-protest-in-less-than-2yr-the-same-anger-commercial-drivers-set-to-strike-again/",
             "published": "2026-12-14"
+          },
+          {
+            "name": "Independent Probe News · Liberia transport shutdown called off",
+            "url": "https://independentprobenews.com/2026/12/14/liberia-transport-unions-call-off-mondays-nationwide-strike-after-transport-ministers-intervention/",
+            "published": "2026-12-14"
           }
         ]
       },
       {
         "region": "Australia / Oceania",
         "checkedAt": "2026-12-14",
-        "note": "Rechecked aviation, national-sector, transport and port sources. QantasLink A220 pilots’ protected work bans continue without a reported stoppage, cancellation or new end date; no additional major strike call or Volkswagen-specific disruption was verified.",
+        "note": "Evening recheck: QantasLink A220 pilots’ protected work bans continue without a reported stoppage, cancellation or new end date. No fresh major strike call, settlement or Volkswagen-specific disruption was verified.",
         "sources": [
           {
             "name": "ARTC · Fair Work Commission decision",
@@ -8974,9 +9070,9 @@
         ]
       }
     ],
-    "coverageNote": "Follow-up six-region review on 14 December: added Liberia’s nationwide commercial-transport shutdown; confirmed Bosch Vendôme’s indefinite strike remains active before a 15 December management decision; and recorded a union-favourable contracting-out ruling during the ongoing Teck HVC strike. Volkswagen’s 15 December Zwickau round remains talks and a rally, with any warning-strike risk separated into January.",
-    "refreshStatus": "Full six-region follow-up refreshed on 2026-12-14; one transport event added and three material VW/supplier records updated without converting talks, rallies or ballots into strike calls.",
-    "dailyTime": "13:00 Europe/Prague",
+    "coverageNote": "Evening six-region review on 14 December: corrected Liberia’s nationwide transport call to cancelled after ministerial intervention; added a conditional 48-hour Assam commercial-transport shutdown for 22–23 December and retired the earlier undated resumption risk; and added Volkswagen’s reported 7 January Hannover bargaining checkpoint while keeping talks separate from strike calls.",
+    "refreshStatus": "Full six-region evening review refreshed on 2026-12-14; two dated records added, one major transport call cancelled, and one undated risk superseded.",
+    "dailyTime": "19:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
