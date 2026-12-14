@@ -1,9 +1,9 @@
 {
-  "expectedRevision": 54,
+  "expectedRevision": 55,
   "snapshot": {
-    "asOf": "2026-12-11",
-    "rangeStart": "2026-12-11",
-    "rangeEnd": "2027-03-10",
+    "asOf": "2026-12-14",
+    "rangeStart": "2026-12-14",
+    "rangeEnd": "2027-03-13",
     "events": [
       {
         "id": "nigeria-apmt-apapa-dockworkers-20261202",
@@ -95,10 +95,10 @@
         "relevance": "supplier",
         "scope": "named-sites",
         "state": "ongoing",
-        "status": "Strike continues; bargaining reports progress and may extend into weekend",
-        "summary": "More than 1,200 workers remain on strike at Highland Valley Copper. USW Local 7619 reported productive bargaining on pensions, contracting out and outstanding issues, and said talks could extend into the weekend if needed. No tentative agreement, ratification vote or return-to-work date has been announced.",
+        "status": "Strike continues; bargaining resumes on 14 December after progress but no deal",
+        "summary": "More than 1,200 workers remain on strike at Highland Valley Copper. The parties made progress during five days of bargaining, paused for the weekend and agreed to resume talks on 14 December. Several major issues remain unresolved; no tentative agreement, ratification vote or return-to-work date has been announced.",
         "impact": "Confirmed copper and molybdenum supply disruption with reduced-capacity operations and previously reported terminal spillovers. Current Volkswagen purchasing exposure and any delivery loss remain unverified.",
-        "lastChecked": "2026-12-11",
+        "lastChecked": "2026-12-14",
         "reviewedAt": "2026-11-11T14:02:00+01:00",
         "sources": [
           {
@@ -171,6 +171,11 @@
             "name": "Castanet · HVC bargaining reports progress and possible weekend extension",
             "url": "https://www.castanetkamloops.net/news/Kamloops/640733/Highland-Valley-Copper-union-reports-progress-after-resumption-of-contract-talks",
             "published": "2026-12-10"
+          },
+          {
+            "name": "CFJC Today · HVC talks pause after fruitful week and resume 14 December",
+            "url": "https://cfjctoday.com/2026/12/11/contract-talks-between-usw-7619-teck-resources-to-continue-monday-after-fruitful-week/",
+            "published": "2026-12-11"
           }
         ],
         "screening": {
@@ -230,6 +235,14 @@
             "sources": [
               "https://www.castanetkamloops.net/news/Kamloops/640733/Highland-Valley-Copper-union-reports-progress-after-resumption-of-contract-talks"
             ]
+          },
+          {
+            "checked": "2026-12-14",
+            "status": "Strike continues; bargaining resumes without a deal",
+            "summary": "The parties reported progress and agreed to resume negotiations on 14 December, but major issues remain and no tentative agreement or return-to-work plan has been announced.",
+            "sources": [
+              "https://cfjctoday.com/2026/12/11/contract-talks-between-usw-7619-teck-resources-to-continue-monday-after-fruitful-week/"
+            ]
           }
         ],
         "id": "canada-hvc-20261024",
@@ -251,7 +264,7 @@
         "scope": "named-site",
         "category": "strike",
         "state": "ongoing",
-        "summary": "CGT Loir-et-Cher reported the Bosch Vendôme picket continuing on 1 December for a sixth week. The site makes passenger-vehicle steering columns and Stellantis is a named customer; Volkswagen exposure and current outbound-delivery loss remain unverified.",
+        "summary": "Reporting on 10 December says a large majority of the Bosch Vendôme workforce remains mobilised after seven weeks against the proposed sale of the steering-column site without firm activity or employment guarantees. French parliamentary debate on 8 December also described the indefinite strike as continuing while negotiations resumed and the state monitored the proposed buyer. Stellantis is a named customer; Volkswagen exposure and current outbound-delivery loss remain unverified.",
         "screening": {
           "decision": "candidate",
           "reason": "The named plant has an ongoing strike and restricted gate access. Check the exact Vendôme site in P-Mat orders for the last 12 months and ask about outbound deliveries.",
@@ -282,12 +295,22 @@
             "name": "CGT Loir-et-Cher · sixth week of Bosch Vendôme strike",
             "url": "https://www.cgtud41.fr/actus/c/0/i/98857901/1er-decembre-2026-poursuite-de-la-journee-bosch",
             "published": "2026-12-01"
+          },
+          {
+            "name": "Mediapart · Bosch Vendôme strike enters seventh week",
+            "url": "https://www.mediapart.fr/journal/economie-et-social/101226/l-usine-bosch-de-vendome-sept-semaines-de-greve-contre-une-vente-aux-allures-d-enterrement",
+            "published": "2026-12-10"
+          },
+          {
+            "name": "French National Assembly · government response on continuing Bosch Vendôme strike",
+            "url": "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-mardi-08-decembre-2026",
+            "published": "2026-12-08"
           }
         ],
         "region": "Europe",
-        "lastChecked": "2026-12-08",
+        "lastChecked": "2026-12-14",
         "relevance": "supplier",
-        "status": "Indefinite strike continues into a sixth week",
+        "status": "Indefinite strike continues into a seventh week",
         "label": "Indefinite strike continues into a sixth week",
         "evidenceHistory": [
           {
@@ -296,6 +319,15 @@
             "summary": "CGT Loir-et-Cher reported the Bosch Vendôme picket continuing on 1 December for a sixth week. The site makes passenger-vehicle steering columns and Stellantis is a named customer; Volkswagen exposure and current outbound-delivery loss remain unverified.",
             "sources": [
               "https://www.cgtud41.fr/actus/c/0/i/98857901/1er-decembre-2026-poursuite-de-la-journee-bosch"
+            ]
+          },
+          {
+            "checked": "2026-12-14",
+            "status": "Indefinite strike continues into a seventh week",
+            "summary": "A large majority of the workforce remains mobilised; negotiations have resumed around the proposed sale, but no settlement or verified Volkswagen delivery impact is reported.",
+            "sources": [
+              "https://www.mediapart.fr/journal/economie-et-social/101226/l-usine-bosch-de-vendome-sept-semaines-de-greve-contre-une-vente-aux-allures-d-enterrement",
+              "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-mardi-08-decembre-2026"
             ]
           }
         ]
@@ -6573,9 +6605,9 @@
         "state": "ongoing",
         "date": "2026-12-11",
         "endDate": null,
-        "status": "Protected work bans began on 11 December; no walkout",
+        "status": "Protected work bans continue; no stoppages announced",
         "label": "Ongoing · work bans, not a stoppage",
-        "summary": "About 250 National Jet Systems pilots operating QantasLink A220 services began protected industrial action on 11 December. Measures ban work on rostered days off or leave, duties beginning earlier or ending later than rostered, and tasks outside rostered hours. No work stoppage is called and Qantas says it does not expect customer impact.",
+        "summary": "About 250 National Jet Systems pilots operating QantasLink A220 services continue protected work bans that began on 11 December. The measures cover days off, duties outside rostered hours and off-roster tasks; they do not include work stoppages. Qantas said it had contingency plans and did not anticipate customer impact.",
         "impact": "Potential roster-driven delays on QantasLink A220 routes; no blanket grounding, confirmed cancellations or international disruption are established.",
         "sources": [
           {
@@ -6592,9 +6624,14 @@
             "name": "Kalkine · QantasLink A220 work bans begin",
             "url": "https://kalkine.com.au/news/travel/qantas-airways-asxqan-how-will-a220-pilot-work-bans-affect-qantaslink",
             "published": "2026-12-11"
+          },
+          {
+            "name": "ABC News · QantasLink A220 work bans begin without stoppages",
+            "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372",
+            "published": "2026-12-11"
           }
         ],
-        "lastChecked": "2026-12-11",
+        "lastChecked": "2026-12-14",
         "screening": {
           "decision": "internal",
           "reason": "Dated protected work bans; explicitly not a work stoppage at this stage.",
@@ -6608,6 +6645,14 @@
             "sources": [
               "https://www.twu.com.au/press/all-qantas-group-pilot-unions-to-take-action-as-joyce-era-tactics-at-airline-remain/",
               "https://kalkine.com.au/news/travel/qantas-airways-asxqan-how-will-a220-pilot-work-bans-affect-qantaslink"
+            ]
+          },
+          {
+            "checked": "2026-12-14",
+            "status": "Work bans continue; no stoppages announced",
+            "summary": "The protected action remains limited to work bans; no walkout or confirmed customer disruption has been announced.",
+            "sources": [
+              "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
             ]
           }
         ]
@@ -6679,10 +6724,10 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "airport services",
-        "state": "announced",
-        "status": "Aviation Services 24-hour strike plus ADR Security 10:00–18:00 on 14 December",
+        "state": "ongoing",
+        "status": "Scheduled actions active on 14 December; participation and flight impact unconfirmed",
         "label": "Announced · Rome airport services",
-        "summary": "Italy’s transport-strike register lists a 24-hour FAST-Confsal strike by Aviation Services staff at Rome Fiumicino and Ciampino on 14 December, alongside an eight-hour ADR Security stoppage from 10:00 to 18:00. These are airport ground-handling and security actions at the two named Rome airports, not a nationwide aviation shutdown.",
+        "summary": "The official-derived Italian strike register still lists a 24-hour Aviation Services ground-handling action at Rome Fiumicino and Ciampino on 14 December and an ADR Security action from 10:00 to 18:00. The calls remain active on the date, but participation levels and flight cancellations have not yet been verified.",
         "impact": "Potential check-in, baggage, boarding and security delays at Fiumicino and Ciampino. Flight cancellations are not automatic, protected flight windows apply, and no Volkswagen freight impact is confirmed.",
         "sources": [
           {
@@ -6693,9 +6738,14 @@
           {
             "name": "Fiumicino.it · Rome airport strike register summary",
             "url": "https://www.fiumicino.it/scioperi"
+          },
+          {
+            "name": "Scioperi Italia · official-derived live register for 14 December Rome airport actions",
+            "url": "https://scioperiitalia.it/",
+            "published": "2026-12-14"
           }
         ],
-        "lastChecked": "2026-12-11",
+        "lastChecked": "2026-12-14",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated airport-services actions at Rome’s two main airports; scope is site-specific despite national register classification.",
@@ -6709,6 +6759,14 @@
             "sources": [
               "https://scioperi.mit.gov.it/mit2/public/scioperi",
               "https://www.fiumicino.it/scioperi"
+            ]
+          },
+          {
+            "checked": "2026-12-14",
+            "status": "Strike calls active on scheduled date",
+            "summary": "The register continues to list both Rome airport actions; participation and actual flight impact remain unverified.",
+            "sources": [
+              "https://scioperiitalia.it/"
             ]
           }
         ]
@@ -7463,6 +7521,166 @@
         "endDate": "2027-02-26",
         "startAt": "2027-02-25T12:00:00Z",
         "endAt": "2027-02-26T11:59:00Z"
+      },
+      {
+        "id": "cameroon-douala-corridors-20261130",
+        "date": "2026-11-30",
+        "endDate": "2026-12-11",
+        "title": "Cameroon: Douala–N’Djamena and Douala–Bangui freight-corridor strike",
+        "company": "Road-transport unions · Ministry of Transport",
+        "site": "Douala–N’Djamena and Douala–Bangui corridors",
+        "country": "Cameroon",
+        "region": "Africa",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "cross-border freight corridors",
+        "state": "ended",
+        "status": "Strike lifted on 11 December after government agreement",
+        "label": "Ended · cross-border freight corridors",
+        "summary": "Around forty transport unions ended a strike that began on 30 November and affected freight movement from Douala toward Chad and the Central African Republic. After government talks, a second digital platform was authorised to issue freight documents alongside BGFT, addressing a central union demand.",
+        "impact": "Cross-border truck movements resumed on the two corridors. No direct Volkswagen production impact was identified.",
+        "sources": [
+          {
+            "name": "Agence Gabonaise de Presse · corridor strike ended after government deal",
+            "url": "https://agpgabon.ga/cameroun-les-transporteurs-des-corridors-douala-ndjamena-et-douala-bangui-mettent-fin-a-leur-greve/",
+            "published": "2026-12-12"
+          },
+          {
+            "name": "Actu Cameroun · ministry meeting lifts road-transport strike call",
+            "url": "https://actucameroun.com/2026/12/12/transports-routiers-le-mot-dordre-de-greve-est-leve/",
+            "published": "2026-12-12"
+          }
+        ],
+        "lastChecked": "2026-12-14",
+        "screening": {
+          "decision": "included",
+          "reason": "Confirmed ended strike on two major cross-border freight corridors.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-14",
+            "status": "Strike ended",
+            "summary": "The 30 November action was lifted on 11 December after the government authorised a second freight-document platform.",
+            "sources": [
+              "https://agpgabon.ga/cameroun-les-transporteurs-des-corridors-douala-ndjamena-et-douala-bangui-mettent-fin-a-leur-greve/",
+              "https://actucameroun.com/2026/12/12/transports-routiers-le-mot-dordre-de-greve-est-leve/"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "uk-chiltern-rail-20261214",
+        "date": "2026-12-14",
+        "endDate": "2026-12-14",
+        "title": "UK: Chiltern Railways train managers’ 24-hour strike",
+        "company": "Chiltern Railways · RMT",
+        "site": "Chiltern Railways network",
+        "country": "United Kingdom",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "regional rail",
+        "state": "ongoing",
+        "status": "24-hour strike underway with limited route suspensions",
+        "label": "Ongoing · regional rail",
+        "summary": "RMT train managers are taking 24-hour strike action on 14 December over proposed driver-only operation on East West Rail. Chiltern expects more than 90% of services to run, but no Chiltern trains operate between Stratford-upon-Avon and Leamington Spa or north of Birmingham Moor Street.",
+        "impact": "Confirmed passenger-rail route suspensions and timetable changes; no direct automotive-freight or Volkswagen impact identified.",
+        "sources": [
+          {
+            "name": "RMT · official 24-hour Chiltern strike call",
+            "url": "https://www.rmt.org.uk/news/further-strike-on-chiltern-against-driver-only-operation/",
+            "published": "2026-12-10"
+          },
+          {
+            "name": "Chiltern Railways · service plan for 14 December",
+            "url": "https://www.chilternrailways.co.uk/industrialaction",
+            "published": "2026-12-08"
+          },
+          {
+            "name": "National Rail · live route impacts",
+            "url": "https://www.nationalrail.co.uk/disruptions/chiltern-railways-industrial-action-20261207/",
+            "published": "2026-12-14"
+          }
+        ],
+        "lastChecked": "2026-12-14",
+        "screening": {
+          "decision": "included",
+          "reason": "Confirmed dated rail strike with service suspensions.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-14",
+            "status": "Strike underway",
+            "summary": "National Rail confirms the industrial action is affecting specified Chiltern routes while most services continue.",
+            "sources": [
+              "https://www.nationalrail.co.uk/disruptions/chiltern-railways-industrial-action-20261207/"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "france-social-security-20261215",
+        "date": "2026-12-15",
+        "endDate": "2026-12-15",
+        "title": "France: national Social Security bodies strike",
+        "company": "Social Security bodies · inter-union call",
+        "site": "Social Security organisations nationwide",
+        "country": "France",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "nationwide",
+        "scope": "national-sector",
+        "state": "announced",
+        "status": "National-sector strike and rallies called for 15 December",
+        "label": "Announced · national sector",
+        "summary": "The social-security-sector inter-union campaign calls all staff in Social Security bodies to strike and rally on 15 December over pay and the value of the salary point. The call is nationwide within the sector, not a general strike across the whole economy.",
+        "impact": "Potential disruption to Social Security administrative services; no direct automotive or freight impact established.",
+        "sources": [
+          {
+            "name": "CGT Fédération des Organismes Sociaux · national-sector strike call",
+            "url": "https://orgasociaux.cgt.fr/mediatheque/pour-nos-salaires-le-15-decembre-tous-en-greve-et-aux-rassemblements/",
+            "published": "2026-12-04"
+          }
+        ],
+        "lastChecked": "2026-12-14",
+        "screening": {
+          "decision": "included",
+          "reason": "Confirmed nationwide sector call with a dated strike day.",
+          "exposureVerified": false
+        }
+      },
+      {
+        "id": "italy-gls-pratosardo-20261214",
+        "date": "2026-12-14",
+        "endDate": "2026-12-15",
+        "title": "Italy: MNS Trasporti action at GLS Pratosardo",
+        "company": "MNS Trasporti · GLS Italy Pratosardo · FILT-CGIL",
+        "site": "GLS Italy operational site, Pratosardo, Sardinia",
+        "country": "Italy",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "named freight site",
+        "state": "announced",
+        "status": "Action listed for 14–15 December; participation and hours unconfirmed",
+        "label": "Announced · freight site",
+        "summary": "The official-derived Italian strike register lists FILT-CGIL action by MNS Trasporti personnel operating at the GLS Italy site in Pratosardo across 14–15 December. The register does not publish hours, participation or verified shipment impact.",
+        "impact": "Potential local parcel/freight disruption at the named Sardinia site; no Volkswagen exposure identified.",
+        "sources": [
+          {
+            "name": "Scioperi Italia · official-derived freight strike register",
+            "url": "https://scioperiitalia.it/",
+            "published": "2026-12-14"
+          }
+        ],
+        "lastChecked": "2026-12-14",
+        "screening": {
+          "decision": "included",
+          "reason": "Dated logistics action at a named freight site; operational impact remains unverified.",
+          "exposureVerified": false
+        }
       }
     ],
     "watchlist": [
@@ -7569,9 +7787,9 @@
         "relevance": "nationwide",
         "scope": "nationwide",
         "category": "risk",
-        "state": "risk",
+        "state": "ended",
         "title": "Nigeria: public-service unions renew undated strike threat",
-        "summary": "The trade-union side of Nigeria’s Joint National Public Service Negotiating Council warned on 29 November that industrial action could resume after November salaries omitted the transport allowance agreed on 27 October. No strike date or confirmed participation by private manufacturers was identified.",
+        "summary": "This earlier undated public-service threat has been superseded by the December allowance-risk record. Federal transport and peculiar-allowance payments commenced, while remaining end-of-month demands continue under the newer watch entry; no dated nationwide strike was announced.",
         "sources": [
           {
             "name": "Tribune · reporting of union statement",
@@ -7587,15 +7805,20 @@
             "name": "Imo Media Hub · mobilisation statement",
             "url": "https://www.imomediahub.org/article.php?slug=labour-threatens-fresh-strike-over-unpaid-70000-transport-allowance",
             "published": "2026-11-29"
+          },
+          {
+            "name": "Vanguard · payments begin and remaining demands move to month-end",
+            "url": "https://www.vanguardngr.com/2026/12/labour-issues-fresh-ultimatum-to-fg-govs-over-pending-entitlements/",
+            "published": "2026-12-14"
           }
         ],
-        "lastChecked": "2026-12-08",
+        "lastChecked": "2026-12-14",
         "screening": {
           "decision": "watch",
           "reason": "A renewed threat remains undated. Monitor for a dated call or settlement.",
           "exposureVerified": false
         },
-        "status": "Public-service unions threaten to revive industrial action; no date announced",
+        "status": "Superseded by the December allowance-risk record after federal payments commenced",
         "evidenceHistory": [
           {
             "lastChecked": "2026-11-26",
@@ -7607,6 +7830,14 @@
                 "url": "https://tribuneonlineng.com/strike-workers-on-red-alert-as-fg-organised-labours-meeting-ends-in-deadlock/amp/",
                 "published": "2026-10-22"
               }
+            ]
+          },
+          {
+            "checked": "2026-12-14",
+            "status": "Superseded after payments commenced",
+            "summary": "The earlier undated non-payment threat is closed as a separate item; residual risk is retained in the newer December entry.",
+            "sources": [
+              "https://www.vanguardngr.com/2026/12/labour-issues-fresh-ultimatum-to-fg-govs-over-pending-entitlements/"
             ]
           }
         ]
@@ -7737,8 +7968,8 @@
         "country": "Nigeria",
         "region": "Africa",
         "relevance": "nationwide",
-        "title": "Nigeria: nationwide strike risk moves to 11 December payment deadline",
-        "summary": "The 11 December deadline for the government to begin paying the N70,000 transport allowance has expired. As of the afternoon review, no official payment confirmation and no dated nationwide strike call had been identified, so this remains a risk rather than confirmed action.",
+        "title": "Nigeria: allowance payments begin; remaining demands carry end-December risk",
+        "summary": "Organised labour acknowledged that federal transport and peculiar-allowance payments had begun, resolving the immediate 11 December non-payment trigger. It set a fresh end-of-December deadline for federal, state and local governments to implement remaining commitments, but announced no strike date. The item remains a risk rather than confirmed action.",
         "sources": [
           {
             "name": "Vanguard · joint labour bulletin and 4 December deadline",
@@ -7764,10 +7995,15 @@
             "name": "Nigeria Startup Act · deadline expires without payment confirmation",
             "url": "https://www.nigeriastartupact.ng/fg-%E2%82%A670000-transport-allowance-deadline-expires-today-as-nlc-threatens-nationwide-strike/",
             "published": "2026-12-11"
+          },
+          {
+            "name": "Vanguard · payments begin and labour sets undated end-December ultimatum",
+            "url": "https://www.vanguardngr.com/2026/12/labour-issues-fresh-ultimatum-to-fg-govs-over-pending-entitlements/",
+            "published": "2026-12-14"
           }
         ],
         "state": "risk",
-        "lastChecked": "2026-12-11",
+        "lastChecked": "2026-12-14",
         "category": "risk",
         "screening": {
           "decision": "watch",
@@ -7806,9 +8042,17 @@
             "sources": [
               "https://www.nigeriastartupact.ng/fg-%E2%82%A670000-transport-allowance-deadline-expires-today-as-nlc-threatens-nationwide-strike/"
             ]
+          },
+          {
+            "checked": "2026-12-14",
+            "status": "Payments commenced; fresh ultimatum remains undated",
+            "summary": "Labour acknowledged commencement of federal payments and shifted attention to remaining commitments and state/local implementation by month-end. No dated strike was declared.",
+            "sources": [
+              "https://www.vanguardngr.com/2026/12/labour-issues-fresh-ultimatum-to-fg-govs-over-pending-entitlements/"
+            ]
           }
         ],
-        "status": "11 December deadline expired; no payment confirmation or dated strike announced"
+        "status": "Federal payments commenced; fresh end-December ultimatum remains undated"
       },
       {
         "id": "canada-stm-constables-strike-mandate-20261202",
@@ -7981,22 +8225,37 @@
         "relevance": "logistics",
         "scope": "airline",
         "state": "risk",
-        "status": "Legal strike position begins 14 December; no 72-hour notice filed",
-        "summary": "Porter pilots authorized strike action and could enter a legal strike position after the cooling-off period. A stoppage would still require a 72-hour notice, which had not been filed at the 7 December check. This is a ballot and legal-risk window, not a confirmed strike call.",
+        "status": "Legal strike position reached; no 72-hour notice publicly announced",
+        "summary": "Porter pilots entered a legal strike position on 14 December, but no 72-hour strike notice or tentative agreement had been publicly announced in the latest review. Talks continued through the weekend; every day without notice pushes any possible walkout later. This remains a risk, not a strike call.",
         "impact": "Potential holiday-period aviation disruption; all operations remain normal until a valid notice is issued.",
         "sources": [
           {
             "name": "ALPA · Porter pilots authorize strike if talks fail",
             "url": "https://www.alpa.org/press-room/2026/12/porter-pilots-vote-to-authorize-strike",
             "published": "2026-12-04"
+          },
+          {
+            "name": "PAX News · Porter talks continue without strike notice",
+            "url": "https://www.paxnews.com/news/airline/porter-pilots-no-strike-notice-yet-talks-continue-whats-next",
+            "published": "2026-12-12"
           }
         ],
-        "lastChecked": "2026-12-09",
+        "lastChecked": "2026-12-14",
         "screening": {
           "decision": "watch",
           "reason": "Strike authorization and legal position without a filed notice are risk-only.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-14",
+            "status": "Legal strike position reached; no notice announced",
+            "summary": "The cooling-off period ended, but no required 72-hour notice or dated walkout has been announced.",
+            "sources": [
+              "https://www.paxnews.com/news/airline/porter-pilots-no-strike-notice-yet-talks-continue-whats-next"
+            ]
+          }
+        ]
       },
       {
         "id": "belgium-skeyes-notice-window-20261209",
@@ -8071,22 +8330,37 @@
         "relevance": "logistics",
         "scope": "national road transport",
         "category": "risk",
-        "state": "risk",
-        "status": "Strike notice filed; government talks scheduled for 10 December, but no stoppage date announced",
-        "summary": "Cameroon’s transport ministry called national road-transport representatives to talks in Yaoundé on 10 December after ASDETRO-Intersyndicale filed a strike notice on 5 November. The published communiqué does not identify a strike date or confirm a nationwide shutdown, so this remains a watchlist risk rather than a strike call.",
+        "state": "ended",
+        "status": "Notice converted to corridor action; strike lifted after 10 December talks",
+        "summary": "The earlier road-transport notice developed into freight-corridor action that had begun on 30 November. About forty unions lifted the strike after government talks authorised a second platform to issue freight documents alongside BGFT. The completed action is preserved as a dated event.",
         "sources": [
           {
             "name": "Actu Cameroun · ministry calls road unions to talks after strike notice",
             "url": "https://actucameroun.com/2026/12/07/preavis-de-greve-dans-le-transport-routier-ngalle-bibehe-convoque-les-syndicats-a-une-concertation/",
             "published": "2026-12-07"
+          },
+          {
+            "name": "Actu Cameroun · road-transport strike call lifted after ministry talks",
+            "url": "https://actucameroun.com/2026/12/12/transports-routiers-le-mot-dordre-de-greve-est-leve/",
+            "published": "2026-12-12"
           }
         ],
-        "lastChecked": "2026-12-09",
+        "lastChecked": "2026-12-14",
         "screening": {
           "decision": "watch",
           "reason": "National road-transport strike notice is undated; monitor the 10 December talks for a dated call or settlement.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-14",
+            "status": "Strike lifted after government agreement",
+            "summary": "The undated notice is closed; the actual 30 November–11 December corridor action is recorded separately as an ended event.",
+            "sources": [
+              "https://actucameroun.com/2026/12/12/transports-routiers-le-mot-dordre-de-greve-est-leve/"
+            ]
+          }
+        ]
       },
       {
         "id": "ireland-aer-lingus-ballot-20261215",
@@ -8099,8 +8373,8 @@
         "state": "risk",
         "title": "Aer Lingus: Fórsa industrial-action ballot",
         "status": "Ballot closes 15 December; no action called",
-        "summary": "Fórsa is balloting Aer Lingus cabin crew and office staff over threatened compulsory redundancies. Voting closes at noon on 15 December. A positive vote would authorise industrial action up to and including strike, but no dated action has been announced; 22 December is only the earliest possible date under notice rules.",
-        "lastChecked": "2026-12-11",
+        "summary": "Fórsa is balloting just over 2,000 Aer Lingus cabin-crew and office-based members over threatened compulsory redundancies. Voting closes at noon on 15 December and the union disputes committee will then decide whether to serve notice. No action has been called; 22 December is only the earliest possible date if a positive ballot is followed by notice.",
+        "lastChecked": "2026-12-14",
         "sources": [
           {
             "name": "Fórsa · official Aer Lingus ballot notice",
@@ -8111,6 +8385,11 @@
             "name": "RTÉ · ballot timing and earliest possible action date",
             "url": "https://www.rte.ie/news/business/2026/1211/1548567-aer-lingus-industrial-action/",
             "published": "2026-12-11"
+          },
+          {
+            "name": "Fórsa · official Aer Lingus ballot and decision timetable",
+            "url": "https://www.forsa.ie/ballot-aer-lingus-members/",
+            "published": "2026-12-09"
           }
         ],
         "screening": {
@@ -8127,31 +8406,74 @@
               "https://www.forsa.ie/aer-lingus-ballot-opens-over-compulsory-redundancy-threat/",
               "https://www.rte.ie/news/business/2026/1211/1548567-aer-lingus-industrial-action/"
             ]
+          },
+          {
+            "checked": "2026-12-14",
+            "status": "Ballot still open; no strike called",
+            "summary": "The ballot remains open until noon on 15 December. No notice or dated industrial action has been issued.",
+            "sources": [
+              "https://www.forsa.ie/ballot-aer-lingus-members/"
+            ]
           }
         ]
+      },
+      {
+        "id": "kenya-kcaa-strike-notice-deadline-20261215",
+        "title": "Kenya aviation: KAWU threatens seven-day strike notice",
+        "company": "Kenya Aviation Workers Union · KCAA",
+        "country": "Kenya",
+        "region": "Africa",
+        "relevance": "logistics",
+        "scope": "civil aviation authority",
+        "state": "risk",
+        "status": "CBA deadline 15 December; no formal strike notice yet",
+        "summary": "KAWU says it will issue a formal seven-day strike notice on 15 December if three outstanding collective agreements with KCAA are not concluded. No notice or dated stoppage has yet been issued, so this remains a watchlist risk.",
+        "sources": [
+          {
+            "name": "The Star Kenya · KAWU sets 15 December notice deadline",
+            "url": "https://www.the-star.co.ke/news/2026-12-11-kawu-threatens-fresh-strike-as-talks-with-kcaa-stall",
+            "published": "2026-12-11"
+          }
+        ],
+        "lastChecked": "2026-12-14",
+        "screening": {
+          "decision": "watch",
+          "reason": "A threatened notice is not a confirmed strike call.",
+          "exposureVerified": false
+        }
+      },
+      {
+        "id": "india-assam-transport-deadline-20261214",
+        "title": "India: Assam commercial-transport strike resumption risk",
+        "company": "All Assam Motor Transport Association",
+        "country": "India",
+        "region": "Asia",
+        "relevance": "logistics",
+        "scope": "statewide commercial transport",
+        "state": "risk",
+        "status": "Association threatened resumption from 14 December; fresh confirmation not found",
+        "summary": "AAMTA temporarily suspended its late-November statewide commercial-transport strike after a 45-day compliance reprieve and set 11 December as the deadline for remaining demands, warning it could resume action from 14 December. The morning review found no fresh source confirming that the strike actually resumed, so it remains a risk rather than an active event.",
+        "sources": [
+          {
+            "name": "NorthEast Now · AAMTA suspends strike and sets 11 December deadline",
+            "url": "https://nenow.in/north-east-news/assam/assam-transport-association-withdraws-statewide-strike-gives-government-until-december-11-to-meet-demands.html",
+            "published": "2026-11-27"
+          }
+        ],
+        "lastChecked": "2026-12-14",
+        "screening": {
+          "decision": "watch",
+          "reason": "The deadline passed, but actual resumption has not been verified.",
+          "exposureVerified": false
+        }
       }
     ],
     "coverage": [
       {
         "region": "Europe",
-        "checkedAt": "2026-12-11",
-        "note": "Evening recheck of VW/IG Metall, suppliers, national confederations and transport sources. Magna Seating Vigo remains on indefinite strike, but no participation figure, settlement or verified Volkswagen disruption was reported. Aer Lingus is conducting a ballot that closes 15 December; no action has been called. Existing dated transport actions remain unchanged.",
+        "checkedAt": "2026-12-14",
+        "note": "Rechecked VW bargaining, automotive suppliers, national confederations and transport. Bosch Vendôme remains in a seventh strike week; Magna and Teijin have no verified settlement or new VW delivery impact. Added Chiltern Rail’s 14 December action, France’s 15 December Social Security-sector call and the GLS Pratosardo freight-site entry; Rome airport actions reached their scheduled date.",
         "sources": [
-          {
-            "name": "FIM-CISL · Marelli group-wide strike call",
-            "url": "https://www.fim-cisl.it/2026/12/01/marelli-sciopero-di-gruppo-per-chiedere-trasparenza-e-responsabilita-sul-futuro-piano-industriale/",
-            "published": "2026-12-01"
-          },
-          {
-            "name": "CGT Loir-et-Cher · sixth week of Bosch Vendôme strike",
-            "url": "https://www.cgtud41.fr/actus/c/0/i/98857901/1er-decembre-2026-poursuite-de-la-journee-bosch",
-            "published": "2026-12-01"
-          },
-          {
-            "name": "Qualitair&Sea · Marseille-Fos tug notices from 8 and 11 December",
-            "url": "https://www.qualitairsea.com/newsroom/fret-maritime/articles/dernieres-infos-fret-maritime-greves-delais-taux-de-fret",
-            "published": "2026-12-07"
-          },
           {
             "name": "BX1 / Belga · skeyes conciliation begins after strike notice",
             "url": "https://bx1.be/categories/news/debut-de-la-procedure-de-conciliation-chez-skeyes/",
@@ -8210,13 +8532,28 @@
             "name": "Fórsa · official Aer Lingus industrial-action ballot",
             "url": "https://www.forsa.ie/aer-lingus-ballot-opens-over-compulsory-redundancy-threat/",
             "published": "2026-12-10"
+          },
+          {
+            "name": "RMT · Chiltern 14 December strike call",
+            "url": "https://www.rmt.org.uk/news/further-strike-on-chiltern-against-driver-only-operation/",
+            "published": "2026-12-10"
+          },
+          {
+            "name": "CGT Organismes sociaux · 15 December national-sector call",
+            "url": "https://orgasociaux.cgt.fr/mediatheque/pour-nos-salaires-le-15-decembre-tous-en-greve-et-aux-rassemblements/",
+            "published": "2026-12-04"
+          },
+          {
+            "name": "Mediapart · Bosch Vendôme strike enters seventh week",
+            "url": "https://www.mediapart.fr/journal/economie-et-social/101226/l-usine-bosch-de-vendome-sept-semaines-de-greve-contre-une-vente-aux-allures-d-enterrement",
+            "published": "2026-12-10"
           }
         ]
       },
       {
         "region": "North America",
-        "checkedAt": "2026-12-11",
-        "note": "Rechecked automotive, national-sector, rail, port and aviation sources. Highland Valley Copper remains on strike; the union reports productive bargaining that may extend into the weekend, but no tentative agreement or return-to-work date. CN conciliation remains a milestone, not a strike call.",
+        "checkedAt": "2026-12-14",
+        "note": "Rechecked automotive, national-sector, rail, port and aviation sources. Highland Valley Copper remains on strike and bargaining resumes 14 December after progress but without a deal. Porter pilots reached a legal strike position, but no required 72-hour notice or dated action was announced. CN conciliation remains talks, not a strike call.",
         "sources": [
           {
             "name": "United Steelworkers Canada · Highland Valley workers rally",
@@ -8270,13 +8607,23 @@
             "name": "Castanet · HVC bargaining reports progress and possible weekend extension",
             "url": "https://www.castanetkamloops.net/news/Kamloops/640733/Highland-Valley-Copper-union-reports-progress-after-resumption-of-contract-talks",
             "published": "2026-12-10"
+          },
+          {
+            "name": "CFJC Today · HVC bargaining resumes 14 December",
+            "url": "https://cfjctoday.com/2026/12/11/contract-talks-between-usw-7619-teck-resources-to-continue-monday-after-fruitful-week/",
+            "published": "2026-12-11"
+          },
+          {
+            "name": "PAX News · Porter talks continue without strike notice",
+            "url": "https://www.paxnews.com/news/airline/porter-pilots-no-strike-notice-yet-talks-continue-whats-next",
+            "published": "2026-12-12"
           }
         ]
       },
       {
         "region": "South America",
-        "checkedAt": "2026-12-11",
-        "note": "Rechecked national, transport, port and automotive sources. Argentina’s 21 December CGT four-hour stoppage remains called, but transport participation is uneven: UTA leadership says buses will operate normally and other modal plans remain unresolved.",
+        "checkedAt": "2026-12-14",
+        "note": "Rechecked national confederations, transport, ports and automotive sources. Argentina’s 21 December CGT four-hour stoppage remains called; no cancellation or broader general-strike conversion was verified. A same-day report of an interior bus stoppage was not added because date/day details conflicted and authoritative corroboration was incomplete.",
         "sources": [
           {
             "name": "El Liberal · CGT plan before 20 December",
@@ -8355,14 +8702,9 @@
       },
       {
         "region": "Asia",
-        "checkedAt": "2026-12-11",
-        "note": "Rechecked national, rail, transport and automotive sources. KORAIL services remain normal after the tentative agreement postponed the 10 December walkout; the member vote is still a ratification step, not a new strike call.",
+        "checkedAt": "2026-12-14",
+        "note": "Rechecked national, rail, port, aviation, automotive and commercial-transport sources. KORAIL’s 10 December strike remains postponed after tentative agreement. Assam’s commercial-transport deadline is retained only as a watch risk because no fresh confirmation of strike resumption on 14 December was found.",
         "sources": [
-          {
-            "name": "Yonhap · rail union and operator",
-            "url": "https://en.yna.co.kr/view/AEN20261126002451315",
-            "published": "2026-11-26"
-          },
           {
             "name": "Yonhap · union ratification result",
             "url": "https://en.yna.co.kr/view/AEN20261128001800320",
@@ -8432,13 +8774,18 @@
             "name": "MoneyToday · union suspends walkout and planned rallies after tentative agreement",
             "url": "https://www.mt.co.kr/amp/estate/2026/12/10/2026120923584218511",
             "published": "2026-12-09"
+          },
+          {
+            "name": "NorthEast Now · Assam strike suspension and resumption warning",
+            "url": "https://nenow.in/north-east-news/assam/assam-transport-association-withdraws-statewide-strike-gives-government-until-december-11-to-meet-demands.html",
+            "published": "2026-11-27"
           }
         ]
       },
       {
         "region": "Africa",
-        "checkedAt": "2026-12-11",
-        "note": "Evening recheck of national, industrial, freight and port sources. Nigeria’s 11 December allowance-payment deadline expired without identified payment confirmation, but labour had not announced a dated nationwide strike; the item remains a risk. No other new confirmed action, cancellation or settlement was verified.",
+        "checkedAt": "2026-12-14",
+        "note": "Rechecked national, public-service, road-freight, port and aviation sources. Nigeria’s federal allowance payments commenced, easing the immediate trigger, but an undated end-December risk remains. The Douala–N’Djamena/Bangui freight strike ended after a government agreement. Kenya’s threatened aviation notice remains a risk until formally issued.",
         "sources": [
           {
             "name": "The Guardian Nigeria · Joint National Public Service Negotiating Council",
@@ -8484,13 +8831,28 @@
             "name": "Nigeria Startup Act · allowance deadline expires",
             "url": "https://www.nigeriastartupact.ng/fg-%E2%82%A670000-transport-allowance-deadline-expires-today-as-nlc-threatens-nationwide-strike/",
             "published": "2026-12-11"
+          },
+          {
+            "name": "Vanguard · Nigeria payments begin and month-end ultimatum",
+            "url": "https://www.vanguardngr.com/2026/12/labour-issues-fresh-ultimatum-to-fg-govs-over-pending-entitlements/",
+            "published": "2026-12-14"
+          },
+          {
+            "name": "AGP · Cameroon corridor strike ended",
+            "url": "https://agpgabon.ga/cameroun-les-transporteurs-des-corridors-douala-ndjamena-et-douala-bangui-mettent-fin-a-leur-greve/",
+            "published": "2026-12-12"
+          },
+          {
+            "name": "The Star Kenya · KAWU notice deadline",
+            "url": "https://www.the-star.co.ke/news/2026-12-11-kawu-threatens-fresh-strike-as-talks-with-kcaa-stall",
+            "published": "2026-12-11"
           }
         ]
       },
       {
         "region": "Australia / Oceania",
-        "checkedAt": "2026-12-11",
-        "note": "Rechecked national, aviation, transport and industrial sources. QantasLink A220 pilot work bans began on 11 December, but no walkout or confirmed cancellation programme is reported. Border Express NSW’s 24-hour stoppage remains ended.",
+        "checkedAt": "2026-12-14",
+        "note": "Rechecked national, aviation, transport, freight and industrial sources. QantasLink A220 pilot work bans continue without stoppages or confirmed customer disruption. No new major strike, settlement or cancellation was verified in Australia or New Zealand.",
         "sources": [
           {
             "name": "ARTC · Fair Work Commission decision",
@@ -8551,13 +8913,18 @@
             "name": "Kalkine · QantasLink A220 work bans begin",
             "url": "https://kalkine.com.au/news/travel/qantas-airways-asxqan-how-will-a220-pilot-work-bans-affect-qantaslink",
             "published": "2026-12-11"
+          },
+          {
+            "name": "ABC News · QantasLink work bans without stoppages",
+            "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372",
+            "published": "2026-12-11"
           }
         ]
       }
     ],
-    "coverageNote": "Evening six-region review on 11 December: rechecked Volkswagen Group, suppliers, general/national-sector and transport action. Magna Seating Vigo remains on indefinite strike without a reported settlement or verified VW disruption; Aer Lingus remains a ballot, not a strike call; Nigeria’s payment deadline expired without a dated general-strike declaration. No other material change was verified.",
-    "refreshStatus": "Full six-region evening review refreshed on 2026-12-11; one supplier status reverified and two undated risks clarified.",
-    "dailyTime": "19:00 Europe/Prague",
+    "coverageNote": "Morning six-region review on 14 December: advanced the three-month window; rechecked Volkswagen/IG Metall, key suppliers, general and national-sector action, and transport/logistics. Bosch Vendôme and Teck HVC remain on strike without settlement or verified VW disruption. Nigeria’s immediate payment trigger eased, Cameroon’s cross-border freight strike ended, and new dated UK rail, French Social Security-sector and Italian freight-site actions were added. Ballots, threatened notices and unconfirmed deadline resumptions remain in watchlist.",
+    "refreshStatus": "Full six-region morning review refreshed on 2026-12-14; three events added, one ended freight action reconstructed, and active/undated risks reclassified.",
+    "dailyTime": "07:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -10474,6 +10841,70 @@
         "region": "Africa",
         "country": "Nigeria",
         "priority": "Nationwide / cross-sector"
+      },
+      {
+        "name": "CFJC Today · HVC bargaining resumes 14 December",
+        "url": "https://cfjctoday.com/2026/12/11/contract-talks-between-usw-7619-teck-resources-to-continue-monday-after-fruitful-week/",
+        "published": "2026-12-11",
+        "region": "North America",
+        "country": "Canada",
+        "priority": "VW / supplier"
+      },
+      {
+        "name": "Mediapart · Bosch Vendôme strike enters seventh week",
+        "url": "https://www.mediapart.fr/journal/economie-et-social/101226/l-usine-bosch-de-vendome-sept-semaines-de-greve-contre-une-vente-aux-allures-d-enterrement",
+        "published": "2026-12-10",
+        "region": "Europe",
+        "country": "France",
+        "priority": "VW / supplier"
+      },
+      {
+        "name": "Vanguard · Nigeria payments begin and month-end ultimatum",
+        "url": "https://www.vanguardngr.com/2026/12/labour-issues-fresh-ultimatum-to-fg-govs-over-pending-entitlements/",
+        "published": "2026-12-14",
+        "region": "Africa",
+        "country": "Nigeria",
+        "priority": "Nationwide / cross-sector"
+      },
+      {
+        "name": "AGP · Cameroon freight-corridor strike ended",
+        "url": "https://agpgabon.ga/cameroun-les-transporteurs-des-corridors-douala-ndjamena-et-douala-bangui-mettent-fin-a-leur-greve/",
+        "published": "2026-12-12",
+        "region": "Africa",
+        "country": "Cameroon",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "RMT · Chiltern 14 December strike call",
+        "url": "https://www.rmt.org.uk/news/further-strike-on-chiltern-against-driver-only-operation/",
+        "published": "2026-12-10",
+        "region": "Europe",
+        "country": "United Kingdom",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "CGT Organismes sociaux · 15 December national-sector call",
+        "url": "https://orgasociaux.cgt.fr/mediatheque/pour-nos-salaires-le-15-decembre-tous-en-greve-et-aux-rassemblements/",
+        "published": "2026-12-04",
+        "region": "Europe",
+        "country": "France",
+        "priority": "Nationwide / cross-sector"
+      },
+      {
+        "name": "The Star Kenya · aviation strike-notice deadline",
+        "url": "https://www.the-star.co.ke/news/2026-12-11-kawu-threatens-fresh-strike-as-talks-with-kcaa-stall",
+        "published": "2026-12-11",
+        "region": "Africa",
+        "country": "Kenya",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "NorthEast Now · Assam transport deadline",
+        "url": "https://nenow.in/north-east-news/assam/assam-transport-association-withdraws-statewide-strike-gives-government-until-december-11-to-meet-demands.html",
+        "published": "2026-11-27",
+        "region": "Asia",
+        "country": "India",
+        "priority": "Regional / nationwide"
       }
     ]
   }
