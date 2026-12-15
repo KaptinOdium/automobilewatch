@@ -1,9 +1,9 @@
 {
-  "expectedRevision": 57,
+  "expectedRevision": 58,
   "snapshot": {
-    "asOf": "2026-12-14",
-    "rangeStart": "2026-12-14",
-    "rangeEnd": "2027-03-13",
+    "asOf": "2026-12-15",
+    "rangeStart": "2026-12-15",
+    "rangeEnd": "2027-03-14",
     "events": [
       {
         "id": "nigeria-apmt-apapa-dockworkers-20261202",
@@ -6782,9 +6782,9 @@
         "category": "milestone",
         "relevance": "vw",
         "region": "Europe",
-        "status": "Confirmed negotiation date",
+        "status": "Second bargaining round scheduled today",
         "label": "Confirmed negotiation date",
-        "summary": "Volkswagen and IG Metall hold the second bargaining round in Zwickau on 15 December. IG Metall is demanding binding long-term product and site commitments and has called a rally alongside the talks. The peace obligation runs through 31 December; the rally and negotiations are not a current strike call.",
+        "summary": "Volkswagen and IG Metall begin the second bargaining round in Zwickau on 15 December. A union demonstration and rally are scheduled from 10:00, with negotiations expected in the early afternoon. IG Metall is demanding binding site and product commitments; an agreement today is considered unlikely. The peace obligation runs through 31 December, so the rally and talks are not a current strike call.",
         "impact": "Direct VW bargaining checkpoint before the reported expiry of the peace obligation. This announcement does not schedule a strike.",
         "sources": [
           {
@@ -6796,10 +6796,15 @@
             "name": "IG Metall · demands before second Volkswagen bargaining round",
             "url": "https://nieder-sachsen-anhalt.igmetall.de/Aktuelles/2026/2026-12-14-ig-metall-fordert-vom-vorstand-ein-belastbares-bekenntnis-zu-made-in-germany",
             "published": "2026-12-14"
+          },
+          {
+            "name": "MDR · second Volkswagen bargaining round begins in Zwickau",
+            "url": "https://www.mdr.de/nachrichten/deutschland/wirtschaft/vw-tarifverhandlungen-werke-zwickau-ig-metall%2Cvolkswagen-474.html",
+            "published": "2026-12-15"
           }
         ],
         "state": "milestone",
-        "lastChecked": "2026-12-14",
+        "lastChecked": "2026-12-15",
         "scope": "company",
         "screening": {
           "decision": "watch",
@@ -7146,7 +7151,7 @@
         "state": "announced",
         "status": "Four-hour nationwide stoppage called for 10:00–14:00 on 21 December",
         "label": "Announced · nationwide four-hour stoppage",
-        "summary": "Argentina’s CGT has called nationwide workplace stoppages and assemblies from 10:00 to 14:00 on 21 December. It is a four-hour cessation rather than a conventional full-day general strike. Sector participation is uneven: the UTA leadership said bus drivers would work normally, while rail, metro and aviation arrangements remained unresolved in the latest reviewed reporting.",
+        "summary": "Argentina’s CGT still calls nationwide workplace stoppages and assemblies from 10:00 to 14:00 on 21 December, rather than a conventional full-day general strike. Participation will be uneven: UTA says bus services will operate normally, while ATE is considering a separate 24-hour public-sector strike and other transport unions continue to debate their response.",
         "impact": "Major nationwide workplace action remains called, but transport disruption cannot be assumed uniformly. Volkswagen-specific participation or exposure has not been verified.",
         "sources": [
           {
@@ -7163,9 +7168,14 @@
             "name": "Infobae · transport-union participation remains uneven",
             "url": "https://www.infobae.com/politica/2026/12/06/la-proxima-protesta-de-la-cgt-agita-el-debate-entre-los-gremios-del-transporte-mientras-otros-sectores-anticipan-medidas-mas-amplias/",
             "published": "2026-12-06"
+          },
+          {
+            "name": "Infobae · CGT action faces transport split; buses to run normally",
+            "url": "https://www.infobae.com/politica/2026/12/15/tension-en-la-cgt-por-el-paro-de-cuatro-horas-mas-gremios-quieren-endurecer-las-protestas/",
+            "published": "2026-12-15"
           }
         ],
-        "lastChecked": "2026-12-11",
+        "lastChecked": "2026-12-15",
         "screening": {
           "decision": "internal",
           "reason": "Dated nationwide cessation of work.",
@@ -7638,19 +7648,24 @@
         "category": "strike",
         "relevance": "nationwide",
         "scope": "national-sector",
-        "state": "announced",
-        "status": "National-sector strike and rallies called for 15 December",
-        "label": "Announced · national sector",
-        "summary": "The social-security-sector inter-union campaign calls all staff in Social Security bodies to strike and rally on 15 December over pay and the value of the salary point. The call is nationwide within the sector, not a general strike across the whole economy.",
+        "state": "ongoing",
+        "status": "Scheduled national-sector strike day reached",
+        "label": "Ongoing · national sector",
+        "summary": "The nationwide strike call for employees of French Social Security bodies reached its scheduled 15 December date. The CGT confirmed rallies at the Labour Ministry in Paris and at prefectures and workplaces in the regions over pay and the value of the salary point. This is national within the sector, not a general strike across the whole economy; participation figures were not yet available in the morning review.",
         "impact": "Potential disruption to Social Security administrative services; no direct automotive or freight impact established.",
         "sources": [
           {
             "name": "CGT Fédération des Organismes Sociaux · national-sector strike call",
             "url": "https://orgasociaux.cgt.fr/mediatheque/pour-nos-salaires-le-15-decembre-tous-en-greve-et-aux-rassemblements/",
             "published": "2026-12-04"
+          },
+          {
+            "name": "CGT Fédération des Organismes Sociaux · 15 December strike and rally confirmation",
+            "url": "https://orgasociaux.cgt.fr/mediatheque/appel-de-la-commission-executive-fnpos-cgt-des-8-9-decembre-2026-greve-et-manifestation-le-15-decembre/",
+            "published": "2026-12-14"
           }
         ],
-        "lastChecked": "2026-12-14",
+        "lastChecked": "2026-12-15",
         "screening": {
           "decision": "included",
           "reason": "Confirmed nationwide sector call with a dated strike day.",
@@ -7669,10 +7684,10 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "named freight site",
-        "state": "announced",
-        "status": "Action listed for 14–15 December; participation and hours unconfirmed",
-        "label": "Announced · freight site",
-        "summary": "The official-derived Italian strike register lists FILT-CGIL action by MNS Trasporti personnel operating at the GLS Italy site in Pratosardo across 14–15 December. The register does not publish hours, participation or verified shipment impact.",
+        "state": "ongoing",
+        "status": "Scheduled two-day freight action reached second day",
+        "label": "Ongoing",
+        "summary": "The official-derived Italian strike register continues to list FILT-CGIL action by MNS Trasporti personnel operating at the GLS Italy site in Pratosardo across 14–15 December. The action reached its second scheduled day; hours, participation and shipment impact remain unreported.",
         "impact": "Potential local parcel/freight disruption at the named Sardinia site; no Volkswagen exposure identified.",
         "sources": [
           {
@@ -7681,7 +7696,7 @@
             "published": "2026-12-14"
           }
         ],
-        "lastChecked": "2026-12-14",
+        "lastChecked": "2026-12-15",
         "screening": {
           "decision": "included",
           "reason": "Dated logistics action at a named freight site; operational impact remains unverified.",
@@ -7790,6 +7805,84 @@
         "screening": {
           "decision": "watch",
           "reason": "A negotiation milestone is not confirmed stoppage.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": []
+      },
+      {
+        "id": "canada-porter-pilots-20261217",
+        "date": "2026-12-17",
+        "endDate": null,
+        "title": "Porter Airlines pilots: formal 72-hour strike notice",
+        "country": "Canada",
+        "company": "Porter Airlines · Air Line Pilots Association",
+        "site": "Canada-wide airline network",
+        "category": "strike",
+        "relevance": "logistics",
+        "region": "North America",
+        "status": "Formal strike notice served; talks continue",
+        "label": "Announced",
+        "summary": "ALPA served Porter Airlines with a formal 72-hour strike notice at 19:00 ET on 14 December. The roughly 920 pilots may begin a strike from about 19:00 ET on 17 December if no agreement is reached. Negotiations remain active, and Porter says it does not currently expect disruption; the notice is a confirmed strike call, not proof that a stoppage will occur.",
+        "impact": "Potential cancellations and disruption across Porter’s Canadian, US, Mexican, Caribbean and Costa Rican passenger network from Thursday evening; no Volkswagen-specific freight or production exposure is verified.",
+        "sources": [
+          {
+            "name": "Reuters · Porter pilots issue 72-hour strike notice",
+            "url": "https://www.reuters.com/business/world-at-work/canadas-porter-airlines-pilots-issue-72-hour-strike-notice-contract-talks-2026-12-15/",
+            "published": "2026-12-15"
+          },
+          {
+            "name": "Global News · Porter strike notice countdown",
+            "url": "https://globalnews.ca/news/12192705/porter-pilots-strike-notice/",
+            "published": "2026-12-14"
+          },
+          {
+            "name": "ALPA · Porter strike mandate background",
+            "url": "https://www.alpa.org/press-room/2026/12/porter-pilots-vote-to-authorize-strike",
+            "published": "2026-12-04"
+          }
+        ],
+        "state": "announced",
+        "lastChecked": "2026-12-15",
+        "scope": "airline",
+        "screening": {
+          "decision": "monitor",
+          "reason": "A formal 72-hour notice creates a dated possible stoppage; settlement could still avert action.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": []
+      },
+      {
+        "id": "italy-tuscany-freight-20261215",
+        "date": "2026-12-15",
+        "endDate": "2026-12-15",
+        "title": "Italy: Tuscany contract freight strike at Unicoop operations",
+        "country": "Italy",
+        "company": "Balloni Trasporti · CFT · Fratelli Orlandini · T&M Logistica Integrata · Toscana Logistica · USB",
+        "site": "Firenze and Livorno",
+        "category": "strike",
+        "relevance": "logistics",
+        "region": "Europe",
+        "status": "24-hour freight strike listed",
+        "label": "Ongoing",
+        "summary": "USB called a 24-hour strike from 00:01 to 24:00 on 15 December for employees of five road-freight contractors working at Unicoop Firenze and Unicoop Etruria operations in Firenze and Livorno. The action is provincial rather than nationwide; participation and shipment losses were not available in the morning review.",
+        "impact": "Potential local delays for contracted road-freight and distribution operations in Tuscany; no Volkswagen-specific exposure is verified.",
+        "sources": [
+          {
+            "name": "GasBu · official-register record for Tuscany freight strike",
+            "url": "https://gasbu.app/it/scioperi/it-strike-50168-autotrasporto-firenze",
+            "published": "2026-11-25"
+          },
+          {
+            "name": "Strada Oggi · Tuscany transport strike calendar",
+            "url": "https://stradaoggi.it/scioperi/regione/toscana/"
+          }
+        ],
+        "state": "ongoing",
+        "lastChecked": "2026-12-15",
+        "scope": "subnational",
+        "screening": {
+          "decision": "monitor",
+          "reason": "A dated road-freight stoppage is listed, but no Volkswagen exposure is verified.",
           "exposureVerified": false
         },
         "evidenceHistory": []
@@ -8346,9 +8439,9 @@
         "region": "North America",
         "relevance": "logistics",
         "scope": "airline",
-        "state": "risk",
-        "status": "Legal strike position reached; no 72-hour notice publicly announced",
-        "summary": "Porter pilots entered a legal strike position on 14 December, but no 72-hour strike notice or tentative agreement had been publicly announced in the latest review. Talks continued through the weekend; every day without notice pushes any possible walkout later. This remains a risk, not a strike call.",
+        "state": "ended",
+        "status": "Superseded by formal 72-hour strike notice",
+        "summary": "The earlier ballot-only risk is superseded: ALPA served Porter Airlines with a formal 72-hour strike notice at 19:00 ET on 14 December. A dated strike-call record now covers the earliest possible walkout on 17 December.",
         "impact": "Potential holiday-period aviation disruption; all operations remain normal until a valid notice is issued.",
         "sources": [
           {
@@ -8360,9 +8453,14 @@
             "name": "PAX News · Porter talks continue without strike notice",
             "url": "https://www.paxnews.com/news/airline/porter-pilots-no-strike-notice-yet-talks-continue-whats-next",
             "published": "2026-12-12"
+          },
+          {
+            "name": "Reuters · Porter pilots issue 72-hour strike notice",
+            "url": "https://www.reuters.com/business/world-at-work/canadas-porter-airlines-pilots-issue-72-hour-strike-notice-contract-talks-2026-12-15/",
+            "published": "2026-12-15"
           }
         ],
-        "lastChecked": "2026-12-14",
+        "lastChecked": "2026-12-15",
         "screening": {
           "decision": "watch",
           "reason": "Strike authorization and legal position without a filed notice are risk-only.",
@@ -8377,7 +8475,8 @@
               "https://www.paxnews.com/news/airline/porter-pilots-no-strike-notice-yet-talks-continue-whats-next"
             ]
           }
-        ]
+        ],
+        "label": "Superseded"
       },
       {
         "id": "belgium-skeyes-notice-window-20261209",
@@ -8599,8 +8698,8 @@
     "coverage": [
       {
         "region": "Europe",
-        "checkedAt": "2026-12-14",
-        "note": "Evening recheck: Volkswagen’s 15 December Zwickau round remains talks plus a rally, not a strike. Reporting now lists 7 January in Hannover as the next bargaining date after the peace obligation expires. Bosch Vendôme remains active before tomorrow’s management decision; no Magna or Teijin settlement was verified.",
+        "checkedAt": "2026-12-15",
+        "note": "Morning review: Volkswagen’s second bargaining round is due in Zwickau today after a rally; this remains talks, not a strike call. Bosch Vendôme’s management decision is due today but no outcome was available at the morning cutoff. France’s Social Security-sector strike and the GLS Pratosardo action reached their scheduled dates; added a confirmed Tuscany contract-freight stoppage.",
         "sources": [
           {
             "name": "Maritima · Marseille-Fos tug stoppage begins 8 December",
@@ -8626,15 +8725,6 @@
             "name": "Atlántico · strike date and reported small Volkswagen project",
             "url": "https://www.atlantico.net/economia/convocada-huelga-indefinida-magna-seating-vigo_1_20261209-4524863.html",
             "published": "2026-12-09"
-          },
-          {
-            "name": "Italian Ministry of Infrastructure and Transport · official strike register",
-            "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
-            "published": "2026-10-08"
-          },
-          {
-            "name": "Fiumicino.it · Rome airport strike register summary",
-            "url": "https://www.fiumicino.it/scioperi"
           },
           {
             "name": "USB Lavoro Privato · December freight mobilisation and strike dates",
@@ -8675,13 +8765,23 @@
             "name": "CGT Loir-et-Cher · Bosch picket ahead of management decision",
             "url": "https://www.cgtud41.fr/actus/c/0/i/98995892/bosch-les-salarie-es-en-lutte-comptent-sur-vous",
             "published": "2026-12-14"
+          },
+          {
+            "name": "MDR · Volkswagen bargaining resumes in Zwickau",
+            "url": "https://www.mdr.de/nachrichten/deutschland/wirtschaft/vw-tarifverhandlungen-werke-zwickau-ig-metall%2Cvolkswagen-474.html",
+            "published": "2026-12-15"
+          },
+          {
+            "name": "CGT social bodies · 15 December strike confirmation",
+            "url": "https://orgasociaux.cgt.fr/mediatheque/appel-de-la-commission-executive-fnpos-cgt-des-8-9-decembre-2026-greve-et-manifestation-le-15-decembre/",
+            "published": "2026-12-14"
           }
         ]
       },
       {
         "region": "North America",
-        "checkedAt": "2026-12-14",
-        "note": "Evening recheck: Highland Valley Copper remains on strike with no tentative agreement or return-to-work announcement found after talks resumed. Porter pilots still had no verified 72-hour strike notice. No fresh major US, Canadian or Mexican port, rail or automotive stoppage was confirmed.",
+        "checkedAt": "2026-12-15",
+        "note": "Morning review: Porter pilots served a formal 72-hour strike notice, creating an earliest walkout time of 19:00 ET on 17 December while talks continue. Highland Valley Copper remains on strike with no newer settlement or return-to-work announcement. No fresh US or Mexican coastwide port, rail or automotive stoppage was confirmed.",
         "sources": [
           {
             "name": "United Steelworkers Canada · Highland Valley workers rally",
@@ -8750,19 +8850,19 @@
             "name": "Castanet · HVC workers win contracting-out arbitration",
             "url": "https://www.castanetkamloops.net/news/Kamloops/640958/Striking-Highland-Valley-Copper-workers-win-arbitration-over-contracted-work",
             "published": "2026-12-14"
+          },
+          {
+            "name": "Reuters · Porter pilots issue 72-hour strike notice",
+            "url": "https://www.reuters.com/business/world-at-work/canadas-porter-airlines-pilots-issue-72-hour-strike-notice-contract-talks-2026-12-15/",
+            "published": "2026-12-15"
           }
         ]
       },
       {
         "region": "South America",
-        "checkedAt": "2026-12-14",
-        "note": "Evening recheck: Argentina’s 21 December CGT four-hour nationwide stoppage remains called; no cancellation, settlement or conversion into a full-day general strike was verified. No fresh major port or automotive stoppage was confirmed.",
+        "checkedAt": "2026-12-15",
+        "note": "Morning review: Argentina’s 21 December CGT four-hour nationwide stoppage remains called, but UTA says buses will run normally and ATE is considering separate 24-hour action. No cancellation was verified and no fresh major port or automotive stoppage was confirmed.",
         "sources": [
-          {
-            "name": "El Liberal · CGT plan before 20 December",
-            "url": "https://www.elliberal.com.ar/nota/99552/2026/11/la-cgt-preve-jornada-nacional-de-protesta-antes-del-2012",
-            "published": "2026-11-30"
-          },
           {
             "name": "CNTM · São Paulo auto-parts pay agreement",
             "url": "https://cntm.org.br/assembleia-aprova-proposta-de-585-de-reajuste-salarial-incluso-aumento-real-de-12/"
@@ -8830,19 +8930,19 @@
             "name": "Infobae · transport-union participation remains uneven",
             "url": "https://www.infobae.com/politica/2026/12/06/la-proxima-protesta-de-la-cgt-agita-el-debate-entre-los-gremios-del-transporte-mientras-otros-sectores-anticipan-medidas-mas-amplias/",
             "published": "2026-12-06"
+          },
+          {
+            "name": "Infobae · CGT action faces transport split",
+            "url": "https://www.infobae.com/politica/2026/12/15/tension-en-la-cgt-por-el-paro-de-cuatro-horas-mas-gremios-quieren-endurecer-las-protestas/",
+            "published": "2026-12-15"
           }
         ]
       },
       {
         "region": "Asia",
-        "checkedAt": "2026-12-14",
-        "note": "Evening recheck: AAMTA replaced its unconfirmed 14 December resumption warning with a conditional 48-hour Assam commercial-transport shutdown for 22–23 December. KORAIL’s 10 December strike remains postponed after tentative agreement; no additional major automotive or port action was confirmed.",
+        "checkedAt": "2026-12-15",
+        "note": "Morning review: Assam’s 48-hour statewide commercial-transport call for 22–23 December was reconfirmed, with the union demanding written commitments within one week. KORAIL’s 10 December strike remains postponed after tentative agreement; no additional major automotive or port action was confirmed.",
         "sources": [
-          {
-            "name": "Yonhap · union ratification result",
-            "url": "https://en.yna.co.kr/view/AEN20261128001800320",
-            "published": "2026-11-28"
-          },
           {
             "name": "Aju Press · 2 December KORAIL delay update",
             "url": "https://www.ajupress.com/view/20261202074470690",
@@ -8912,13 +9012,18 @@
             "name": "Asomiya Pratidin · AAMTA announces 22–23 December shutdown",
             "url": "https://www.asomiyapratidin.in/homepage/aamta-pressmeet-breaking-12909013",
             "published": "2026-12-14"
+          },
+          {
+            "name": "Sentinel Assam · AAMTA reconfirms 22 December shutdown",
+            "url": "https://www.sentinelassam.com/breakingnews/aamta-announces-fresh-48-hour-chakka-jam-strike-in-assam-from-22nd-december",
+            "published": "2026-12-15"
           }
         ]
       },
       {
         "region": "Africa",
-        "checkedAt": "2026-12-14",
-        "note": "Evening recheck corrected Liberia’s 14 December nationwide commercial-transport call to cancelled after transport-minister intervention. Nigeria’s end-December risk and Kenya’s threatened aviation notice remain undated risks, not confirmed strikes.",
+        "checkedAt": "2026-12-15",
+        "note": "Morning review: Kenya’s aviation ultimatum reaches its deadline today, but no formal seven-day notice was verified by the morning cutoff, so it remains a risk. Nigeria’s payment dispute remains an end-December risk rather than a strike call; Liberia’s cancelled transport action remains closed.",
         "sources": [
           {
             "name": "The Guardian Nigeria · Joint National Public Service Negotiating Council",
@@ -8999,8 +9104,8 @@
       },
       {
         "region": "Australia / Oceania",
-        "checkedAt": "2026-12-14",
-        "note": "Evening recheck: QantasLink A220 pilots’ protected work bans continue without a reported stoppage, cancellation or new end date. No fresh major strike call, settlement or Volkswagen-specific disruption was verified.",
+        "checkedAt": "2026-12-15",
+        "note": "Morning review: QantasLink A220 pilots’ protected work bans continue without stoppages or a new end date; no blanket cancellations were reported. No fresh major New Zealand or Pacific transport strike or Volkswagen-specific disruption was verified.",
         "sources": [
           {
             "name": "ARTC · Fair Work Commission decision",
@@ -9070,9 +9175,9 @@
         ]
       }
     ],
-    "coverageNote": "Evening six-region review on 14 December: corrected Liberia’s nationwide transport call to cancelled after ministerial intervention; added a conditional 48-hour Assam commercial-transport shutdown for 22–23 December and retired the earlier undated resumption risk; and added Volkswagen’s reported 7 January Hannover bargaining checkpoint while keeping talks separate from strike calls.",
-    "refreshStatus": "Full six-region evening review refreshed on 2026-12-14; two dated records added, one major transport call cancelled, and one undated risk superseded.",
-    "dailyTime": "19:00 Europe/Prague",
+    "coverageNote": "Morning six-region review on 15 December: advanced the rolling window; added Porter Airlines’ formal 72-hour pilot strike notice and a Tuscany contract-freight stoppage; moved France’s Social Security-sector and GLS Pratosardo actions to ongoing; narrowed Argentina’s 21 December transport expectations; and kept today’s Volkswagen rally and bargaining round separate from strike calls.",
+    "refreshStatus": "Full six-region morning review refreshed on 2026-12-15; two events added, two scheduled actions activated, one ballot-only risk superseded, and the rolling window advanced.",
+    "dailyTime": "07:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
