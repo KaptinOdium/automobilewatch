@@ -1,5 +1,5 @@
 {
-  "expectedRevision": 59,
+  "expectedRevision": 60,
   "snapshot": {
     "asOf": "2026-12-15",
     "rangeStart": "2026-12-15",
@@ -5172,70 +5172,6 @@
         }
       },
       {
-        "id": "argentina-ate-anac-december-2026",
-        "date": "2026-12-01",
-        "endDate": "2026-12-31",
-        "title": "Argentina airports: ATE-ANAC month-long action plan",
-        "company": "ATE · National Civil Aviation Administration (ANAC)",
-        "site": "Airports nationwide",
-        "country": "Argentina",
-        "region": "South America",
-        "category": "strike",
-        "relevance": "logistics",
-        "scope": "national-sector",
-        "state": "ongoing",
-        "status": "Nationwide partial operational and full administrative action called at 24 airports from 15–31 December",
-        "label": "Ongoing plan · dated national escalation from 15 December",
-        "summary": "ATE has formally called nationwide airport industrial action at 24 aerodromes from 15 through 31 December. The all-day plan includes partial stoppages in operational functions, full stoppages in administrative and training work, and workplace assemblies. Public, medical, emergency, humanitarian, already-operating and single-daily-frequency flights are exempt; this is not a blanket 17-day airport shutdown.",
-        "impact": "Potential flight delays or rescheduling at 24 airports during the Christmas period; the union has not published a confirmed cancellation list.",
-        "sources": [
-          {
-            "name": "ATE · national airport action plan",
-            "url": "https://ate.org.ar/author/pamartino/",
-            "published": "2026-11-23"
-          },
-          {
-            "name": "Aviacionline · ATE-ANAC December plan",
-            "url": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/argentina/los-trabajadores-de-ate-anac-convocan-a-medidas-de-fuerza-en-todos-los-aeropuertos-del-pais-durante-diciembre_a6b043928cd25aee288800fce",
-            "published": "2026-11-23"
-          },
-          {
-            "name": "Noticias Argentinas · ATE-ANAC action begins at Salta",
-            "url": "https://noticiasargentinas.com/politica/ate-anac-llevara-adelante-medidas-de-fuerza-en-aeropuertos-de-todo-el-pais_a6b0f345f030b36cd43a9ae7d",
-            "published": "2026-12-01"
-          },
-          {
-            "name": "ATE · 24-airport action from 15–31 December",
-            "url": "https://ate.org.ar/261208-paro-aeropuertos/",
-            "published": "2026-12-09"
-          }
-        ],
-        "lastChecked": "2026-12-09",
-        "screening": {
-          "decision": "internal",
-          "reason": "Confirmed nationwide aviation-sector industrial-action plan.",
-          "exposureVerified": false
-        },
-        "evidenceHistory": [
-          {
-            "checked": "2026-12-02",
-            "status": "Action began at Salta; escalation threatened from 15 December",
-            "summary": "ATE-ANAC began its December action plan at Salta airport on 1 December. The union says actions may intensify from 15 December without a response. No complete airport-by-airport timetable or confirmed nationwide flight shutdown has been published; essential safety services continue.",
-            "sources": [
-              "https://noticiasargentinas.com/politica/ate-anac-llevara-adelante-medidas-de-fuerza-en-aeropuertos-de-todo-el-pais_a6b0f345f030b36cd43a9ae7d"
-            ]
-          },
-          {
-            "checked": "2026-12-09",
-            "status": "Nationwide partial operational and full administrative action called at 24 airports from 15–31 December",
-            "summary": "ATE has formally called nationwide airport industrial action at 24 aerodromes from 15 through 31 December. The all-day plan includes partial stoppages in operational functions, full stoppages in administrative and training work, and workplace assemblies. Public, medical, emergency, humanitarian, already-operating and single-daily-frequency flights are exempt; this is not a blanket 17-day airport shutdown.",
-            "sources": [
-              "https://ate.org.ar/261208-paro-aeropuertos/"
-            ]
-          }
-        ]
-      },
-      {
         "id": "france-cgt-wages-20261201",
         "title": "France: CGT national public- and private-sector pay action",
         "country": "France",
@@ -6748,10 +6684,10 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "airport services",
-        "state": "ongoing",
-        "status": "Scheduled actions active on 14 December; participation and flight impact unconfirmed",
-        "label": "Announced · Rome airport services",
-        "summary": "The official-derived Italian strike register still lists a 24-hour Aviation Services ground-handling action at Rome Fiumicino and Ciampino on 14 December and an ADR Security action from 10:00 to 18:00. The calls remain active on the date, but participation levels and flight cancellations have not yet been verified.",
+        "state": "ended",
+        "status": "14 December ground-handling and security strike windows elapsed",
+        "label": "Ended · scheduled airport actions elapsed",
+        "summary": "The 14 December Aviation Services ground-handling stoppage at Rome Fiumicino and Ciampino and the ADR Security action reached their scheduled end. No continuing action or verified cancellation programme was found in the 15 December evening review.",
         "impact": "Potential check-in, baggage, boarding and security delays at Fiumicino and Ciampino. Flight cancellations are not automatic, protected flight windows apply, and no Volkswagen freight impact is confirmed.",
         "sources": [
           {
@@ -6769,7 +6705,7 @@
             "published": "2026-12-14"
           }
         ],
-        "lastChecked": "2026-12-14",
+        "lastChecked": "2026-12-15",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated airport-services actions at Rome’s two main airports; scope is site-specific despite national register classification.",
@@ -6790,6 +6726,16 @@
             "status": "Strike calls active on scheduled date",
             "summary": "The register continues to list both Rome airport actions; participation and actual flight impact remain unverified.",
             "sources": [
+              "https://scioperiitalia.it/"
+            ]
+          },
+          {
+            "checked": "2026-12-15",
+            "status": "14 December ground-handling and security strike windows elapsed",
+            "summary": "The 14 December Aviation Services ground-handling stoppage at Rome Fiumicino and Ciampino and the ADR Security action reached their scheduled end. No continuing action or verified cancellation programme was found in the 15 December evening review.",
+            "sources": [
+              "https://scioperi.mit.gov.it/mit2/public/scioperi",
+              "https://www.fiumicino.it/scioperi",
               "https://scioperiitalia.it/"
             ]
           }
@@ -7008,6 +6954,76 @@
         }
       },
       {
+        "id": "italy-bologna-enav-cancelled-20261215",
+        "date": "2026-12-15",
+        "endDate": "2026-12-15",
+        "title": "Bologna airport: ENAV air-traffic-control strike called off",
+        "company": "ENAV Bologna · UILT-UIL",
+        "site": "Bologna Guglielmo Marconi Airport",
+        "country": "Italy",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "airport air traffic control",
+        "state": "cancelled",
+        "status": "24-hour ENAV Bologna strike withdrawn before 15 December",
+        "label": "Cancelled · airport ATC action did not proceed",
+        "summary": "The 24-hour ENAV air-traffic-control strike scheduled at Bologna airport for 15 December was listed as revoked, suspended or postponed in Italy’s official transport-strike calendar. It did not proceed as a confirmed 24-hour stoppage.",
+        "impact": "The planned ATC disruption at Bologna airport was averted; separate airport-cleaning action remains listed for 16 December.",
+        "sources": [
+          {
+            "name": "Italian Transport Ministry · official strike database",
+            "url": "https://scioperi.mit.gov.it/mit2/public/scioperi/ricerca"
+          },
+          {
+            "name": "Sciopero Oggi · MIT-based 15 December cancellation status",
+            "url": "https://scioperooggi.it/sciopero-15-dicembre-2026",
+            "published": "2026-12-15"
+          }
+        ],
+        "lastChecked": "2026-12-15",
+        "screening": {
+          "decision": "closed",
+          "reason": "Dated airport strike was withdrawn before it began; retained as cancellation history.",
+          "exposureVerified": false
+        }
+      },
+      {
+        "id": "italy-national-taxi-cancelled-20261215",
+        "date": "2026-12-15",
+        "endDate": "2026-12-15",
+        "title": "Italy: nationwide taxi strike called off",
+        "company": "National taxi unions",
+        "site": "Nationwide taxi services",
+        "country": "Italy",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "nationwide transport",
+        "state": "cancelled",
+        "status": "08:00–22:00 nationwide taxi strike withdrawn before 15 December",
+        "label": "Cancelled · nationwide taxi action did not proceed",
+        "summary": "The nationwide taxi strike scheduled for 08:00–22:00 on 15 December was withdrawn before the action date after unions reported progress in talks. Italy’s official transport-strike calendar lists the action as revoked, suspended or postponed; no national taxi stoppage proceeded on 15 December.",
+        "impact": "The planned nationwide taxi disruption was averted.",
+        "sources": [
+          {
+            "name": "Italian Transport Ministry · official strike database",
+            "url": "https://scioperi.mit.gov.it/mit2/public/scioperi/ricerca"
+          },
+          {
+            "name": "Sky TG24 · nationwide taxi strike revoked",
+            "url": "https://tg24.sky.it/cronaca/2026/12/01/scioperi-dicembre-2026",
+            "published": "2026-12-04"
+          }
+        ],
+        "lastChecked": "2026-12-15",
+        "screening": {
+          "decision": "closed",
+          "reason": "Nationwide transport strike was withdrawn before it began; retained as cancellation history.",
+          "exposureVerified": false
+        }
+      },
+      {
         "id": "italy-tuscany-freight-20261215",
         "date": "2026-12-15",
         "endDate": "2026-12-15",
@@ -7053,10 +7069,10 @@
         "category": "milestone",
         "relevance": "vw",
         "region": "Europe",
-        "status": "Second bargaining round underway; about 4,000 rally in Zwickau",
-        "label": "Bargaining milestone · mass rally, not a strike",
-        "summary": "IG Metall says about 4,000 Volkswagen, subsidiary and supplier workers marched in Zwickau ahead of the second bargaining round on 15 December. Talks began in the afternoon; no agreement or strike call had been announced at the review cutoff. The peace obligation runs through 31 December, so the demonstration and negotiations remain a bargaining mobilization rather than a work stoppage.",
-        "impact": "Direct Volkswagen bargaining checkpoint with substantial worker mobilisation. No current stoppage is scheduled; IG Metall says January warning strikes could follow if bargaining fails after the peace obligation expires.",
+        "status": "Second round ended without agreement; strike-decision meeting set for 21 December",
+        "label": "Bargaining milestone · warning-strike decision pending",
+        "summary": "Volkswagen and IG Metall ended the second bargaining round in Zwickau without an agreement on 15 December. IG Metall says Volkswagen offered nothing substantial and its bargaining commission will meet on 21 December to decide whether to recommend warning strikes from January. The peace obligation remains in force through 31 December, so no strike is currently called. About 4,000 VW, subsidiary and supplier workers rallied alongside the talks.",
+        "impact": "Direct Volkswagen labour risk has escalated toward a formal warning-strike decision. The 21 December commission meeting is a decision milestone, not a work stoppage; any January action still requires a subsequent call.",
         "sources": [
           {
             "name": "Volkswagen Group · company announcement",
@@ -7076,6 +7092,11 @@
           {
             "name": "IG Metall · about 4,000 rally during Volkswagen bargaining round",
             "url": "https://nieder-sachsen-anhalt.igmetall.de/Aktuelles/2026/2026-12-15-rund-4000-menschen-stehen-in-zwickau-gegen-den-kahlschlag-bei-volkswagen-auf",
+            "published": "2026-12-15"
+          },
+          {
+            "name": "Reuters · VW talks end without agreement; commission to decide on warning strikes",
+            "url": "https://www.reuters.com/business/world-at-work/ig-metalls-commission-vote-warning-strikes-volkswagen-december-21-2026-12-15/",
             "published": "2026-12-15"
           }
         ],
@@ -7103,8 +7124,52 @@
             "sources": [
               "https://nieder-sachsen-anhalt.igmetall.de/Aktuelles/2026/2026-12-15-rund-4000-menschen-stehen-in-zwickau-gegen-den-kahlschlag-bei-volkswagen-auf"
             ]
+          },
+          {
+            "checked": "2026-12-15",
+            "status": "Second round ended without agreement; strike-decision meeting set for 21 December",
+            "summary": "The second round ended without agreement. IG Metall’s bargaining commission will meet on 21 December to decide whether to recommend January warning strikes; no strike is yet called.",
+            "sources": [
+              "https://www.reuters.com/business/world-at-work/ig-metalls-commission-vote-warning-strikes-volkswagen-december-21-2026-12-15/"
+            ]
           }
         ]
+      },
+      {
+        "id": "australia-centurion-freight-20261216",
+        "date": "2026-12-16",
+        "endDate": "2026-12-16",
+        "title": "Australia: Centurion workers call 23-hour freight strike",
+        "company": "Centurion Transport · Transport Workers’ Union",
+        "site": "Centurion depots and long-distance freight network",
+        "country": "Australia",
+        "region": "Australia / Oceania",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "national company network",
+        "state": "announced",
+        "status": "23-hour stoppage called from 00:00 to 22:59 on 16 December",
+        "label": "Announced · national freight-company stoppage",
+        "summary": "TWU members at Centurion are called to stop work for 23 hours on 16 December, from 00:00 to 22:59. Long-distance and heavy-haul drivers are instructed to park at the nearest roadhouse when their action begins. The dispute concerns pay keeping pace with inflation, backpay to 1 July and a 2029 agreement expiry.",
+        "impact": "Potential disruption to Centurion road-freight movements, including retail and resources supply chains. No Volkswagen-specific cargo or supplier exposure is verified.",
+        "sources": [
+          {
+            "name": "TWU · Centurion 23-hour strike notice",
+            "url": "https://www.twu.com.au/wp-content/uploads/2026/12/Centurion-23-hr-strike.pdf",
+            "published": "2026-12-11"
+          },
+          {
+            "name": "The West Australian · Centurion freight strike impact",
+            "url": "https://thewest.com.au/",
+            "published": "2026-12-15"
+          }
+        ],
+        "lastChecked": "2026-12-15",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed dated 23-hour road-freight stoppage at a national logistics operator.",
+          "exposureVerified": false
+        }
       },
       {
         "id": "italy-italo-national-rail-20261216",
@@ -7140,6 +7205,83 @@
           "reason": "Dated nationwide rail-sector strike calls within the planning window.",
           "exposureVerified": false
         }
+      },
+      {
+        "id": "argentina-ate-anac-december-2026",
+        "date": "2026-12-17",
+        "endDate": "2026-12-31",
+        "title": "Argentina airports: ATE-ANAC month-long action plan",
+        "company": "ATE · National Civil Aviation Administration (ANAC)",
+        "site": "Airports nationwide",
+        "country": "Argentina",
+        "region": "South America",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "national-sector",
+        "state": "postponed",
+        "status": "Start postponed by 48 hours to 17 December; action plan still runs through 31 December",
+        "label": "Postponed · nationwide airport action now due from 17 December",
+        "summary": "ATE postponed the start of its nationwide ANAC airport action by 48 hours, from 15 to 17 December, after the government ordered the union to guarantee minimum services. The union says the plan remains in force through 31 December at 24 airports, with partial operational stoppages, full administrative and training stoppages, and assemblies. Exemptions and minimum services still apply.",
+        "impact": "Potential delays or rescheduling at 24 airports now begin no earlier than 17 December. This is not a blanket airport shutdown, and no confirmed cancellation list has been published.",
+        "sources": [
+          {
+            "name": "ATE · national airport action plan",
+            "url": "https://ate.org.ar/author/pamartino/",
+            "published": "2026-11-23"
+          },
+          {
+            "name": "Aviacionline · ATE-ANAC December plan",
+            "url": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/argentina/los-trabajadores-de-ate-anac-convocan-a-medidas-de-fuerza-en-todos-los-aeropuertos-del-pais-durante-diciembre_a6b043928cd25aee288800fce",
+            "published": "2026-11-23"
+          },
+          {
+            "name": "Noticias Argentinas · ATE-ANAC action begins at Salta",
+            "url": "https://noticiasargentinas.com/politica/ate-anac-llevara-adelante-medidas-de-fuerza-en-aeropuertos-de-todo-el-pais_a6b0f345f030b36cd43a9ae7d",
+            "published": "2026-12-01"
+          },
+          {
+            "name": "ATE · 24-airport action from 15–31 December",
+            "url": "https://ate.org.ar/261208-paro-aeropuertos/",
+            "published": "2026-12-09"
+          },
+          {
+            "name": "TN · ATE postpones airport action by 48 hours",
+            "url": "https://tn.com.ar/economia/2026/12/15/paro-en-los-aeropuertos-ate-postergo-las-medidas-de-fuerza-por-48-horas-tras-una-intimacion-del-gobierno/",
+            "published": "2026-12-15"
+          }
+        ],
+        "lastChecked": "2026-12-15",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed nationwide aviation-sector industrial-action plan.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-02",
+            "status": "Action began at Salta; escalation threatened from 15 December",
+            "summary": "ATE-ANAC began its December action plan at Salta airport on 1 December. The union says actions may intensify from 15 December without a response. No complete airport-by-airport timetable or confirmed nationwide flight shutdown has been published; essential safety services continue.",
+            "sources": [
+              "https://noticiasargentinas.com/politica/ate-anac-llevara-adelante-medidas-de-fuerza-en-aeropuertos-de-todo-el-pais_a6b0f345f030b36cd43a9ae7d"
+            ]
+          },
+          {
+            "checked": "2026-12-09",
+            "status": "Nationwide partial operational and full administrative action called at 24 airports from 15–31 December",
+            "summary": "ATE has formally called nationwide airport industrial action at 24 aerodromes from 15 through 31 December. The all-day plan includes partial stoppages in operational functions, full stoppages in administrative and training work, and workplace assemblies. Public, medical, emergency, humanitarian, already-operating and single-daily-frequency flights are exempt; this is not a blanket 17-day airport shutdown.",
+            "sources": [
+              "https://ate.org.ar/261208-paro-aeropuertos/"
+            ]
+          },
+          {
+            "checked": "2026-12-15",
+            "status": "Start postponed by 48 hours to 17 December; action plan still runs through 31 December",
+            "summary": "ATE postponed the start of the 24-airport action plan from 15 to 17 December after a government minimum-service order; the plan otherwise remains announced through 31 December.",
+            "sources": [
+              "https://tn.com.ar/economia/2026/12/15/paro-en-los-aeropuertos-ate-postergo-las-medidas-de-fuerza-por-48-horas-tras-una-intimacion-del-gobierno/"
+            ]
+          }
+        ]
       },
       {
         "id": "canada-porter-pilots-20261217",
@@ -7224,13 +7366,13 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "airline sector",
-        "state": "announced",
+        "state": "cancelled",
         "date": "2026-12-17",
         "endDate": "2026-12-26",
-        "status": "Pilots and Air France cabin crew called to strike from 17–26 December",
-        "label": "Announced · airline crews over Christmas period",
-        "summary": "Pilot unions SNPL and SPAF called Air France and Transavia France pilots to strike from 00:00 on 17 December through 23:59 on 26 December. UNAC Air France and UNSA PNC/SNPNC-FO also called Air France cabin crew. The dispute concerns proposed taxation of end-of-career payments. No airline cancellation schedule or confirmed participation rate has been published.",
-        "impact": "Potential Air France and Transavia cancellations or delays during the Christmas travel period. This overlaps with the separate ADP airport-staff notices for 17–20 December; impacts must not be double-counted.",
+        "status": "17–26 December pilot and cabin-crew strike notices withdrawn",
+        "label": "Cancelled · Christmas-period crew notices lifted",
+        "summary": "The SPAF and SNPL pilot unions withdrew their 17–26 December strike notice for Air France and Transavia after a budget amendment preserved the prior tax treatment of end-of-career payments. SNPNC-FO and its cabin-crew partners also withdrew their national notice. The separate Aéroports de Paris staff strike call for 17–20 December remains in place.",
+        "impact": "The Air France and Transavia crew action recorded here is no longer expected to proceed. This does not cancel the separate ADP airport-staff notices at Paris-CDG and Orly.",
         "sources": [
           {
             "name": "SPAF · Air France and Transavia pilot strike call",
@@ -7241,14 +7383,35 @@
             "name": "UNSA PNC · Air France cabin-crew strike notice",
             "url": "https://www.unsa-pnc.com/fiscalisation-des-ics-appel-a-la-greve-du-17-au-26-decembre",
             "published": "2026-12-08"
+          },
+          {
+            "name": "SPAF · 17–26 December pilot notice withdrawn",
+            "url": "https://syndicatspaf.com/wp-content/uploads/2026/12/IFC-levee-du-preavis_compressed.pdf",
+            "published": "2026-12-12"
+          },
+          {
+            "name": "SNPNC-FO · national cabin-crew notice withdrawn",
+            "url": "https://snpnc.org/communique-de-presse/indemnites-de-depart-le-snpnc-fo-leve-son-preavis-de-greve/",
+            "published": "2026-12-12"
           }
         ],
-        "lastChecked": "2026-12-10",
+        "lastChecked": "2026-12-15",
         "screening": {
           "decision": "internal",
           "reason": "Dated airline-sector strike call by multiple pilot and cabin-crew unions; participation and flight impact remain unconfirmed.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-15",
+            "status": "17–26 December pilot and cabin-crew strike notices withdrawn",
+            "summary": "Pilot and cabin-crew unions withdrew their 17–26 December notices after the budget text preserved the relevant tax treatment. The separate ADP airport-staff action remains announced.",
+            "sources": [
+              "https://syndicatspaf.com/wp-content/uploads/2026/12/IFC-levee-du-preavis_compressed.pdf",
+              "https://snpnc.org/communique-de-presse/indemnites-de-depart-le-snpnc-fo-leve-son-preavis-de-greve/"
+            ]
+          }
+        ]
       },
       {
         "id": "uk-london-underground-20261217",
@@ -8793,23 +8956,8 @@
       {
         "region": "Europe",
         "checkedAt": "2026-12-15",
-        "note": "Afternoon review: about 4,000 Volkswagen, subsidiary and supplier workers rallied as the second VW bargaining round opened in Zwickau. No agreement or strike call was reported by the cutoff; the peace obligation remains in force through 31 December. Bosch Vendôme’s expected management decision was not yet verifiable, so its prior check date is preserved.",
+        "note": "Evening review: Volkswagen’s second Zwickau round ended without agreement; IG Metall’s commission will decide on 21 December whether to recommend January warning strikes, but no strike is yet called. Air France/Transavia crew notices for 17–26 December were withdrawn, while the separate ADP airport-staff action remains. Italy’s nationwide taxi and Bologna ENAV actions for 15 December were cancelled. Bosch Vendôme’s expected decision remained unverified, so its prior check date is preserved.",
         "sources": [
-          {
-            "name": "PCS · national strike announcement",
-            "url": "https://www.pcs.org.uk/news-events/news/national-day-strike-action-announced-nec",
-            "published": "2026-12-07"
-          },
-          {
-            "name": "Le Parisien · CGT and FO ADP strike notices",
-            "url": "https://www.leparisien.fr/economie/transport-aerien-deux-syndicats-daeroports-de-paris-appellent-a-la-greve-le-premier-week-end-des-vacances-de-noel-28-11-2026-5TRCVJBJZ5C5VL3FBINGYLU5SI.php",
-            "published": "2026-11-28"
-          },
-          {
-            "name": "Cadena SER · indefinite strike call and plant/customer background",
-            "url": "https://cadenaser.com/galicia/2026/12/09/magna-seating-vigo-convoca-una-huelga-indefinida-a-raiz-de-la-ola-de-despidos-radio-vigo/",
-            "published": "2026-12-09"
-          },
           {
             "name": "Atlántico · strike date and reported small Volkswagen project",
             "url": "https://www.atlantico.net/economia/convocada-huelga-indefinida-magna-seating-vigo_1_20261209-4524863.html",
@@ -8869,13 +9017,27 @@
             "name": "IG Metall · about 4,000 rally during Volkswagen bargaining round",
             "url": "https://nieder-sachsen-anhalt.igmetall.de/Aktuelles/2026/2026-12-15-rund-4000-menschen-stehen-in-zwickau-gegen-den-kahlschlag-bei-volkswagen-auf",
             "published": "2026-12-15"
+          },
+          {
+            "name": "Reuters · VW talks end without agreement; commission vote due 21 December",
+            "url": "https://www.reuters.com/business/world-at-work/ig-metalls-commission-vote-warning-strikes-volkswagen-december-21-2026-12-15/",
+            "published": "2026-12-15"
+          },
+          {
+            "name": "SPAF · 17–26 December pilot notice withdrawn",
+            "url": "https://syndicatspaf.com/wp-content/uploads/2026/12/IFC-levee-du-preavis_compressed.pdf",
+            "published": "2026-12-12"
+          },
+          {
+            "name": "Italian Transport Ministry · official strike database",
+            "url": "https://scioperi.mit.gov.it/mit2/public/scioperi/ricerca"
           }
         ]
       },
       {
         "region": "North America",
         "checkedAt": "2026-12-15",
-        "note": "Morning review: Porter pilots served a formal 72-hour strike notice, creating an earliest walkout time of 19:00 ET on 17 December while talks continue. Highland Valley Copper remains on strike with no newer settlement or return-to-work announcement. No fresh US or Mexican coastwide port, rail or automotive stoppage was confirmed.",
+        "note": "Evening review: Porter Airlines pilots remain under a formal 72-hour notice with a possible walkout from about 19:00 ET on 17 December. Flights operated normally on 15 December and no tentative agreement or cancellation of the notice was verified.",
         "sources": [
           {
             "name": "United Steelworkers Canada · Highland Valley workers rally",
@@ -8946,7 +9108,7 @@
             "published": "2026-12-14"
           },
           {
-            "name": "Reuters · Porter pilots issue 72-hour strike notice",
+            "name": "Reuters · Porter 72-hour strike notice and continuing talks",
             "url": "https://www.reuters.com/business/world-at-work/canadas-porter-airlines-pilots-issue-72-hour-strike-notice-contract-talks-2026-12-15/",
             "published": "2026-12-15"
           }
@@ -8955,13 +9117,8 @@
       {
         "region": "South America",
         "checkedAt": "2026-12-15",
-        "note": "Afternoon review: ATE formally called a separate 24-hour nationwide public-sector strike for 21 December, while the CGT’s four-hour workplace stoppage remains called and UTA says buses will operate normally. The full-day ATE call is recorded separately because it is a confirmed national-sector strike, not an expansion of the CGT call.",
+        "note": "Evening review: ATE postponed the start of its ANAC action at 24 airports by 48 hours to 17 December after a minimum-service order. The separate 24-hour ATE public-sector strike and CGT’s four-hour nationwide stoppage remain called for 21 December.",
         "sources": [
-          {
-            "name": "Universidad de Chile · November truckers agreement",
-            "url": "https://radio.uchile.cl/2026/11/12/gobierno-anuncia-acuerdo-con-gremios-de-camioneros-para-poner-fin-a-la-paralizacion/",
-            "published": "2026-11-12"
-          },
           {
             "name": "El Comercio · November 16–18 Peruvian freight stoppage",
             "url": "https://elcomercio.pe/lima/transporte/transportistas-de-carga-pesada-anuncian-paro-nacional-de-72-horas-para-noviembre-ultimas-noticia/"
@@ -9030,13 +9187,18 @@
             "name": "ATE · official 24-hour national public-sector strike call",
             "url": "https://ate.org.ar/261215-paro-nacional/",
             "published": "2026-12-15"
+          },
+          {
+            "name": "TN · ATE postpones airport action to 17 December",
+            "url": "https://tn.com.ar/economia/2026/12/15/paro-en-los-aeropuertos-ate-postergo-las-medidas-de-fuerza-por-48-horas-tras-una-intimacion-del-gobierno/",
+            "published": "2026-12-15"
           }
         ]
       },
       {
         "region": "Asia",
         "checkedAt": "2026-12-15",
-        "note": "Morning review: Assam’s 48-hour statewide commercial-transport call for 22–23 December was reconfirmed, with the union demanding written commitments within one week. KORAIL’s 10 December strike remains postponed after tentative agreement; no additional major automotive or port action was confirmed.",
+        "note": "Evening review found no newly confirmed major national, port, rail, automotive or Volkswagen-linked strike call beyond the saved records. South Korea’s suspended KORAIL action remains on hold pending the tentative-agreement process.",
         "sources": [
           {
             "name": "Aju Press · 2 December KORAIL delay update",
@@ -9118,7 +9280,7 @@
       {
         "region": "Africa",
         "checkedAt": "2026-12-15",
-        "note": "Afternoon review: TAAG’s pilots suspended their phased 15 December–15 January strike before it began after an agreement, preserving normal holiday flights. Kenya’s aviation ultimatum reached its deadline, but no formal seven-day notice was verifiable at the cutoff; that item remains a risk and its prior verification date is preserved.",
+        "note": "Evening review: no formal KAWU seven-day notice or settlement with KCAA was verifiable after the 15 December deadline, so the Kenya item remains a risk and its prior verification date is preserved. TAAG’s suspended pilots’ strike remains cancelled before start.",
         "sources": [
           {
             "name": "The Guardian Nigeria · ASUP Zone D action",
@@ -9200,7 +9362,7 @@
       {
         "region": "Australia / Oceania",
         "checkedAt": "2026-12-15",
-        "note": "Morning review: QantasLink A220 pilots’ protected work bans continue without stoppages or a new end date; no blanket cancellations were reported. No fresh major New Zealand or Pacific transport strike or Volkswagen-specific disruption was verified.",
+        "note": "Evening review: TWU members at Centurion are formally called to a 23-hour national-company freight stoppage on 16 December. QantasLink protected work bans remain separate from a strike and no new walkout was verified there.",
         "sources": [
           {
             "name": "ARTC · Fair Work Commission decision",
@@ -9266,13 +9428,18 @@
             "name": "ABC News · QantasLink work bans without stoppages",
             "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372",
             "published": "2026-12-11"
+          },
+          {
+            "name": "TWU · Centurion 23-hour strike notice",
+            "url": "https://www.twu.com.au/wp-content/uploads/2026/12/Centurion-23-hr-strike.pdf",
+            "published": "2026-12-11"
           }
         ]
       }
     ],
-    "coverageNote": "Afternoon six-region review on 15 December: recorded a 4,000-person Volkswagen/IG Metall bargaining rally without misclassifying it as a strike; added ATE’s confirmed full-day Argentine public-sector strike; and recorded the pre-start suspension of TAAG’s phased pilots’ strike. Incomplete Bosch and Kenya deadline checks retain their prior verification dates.",
-    "refreshStatus": "Full six-region afternoon review refreshed on 2026-12-15; two events added, two related records updated, and one direct Volkswagen bargaining milestone updated.",
-    "dailyTime": "13:00 Europe/Prague",
+    "coverageNote": "Evening six-region review on 15 December: Volkswagen talks ended without agreement and a 21 December warning-strike decision meeting was set; Air France/Transavia crew notices were withdrawn; Argentina’s airport action was postponed to 17 December; a 23-hour Centurion freight strike was added; and two Italian transport cancellations were recorded. Unverified Bosch and Kenya deadline outcomes retain their prior entry dates.",
+    "refreshStatus": "Full six-region evening review refreshed on 2026-12-15; three events added, four existing events updated, and the Volkswagen risk milestone materially escalated without converting it into a strike call.",
+    "dailyTime": "19:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -11284,6 +11451,53 @@
         "published": "2026-12-14",
         "region": "Africa",
         "country": "Angola",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Reuters · VW talks end without agreement; commission vote due 21 December",
+        "url": "https://www.reuters.com/business/world-at-work/ig-metalls-commission-vote-warning-strikes-volkswagen-december-21-2026-12-15/",
+        "published": "2026-12-15",
+        "region": "Europe",
+        "country": "Germany",
+        "priority": "Volkswagen Group"
+      },
+      {
+        "name": "SPAF · 17–26 December pilot notice withdrawn",
+        "url": "https://syndicatspaf.com/wp-content/uploads/2026/12/IFC-levee-du-preavis_compressed.pdf",
+        "published": "2026-12-12",
+        "region": "Europe",
+        "country": "France",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "SNPNC-FO · national cabin-crew notice withdrawn",
+        "url": "https://snpnc.org/communique-de-presse/indemnites-de-depart-le-snpnc-fo-leve-son-preavis-de-greve/",
+        "published": "2026-12-12",
+        "region": "Europe",
+        "country": "France",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "TN · ATE postpones airport action to 17 December",
+        "url": "https://tn.com.ar/economia/2026/12/15/paro-en-los-aeropuertos-ate-postergo-las-medidas-de-fuerza-por-48-horas-tras-una-intimacion-del-gobierno/",
+        "published": "2026-12-15",
+        "region": "South America",
+        "country": "Argentina",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "TWU · Centurion 23-hour strike notice",
+        "url": "https://www.twu.com.au/wp-content/uploads/2026/12/Centurion-23-hr-strike.pdf",
+        "published": "2026-12-11",
+        "region": "Australia / Oceania",
+        "country": "Australia",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Italian Transport Ministry · official strike database",
+        "url": "https://scioperi.mit.gov.it/mit2/public/scioperi/ricerca",
+        "region": "Europe",
+        "country": "Italy",
         "priority": "Transport / logistics"
       }
     ]
