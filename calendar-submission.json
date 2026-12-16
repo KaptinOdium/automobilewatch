@@ -1,9 +1,9 @@
 {
   "expectedRevision": 60,
   "snapshot": {
-    "asOf": "2026-12-15",
-    "rangeStart": "2026-12-15",
-    "rangeEnd": "2027-03-14",
+    "asOf": "2026-12-16",
+    "rangeStart": "2026-12-16",
+    "rangeEnd": "2027-03-15",
     "events": [
       {
         "id": "nigeria-apmt-apapa-dockworkers-20261202",
@@ -6160,6 +6160,47 @@
         ]
       },
       {
+        "id": "nigeria-namda-warning-20261207",
+        "date": "2026-12-07",
+        "endDate": "2026-12-13",
+        "title": "Nigeria: medical and dental academics’ nationwide warning strike",
+        "company": "Nigerian Association of Medical and Dental Academics (NAMDA)",
+        "site": "Medical and dental faculties nationwide",
+        "country": "Nigeria",
+        "region": "Africa",
+        "category": "strike",
+        "relevance": "nationwide",
+        "scope": "national-sector",
+        "state": "ended",
+        "status": "Scheduled one-week nationwide warning strike window elapsed",
+        "label": "Ended · national medical-education sector",
+        "summary": "NAMDA members carried out a one-week nationwide warning strike from 7 December over salary structures, unpaid academic allowances and alleged discriminatory remuneration. Reports confirmed withdrawal of services and disrupted medical training, including a postponed final MBBS examination. The published one-week window has elapsed; no verified extension or indefinite follow-on call was found by 16 December.",
+        "impact": "National medical and dental education was disrupted during the warning strike. No automotive, Volkswagen or freight exposure is established.",
+        "sources": [
+          {
+            "name": "The Guardian Nigeria · NAMDA warning strike begins",
+            "url": "https://guardian.ng/news/lecturers-commence-warning-strike-over-unpaid-allowances-salary-disputes/",
+            "published": "2026-12-09"
+          },
+          {
+            "name": "Punch · NAMDA confirms nationwide warning strike",
+            "url": "https://punchng.com/why-namda-members-are-on-strike-secretary/",
+            "published": "2026-12-10"
+          },
+          {
+            "name": "Vanguard · nationwide warning strike and escalation threat",
+            "url": "https://www.vanguardngr.com/2026/12/striking-medical-lecturers-threaten-indefinite-action-over-unmet-demands/",
+            "published": "2026-12-08"
+          }
+        ],
+        "lastChecked": "2026-12-16",
+        "screening": {
+          "decision": "closed",
+          "reason": "Confirmed fixed one-week national-sector warning strike; the published window elapsed without a verified extension.",
+          "exposureVerified": false
+        }
+      },
+      {
         "id": "france-marseille-tug-extension-20261208",
         "title": "Marseille-Fos: tug strike suspended; service resumed",
         "company": "Boluda Marseille-Fos officers · CGT · CFE-CGC",
@@ -6653,10 +6694,10 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "named freight site",
-        "state": "ongoing",
-        "status": "Scheduled two-day freight action reached second day",
-        "label": "Ongoing",
-        "summary": "The official-derived Italian strike register continues to list FILT-CGIL action by MNS Trasporti personnel operating at the GLS Italy site in Pratosardo across 14–15 December. The action reached its second scheduled day; hours, participation and shipment impact remain unreported.",
+        "state": "ended",
+        "status": "Scheduled strike window ended on 15 December",
+        "label": "Ended · scheduled action elapsed",
+        "summary": "The official-derived Italian strike register continues to list FILT-CGIL action by MNS Trasporti personnel operating at the GLS Italy site in Pratosardo across 14–15 December. The action reached its second scheduled day; hours, participation and shipment impact remain unreported. The dated strike window ended on 15 December; no extension or replacement date was verified in the 16 December morning review.",
         "impact": "Potential local parcel/freight disruption at the named Sardinia site; no Volkswagen exposure identified.",
         "sources": [
           {
@@ -6665,12 +6706,22 @@
             "published": "2026-12-14"
           }
         ],
-        "lastChecked": "2026-12-15",
+        "lastChecked": "2026-12-16",
         "screening": {
           "decision": "included",
           "reason": "Dated logistics action at a named freight site; operational impact remains unverified.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-16",
+            "status": "Scheduled strike window ended on 15 December",
+            "summary": "The published strike window ended on 15 December. No extension or replacement date was verified.",
+            "sources": [
+              "https://scioperiitalia.it/"
+            ]
+          }
+        ]
       },
       {
         "id": "italy-rome-airports-services-20261214",
@@ -6929,10 +6980,10 @@
         "category": "strike",
         "relevance": "nationwide",
         "scope": "national-sector",
-        "state": "ongoing",
-        "status": "Scheduled national-sector strike day reached",
-        "label": "Ongoing · national sector",
-        "summary": "The nationwide strike call for employees of French Social Security bodies reached its scheduled 15 December date. The CGT confirmed rallies at the Labour Ministry in Paris and at prefectures and workplaces in the regions over pay and the value of the salary point. This is national within the sector, not a general strike across the whole economy; participation figures were not yet available in the morning review.",
+        "state": "ended",
+        "status": "Scheduled strike window ended on 15 December",
+        "label": "Ended · scheduled action elapsed",
+        "summary": "The nationwide strike call for employees of French Social Security bodies reached its scheduled 15 December date. The CGT confirmed rallies at the Labour Ministry in Paris and at prefectures and workplaces in the regions over pay and the value of the salary point. This is national within the sector, not a general strike across the whole economy; participation figures were not yet available in the morning review. The dated strike window ended on 15 December; no extension or replacement date was verified in the 16 December morning review.",
         "impact": "Potential disruption to Social Security administrative services; no direct automotive or freight impact established.",
         "sources": [
           {
@@ -6946,12 +6997,23 @@
             "published": "2026-12-14"
           }
         ],
-        "lastChecked": "2026-12-15",
+        "lastChecked": "2026-12-16",
         "screening": {
           "decision": "included",
           "reason": "Confirmed nationwide sector call with a dated strike day.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-16",
+            "status": "Scheduled strike window ended on 15 December",
+            "summary": "The published strike window ended on 15 December. No extension or replacement date was verified.",
+            "sources": [
+              "https://orgasociaux.cgt.fr/mediatheque/pour-nos-salaires-le-15-decembre-tous-en-greve-et-aux-rassemblements/",
+              "https://orgasociaux.cgt.fr/mediatheque/appel-de-la-commission-executive-fnpos-cgt-des-8-9-decembre-2026-greve-et-manifestation-le-15-decembre/"
+            ]
+          }
+        ]
       },
       {
         "id": "italy-bologna-enav-cancelled-20261215",
@@ -7034,9 +7096,9 @@
         "category": "strike",
         "relevance": "logistics",
         "region": "Europe",
-        "status": "24-hour freight strike listed",
-        "label": "Ongoing",
-        "summary": "USB called a 24-hour strike from 00:01 to 24:00 on 15 December for employees of five road-freight contractors working at Unicoop Firenze and Unicoop Etruria operations in Firenze and Livorno. The action is provincial rather than nationwide; participation and shipment losses were not available in the morning review.",
+        "status": "Scheduled strike window ended on 15 December",
+        "label": "Ended · scheduled action elapsed",
+        "summary": "USB called a 24-hour strike from 00:01 to 24:00 on 15 December for employees of five road-freight contractors working at Unicoop Firenze and Unicoop Etruria operations in Firenze and Livorno. The action is provincial rather than nationwide; participation and shipment losses were not available in the morning review. The dated strike window ended on 15 December; no extension or replacement date was verified in the 16 December morning review.",
         "impact": "Potential local delays for contracted road-freight and distribution operations in Tuscany; no Volkswagen-specific exposure is verified.",
         "sources": [
           {
@@ -7049,15 +7111,25 @@
             "url": "https://stradaoggi.it/scioperi/regione/toscana/"
           }
         ],
-        "state": "ongoing",
-        "lastChecked": "2026-12-15",
+        "state": "ended",
+        "lastChecked": "2026-12-16",
         "scope": "subnational",
         "screening": {
           "decision": "monitor",
           "reason": "A dated road-freight stoppage is listed, but no Volkswagen exposure is verified.",
           "exposureVerified": false
         },
-        "evidenceHistory": []
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-16",
+            "status": "Scheduled strike window ended on 15 December",
+            "summary": "The published strike window ended on 15 December. No extension or replacement date was verified.",
+            "sources": [
+              "https://gasbu.app/it/scioperi/it-strike-50168-autotrasporto-firenze",
+              "https://stradaoggi.it/scioperi/regione/toscana/"
+            ]
+          }
+        ]
       },
       {
         "id": "vw-zwickau-20261215",
@@ -7071,8 +7143,8 @@
         "region": "Europe",
         "status": "Second round ended without agreement; strike-decision meeting set for 21 December",
         "label": "Bargaining milestone · warning-strike decision pending",
-        "summary": "Volkswagen and IG Metall ended the second bargaining round in Zwickau without an agreement on 15 December. IG Metall says Volkswagen offered nothing substantial and its bargaining commission will meet on 21 December to decide whether to recommend warning strikes from January. The peace obligation remains in force through 31 December, so no strike is currently called. About 4,000 VW, subsidiary and supplier workers rallied alongside the talks.",
-        "impact": "Direct Volkswagen labour risk has escalated toward a formal warning-strike decision. The 21 December commission meeting is a decision milestone, not a work stoppage; any January action still requires a subsequent call.",
+        "summary": "Volkswagen and IG Metall ended the second bargaining round in Zwickau without an agreement after about three hours on 15 December. IG Metall’s bargaining committee will meet at noon on 21 December to decide how to proceed; warning strikes would become legally possible after the peace obligation expires on 31 December. The third negotiating round is scheduled for 7 January 2027 in Hanover. No strike is currently called.",
+        "impact": "Direct Volkswagen labour risk has escalated toward a formal warning-strike decision. The 21 December committee meeting is a decision milestone, not a work stoppage; any January action still requires a subsequent call.",
         "sources": [
           {
             "name": "Volkswagen Group · company announcement",
@@ -7098,10 +7170,20 @@
             "name": "Reuters · VW talks end without agreement; commission to decide on warning strikes",
             "url": "https://www.reuters.com/business/world-at-work/ig-metalls-commission-vote-warning-strikes-volkswagen-december-21-2026-12-15/",
             "published": "2026-12-15"
+          },
+          {
+            "name": "IG Metall · second Volkswagen round ends without result",
+            "url": "https://www.igmetall.de/en/tarif/tarifrunden/tarifrunde-volkswagen-2026",
+            "published": "2026-12-15"
+          },
+          {
+            "name": "Volkswagen Group · company statement after second bargaining round",
+            "url": "https://www.volkswagen-group.com/en/press-releases/second-round-of-collective-bargaining-talks-volkswagen-ag-remains-committed-to-swift-sustainable-solutions-on-costs-and-working-hours-20912",
+            "published": "2026-12-15"
           }
         ],
         "state": "milestone",
-        "lastChecked": "2026-12-15",
+        "lastChecked": "2026-12-16",
         "scope": "company",
         "screening": {
           "decision": "watch",
@@ -7132,6 +7214,15 @@
             "sources": [
               "https://www.reuters.com/business/world-at-work/ig-metalls-commission-vote-warning-strikes-volkswagen-december-21-2026-12-15/"
             ]
+          },
+          {
+            "checked": "2026-12-16",
+            "status": "Second round ended without agreement; strike-decision meeting set for 21 December",
+            "summary": "Primary union and company statements confirm the second round ended without agreement. IG Metall’s committee meets 21 December; negotiations resume 7 January in Hanover; no strike is yet called.",
+            "sources": [
+              "https://www.igmetall.de/en/tarif/tarifrunden/tarifrunde-volkswagen-2026",
+              "https://www.volkswagen-group.com/en/press-releases/second-round-of-collective-bargaining-talks-volkswagen-ag-remains-committed-to-swift-sustainable-solutions-on-costs-and-working-hours-20912"
+            ]
           }
         ]
       },
@@ -7147,11 +7238,11 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "national company network",
-        "state": "announced",
-        "status": "23-hour stoppage called from 00:00 to 22:59 on 16 December",
-        "label": "Announced · national freight-company stoppage",
-        "summary": "TWU members at Centurion are called to stop work for 23 hours on 16 December, from 00:00 to 22:59. Long-distance and heavy-haul drivers are instructed to park at the nearest roadhouse when their action begins. The dispute concerns pay keeping pace with inflation, backpay to 1 July and a 2029 agreement expiry.",
-        "impact": "Potential disruption to Centurion road-freight movements, including retail and resources supply chains. No Volkswagen-specific cargo or supplier exposure is verified.",
+        "state": "ongoing",
+        "status": "23-hour nationwide-company freight stoppage active until 22:59 on 16 December",
+        "label": "Ongoing · 23-hour freight stoppage",
+        "summary": "Hundreds of TWU members at Centurion began a 23-hour protected stoppage at 00:00 on 16 December, due to run until 22:59. Long-distance and heavy-haul drivers were instructed to park at the nearest roadhouse. The dispute concerns pay, backpay to 1 July, job security and a 2029 agreement expiry.",
+        "impact": "Confirmed disruption to Centurion road-freight movements, including some retail and resources supply chains. The company says essential remote-community supplies are protected and reports limited participation; no Volkswagen-specific cargo is verified.",
         "sources": [
           {
             "name": "TWU · Centurion 23-hour strike notice",
@@ -7162,14 +7253,35 @@
             "name": "The West Australian · Centurion freight strike impact",
             "url": "https://thewest.com.au/",
             "published": "2026-12-15"
+          },
+          {
+            "name": "TWU · Centurion drivers strike for fair pay and job security",
+            "url": "https://www.twu.com.au/media/",
+            "published": "2026-12-16"
+          },
+          {
+            "name": "Big Rigs · Centurion stoppage begins",
+            "url": "https://bigrigs.com.au/2026/12/16/centurion-truckies-told-to-park-up-in-23-hour-strike/",
+            "published": "2026-12-16"
           }
         ],
-        "lastChecked": "2026-12-15",
+        "lastChecked": "2026-12-16",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated 23-hour road-freight stoppage at a national logistics operator.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-16",
+            "status": "23-hour nationwide-company freight stoppage active until 22:59 on 16 December",
+            "summary": "The 23-hour protected stoppage began at midnight. TWU reports hundreds involved; Centurion says essential remote-community supplies remain protected and participation is limited.",
+            "sources": [
+              "https://www.twu.com.au/media/",
+              "https://bigrigs.com.au/2026/12/16/centurion-truckies-told-to-park-up-in-23-hour-strike/"
+            ]
+          }
+        ]
       },
       {
         "id": "italy-italo-national-rail-20261216",
@@ -7181,12 +7293,12 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "national rail sector",
-        "state": "announced",
+        "state": "ongoing",
         "date": "2026-12-16",
         "endDate": "2026-12-17",
-        "status": "Overlapping nationwide Italo actions called for 16 December",
-        "label": "Announced · national high-speed rail",
-        "summary": "UILT-UIL called Italo operating crews to strike from 03:00 on 16 December until 02:00 on 17 December. FILT-CGIL, FIT-CISL, UGL Ferrovieri and FAST-Confsal called overlapping action from 09:01 to 16:59 on 16 December. The calls concern Italo staff only; Trenitalia and Trenord are not included.",
+        "status": "Overlapping nationwide Italo strike windows active on 16 December",
+        "label": "Ongoing · national rail action",
+        "summary": "Overlapping nationwide Italo strike calls are active on 16 December: a 23-hour onboard-crew action from 03:00 on 16 December to 02:00 on 17 December and separate all-staff calls from 09:01 to 16:59. Guaranteed trains apply; delays and cancellations are expected.",
         "impact": "Potential cancellations and timetable disruption on Italo’s national high-speed network. Guaranteed-train details were not yet published at the check.",
         "sources": [
           {
@@ -7199,12 +7311,23 @@
             "url": "https://www.filtcgil.it/notizie/2771-16-12-sciopero-italo.html"
           }
         ],
-        "lastChecked": "2026-12-10",
+        "lastChecked": "2026-12-16",
         "screening": {
           "decision": "internal",
           "reason": "Dated nationwide rail-sector strike calls within the planning window.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-16",
+            "status": "Overlapping nationwide Italo strike windows active on 16 December",
+            "summary": "Overlapping nationwide Italo strike calls are active on 16 December: a 23-hour onboard-crew action from 03:00 on 16 December to 02:00 on 17 December and separate all-staff calls from 09:01 to 16:59. Guaranteed trains apply; delays and cancellations are expected.",
+            "sources": [
+              "https://www.filtcgil.it/images/Italo_Dichiarazione_Sciopero.pdf",
+              "https://www.filtcgil.it/notizie/2771-16-12-sciopero-italo.html"
+            ]
+          }
+        ]
       },
       {
         "id": "argentina-ate-anac-december-2026",
@@ -7414,19 +7537,60 @@
         ]
       },
       {
+        "id": "portugal-cp-drivers-20261217",
+        "date": "2026-12-17",
+        "endDate": "2027-01-01",
+        "title": "Portugal: CP train drivers’ national strike programme",
+        "company": "CP – Comboios de Portugal · SMAQ",
+        "site": "National CP rail network",
+        "country": "Portugal",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "national rail sector",
+        "state": "announced",
+        "status": "National partial and full strike periods called from 17 December to 1 January",
+        "label": "Announced · national rail-sector action",
+        "summary": "SMAQ has called a programme of partial and full strike action at national rail operator CP from 17 December through 1 January. It includes action affecting specific services on 17 December, a full stoppage on 18 December with minimum urban services, partial Lisbon urban action from 19–23 December, and a full stoppage from 20:00 on 31 December to 06:00 on 1 January.",
+        "impact": "National passenger-rail disruption is expected across multiple periods. The 18 December minimum-service ruling provides roughly 25% of normal urban services in Lisbon and Porto; no Volkswagen-specific freight impact is established.",
+        "sources": [
+          {
+            "name": "Portugal Economic and Social Council · CP strike minimum-services case",
+            "url": "https://ces.pt/decisoes/proc-n-o-arb-41-2026-greve-na-cp-comboios-de-portugal-e-p-e-smaq/",
+            "published": "2026-12-14"
+          },
+          {
+            "name": "RTP · CP drivers’ strike periods and minimum services",
+            "url": "https://www.rtp.pt/noticias/economia/greve-de-maquinistas-da-cp-decretados-servicos-minimos-para-urbanos-de-lisboa-e-porto_n1785552",
+            "published": "2026-12-15"
+          },
+          {
+            "name": "CP · service disruption notice",
+            "url": "https://www.cp.pt/info/en/search?delta=4&modifiedFrom=2026-12-15&modifiedTo=2026-12-16&q=horarios+comboios&sort=modified-",
+            "published": "2026-12-15"
+          }
+        ],
+        "lastChecked": "2026-12-16",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed dated national rail-sector strike programme with official minimum-service ruling.",
+          "exposureVerified": false
+        }
+      },
+      {
         "id": "uk-london-underground-20261217",
         "title": "London Underground: RMT Tube-driver strike window",
         "country": "United Kingdom",
         "company": "RMT / London Underground",
         "date": "2026-12-17",
-        "state": "announced",
-        "status": "Announced · metropolitan passenger rail",
-        "label": "Announced · metropolitan passenger rail",
-        "lastChecked": "2026-12-08",
+        "state": "postponed",
+        "status": "Strike window suspended after progress in ACAS talks",
+        "label": "Suspended · talks continue",
+        "lastChecked": "2026-12-16",
         "region": "Europe",
         "relevance": "logistics",
         "category": "strike",
-        "summary": "TfL lists a separate driver strike window from noon local time on 2026-12-17 to 11:59 on 2026-12-18. Services and crowding vary by line. This is passenger rail; no freight stoppage or supplier participation is identified.",
+        "summary": "RMT suspended this planned London Underground driver strike window on 15 December after progress in ACAS talks. Management presented new proposals on tie-in arrangements, duty notifications, coverage and union representation. The union retains a mandate for further action if the dispute is not resolved, but this dated stoppage is not proceeding.",
         "sources": [
           {
             "name": "Transport for London · planned Underground strike dates",
@@ -7435,6 +7599,11 @@
           {
             "name": "National Rail · London Underground industrial action",
             "url": "https://www.nationalrail.co.uk/disruptions/london-underground-industrial-action-20261106/"
+          },
+          {
+            "name": "RMT · December and January Tube strikes suspended",
+            "url": "https://www.rmt.org.uk/news/tube-strikes-suspended/",
+            "published": "2026-12-15"
           }
         ],
         "screening": {
@@ -7446,7 +7615,18 @@
         "scope": "metropolitan passenger network",
         "endDate": "2026-12-18",
         "startAt": "2026-12-17T12:00:00Z",
-        "endAt": "2026-12-18T11:59:00Z"
+        "endAt": "2026-12-18T11:59:00Z",
+        "impact": "The planned Tube disruption for this date is averted. The wider dispute remains open, and later February strike dates are not covered by this suspension announcement.",
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-16",
+            "status": "Strike window suspended after progress in ACAS talks",
+            "summary": "RMT suspended this planned London Underground driver strike window on 15 December after progress in ACAS talks. Management presented new proposals on tie-in arrangements, duty notifications, coverage and union representation. The union retains a mandate for further action if the dispute is not resolved, but this dated stoppage is not proceeding.",
+            "sources": [
+              "https://www.rmt.org.uk/news/tube-strikes-suspended/"
+            ]
+          }
+        ]
       },
       {
         "id": "uk-pcs-civil-service-20261217",
@@ -7596,14 +7776,14 @@
         "country": "United Kingdom",
         "company": "RMT / London Underground",
         "date": "2026-12-19",
-        "state": "announced",
-        "status": "Announced · metropolitan passenger rail",
-        "label": "Announced · metropolitan passenger rail",
-        "lastChecked": "2026-12-08",
+        "state": "postponed",
+        "status": "Strike window suspended after progress in ACAS talks",
+        "label": "Suspended · talks continue",
+        "lastChecked": "2026-12-16",
         "region": "Europe",
         "relevance": "logistics",
         "category": "strike",
-        "summary": "TfL lists a separate driver strike window from noon local time on 2026-12-19 to 11:59 on 2026-12-20. Services and crowding vary by line. This is passenger rail; no freight stoppage or supplier participation is identified.",
+        "summary": "RMT suspended this planned London Underground driver strike window on 15 December after progress in ACAS talks. Management presented new proposals on tie-in arrangements, duty notifications, coverage and union representation. The union retains a mandate for further action if the dispute is not resolved, but this dated stoppage is not proceeding.",
         "sources": [
           {
             "name": "Transport for London · planned Underground strike dates",
@@ -7612,6 +7792,11 @@
           {
             "name": "National Rail · London Underground industrial action",
             "url": "https://www.nationalrail.co.uk/disruptions/london-underground-industrial-action-20261106/"
+          },
+          {
+            "name": "RMT · December and January Tube strikes suspended",
+            "url": "https://www.rmt.org.uk/news/tube-strikes-suspended/",
+            "published": "2026-12-15"
           }
         ],
         "screening": {
@@ -7623,7 +7808,18 @@
         "scope": "metropolitan passenger network",
         "endDate": "2026-12-20",
         "startAt": "2026-12-19T12:00:00Z",
-        "endAt": "2026-12-20T11:59:00Z"
+        "endAt": "2026-12-20T11:59:00Z",
+        "impact": "The planned Tube disruption for this date is averted. The wider dispute remains open, and later February strike dates are not covered by this suspension announcement.",
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-16",
+            "status": "Strike window suspended after progress in ACAS talks",
+            "summary": "RMT suspended this planned London Underground driver strike window on 15 December after progress in ACAS talks. Management presented new proposals on tie-in arrangements, duty notifications, coverage and union representation. The union retains a mandate for further action if the dispute is not resolved, but this dated stoppage is not proceeding.",
+            "sources": [
+              "https://www.rmt.org.uk/news/tube-strikes-suspended/"
+            ]
+          }
+        ]
       },
       {
         "id": "argentina-ate-public-sector-20261221",
@@ -7910,14 +8106,14 @@
         "country": "United Kingdom",
         "company": "RMT / London Underground",
         "date": "2027-01-04",
-        "state": "announced",
-        "status": "Announced · metropolitan passenger rail",
-        "label": "Announced · metropolitan passenger rail",
-        "lastChecked": "2026-12-08",
+        "state": "postponed",
+        "status": "Strike window suspended after progress in ACAS talks",
+        "label": "Suspended · talks continue",
+        "lastChecked": "2026-12-16",
         "region": "Europe",
         "relevance": "logistics",
         "category": "strike",
-        "summary": "TfL lists a separate driver strike window from noon local time on 2027-01-04 to 11:59 on 2027-01-05. Services and crowding vary by line. This is passenger rail; no freight stoppage or supplier participation is identified.",
+        "summary": "RMT suspended this planned London Underground driver strike window on 15 December after progress in ACAS talks. Management presented new proposals on tie-in arrangements, duty notifications, coverage and union representation. The union retains a mandate for further action if the dispute is not resolved, but this dated stoppage is not proceeding.",
         "sources": [
           {
             "name": "Transport for London · planned Underground strike dates",
@@ -7926,6 +8122,11 @@
           {
             "name": "National Rail · London Underground industrial action",
             "url": "https://www.nationalrail.co.uk/disruptions/london-underground-industrial-action-20261106/"
+          },
+          {
+            "name": "RMT · December and January Tube strikes suspended",
+            "url": "https://www.rmt.org.uk/news/tube-strikes-suspended/",
+            "published": "2026-12-15"
           }
         ],
         "screening": {
@@ -7937,7 +8138,18 @@
         "scope": "metropolitan passenger network",
         "endDate": "2027-01-05",
         "startAt": "2027-01-04T12:00:00Z",
-        "endAt": "2027-01-05T11:59:00Z"
+        "endAt": "2027-01-05T11:59:00Z",
+        "impact": "The planned Tube disruption for this date is averted. The wider dispute remains open, and later February strike dates are not covered by this suspension announcement.",
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-16",
+            "status": "Strike window suspended after progress in ACAS talks",
+            "summary": "RMT suspended this planned London Underground driver strike window on 15 December after progress in ACAS talks. Management presented new proposals on tie-in arrangements, duty notifications, coverage and union representation. The union retains a mandate for further action if the dispute is not resolved, but this dated stoppage is not proceeding.",
+            "sources": [
+              "https://www.rmt.org.uk/news/tube-strikes-suspended/"
+            ]
+          }
+        ]
       },
       {
         "id": "uk-london-underground-20270106",
@@ -7945,14 +8157,14 @@
         "country": "United Kingdom",
         "company": "RMT / London Underground",
         "date": "2027-01-06",
-        "state": "announced",
-        "status": "Announced · metropolitan passenger rail",
-        "label": "Announced · metropolitan passenger rail",
-        "lastChecked": "2026-12-08",
+        "state": "postponed",
+        "status": "Strike window suspended after progress in ACAS talks",
+        "label": "Suspended · talks continue",
+        "lastChecked": "2026-12-16",
         "region": "Europe",
         "relevance": "logistics",
         "category": "strike",
-        "summary": "TfL lists a separate driver strike window from noon local time on 2027-01-06 to 11:59 on 2027-01-07. Services and crowding vary by line. This is passenger rail; no freight stoppage or supplier participation is identified.",
+        "summary": "RMT suspended this planned London Underground driver strike window on 15 December after progress in ACAS talks. Management presented new proposals on tie-in arrangements, duty notifications, coverage and union representation. The union retains a mandate for further action if the dispute is not resolved, but this dated stoppage is not proceeding.",
         "sources": [
           {
             "name": "Transport for London · planned Underground strike dates",
@@ -7961,6 +8173,11 @@
           {
             "name": "National Rail · London Underground industrial action",
             "url": "https://www.nationalrail.co.uk/disruptions/london-underground-industrial-action-20261106/"
+          },
+          {
+            "name": "RMT · December and January Tube strikes suspended",
+            "url": "https://www.rmt.org.uk/news/tube-strikes-suspended/",
+            "published": "2026-12-15"
           }
         ],
         "screening": {
@@ -7972,7 +8189,18 @@
         "scope": "metropolitan passenger network",
         "endDate": "2027-01-07",
         "startAt": "2027-01-06T12:00:00Z",
-        "endAt": "2027-01-07T11:59:00Z"
+        "endAt": "2027-01-07T11:59:00Z",
+        "impact": "The planned Tube disruption for this date is averted. The wider dispute remains open, and later February strike dates are not covered by this suspension announcement.",
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-16",
+            "status": "Strike window suspended after progress in ACAS talks",
+            "summary": "RMT suspended this planned London Underground driver strike window on 15 December after progress in ACAS talks. Management presented new proposals on tie-in arrangements, duty notifications, coverage and union representation. The union retains a mandate for further action if the dispute is not resolved, but this dated stoppage is not proceeding.",
+            "sources": [
+              "https://www.rmt.org.uk/news/tube-strikes-suspended/"
+            ]
+          }
+        ]
       },
       {
         "id": "vw-hannover-20270107",
@@ -8955,24 +9183,9 @@
     "coverage": [
       {
         "region": "Europe",
-        "checkedAt": "2026-12-15",
-        "note": "Evening review: Volkswagen’s second Zwickau round ended without agreement; IG Metall’s commission will decide on 21 December whether to recommend January warning strikes, but no strike is yet called. Air France/Transavia crew notices for 17–26 December were withdrawn, while the separate ADP airport-staff action remains. Italy’s nationwide taxi and Bologna ENAV actions for 15 December were cancelled. Bosch Vendôme’s expected decision remained unverified, so its prior check date is preserved.",
+        "checkedAt": "2026-12-16",
+        "note": "Morning review: primary IG Metall and Volkswagen statements confirm the second VW round ended without agreement; the committee meets 21 December and negotiations resume 7 January, with no strike yet called. RMT suspended four December/January Tube strike windows after ACAS progress. Added Portugal’s national CP drivers’ programme for 17 December–1 January and activated today’s Italo rail action. Bosch Vendôme’s expected decision remains unverified, so its prior entry date is preserved.",
         "sources": [
-          {
-            "name": "Atlántico · strike date and reported small Volkswagen project",
-            "url": "https://www.atlantico.net/economia/convocada-huelga-indefinida-magna-seating-vigo_1_20261209-4524863.html",
-            "published": "2026-12-09"
-          },
-          {
-            "name": "USB Lavoro Privato · December freight mobilisation and strike dates",
-            "url": "https://www.usb.it/leggi-notizia/trasporto-merci-e-logistica-dal-2-al-31-dicembre-al-via-la-mobilitazione-nazionale-di-usb-autisti-riuniti-online-il-vademecum-e-i-moduli-scaricabili-per-agire-in-totale-tutela-legale-e-sindacale-1207.html",
-            "published": "2026-12-04"
-          },
-          {
-            "name": "OcioVigo · same-day Magna Seating Vigo strike follow-up",
-            "url": "https://ociovigo.com/noticias/huelga-indefinida-magna-seating-vigo-porrino-despidos",
-            "published": "2026-12-11"
-          },
           {
             "name": "Fórsa · official Aer Lingus industrial-action ballot",
             "url": "https://www.forsa.ie/aer-lingus-ballot-opens-over-compulsory-redundancy-threat/",
@@ -9031,19 +9244,29 @@
           {
             "name": "Italian Transport Ministry · official strike database",
             "url": "https://scioperi.mit.gov.it/mit2/public/scioperi/ricerca"
+          },
+          {
+            "name": "IG Metall · second Volkswagen round ends without result",
+            "url": "https://www.igmetall.de/en/tarif/tarifrunden/tarifrunde-volkswagen-2026",
+            "published": "2026-12-15"
+          },
+          {
+            "name": "RMT · December and January Tube strikes suspended",
+            "url": "https://www.rmt.org.uk/news/tube-strikes-suspended/",
+            "published": "2026-12-15"
+          },
+          {
+            "name": "Portugal CES · CP strike minimum-services ruling",
+            "url": "https://ces.pt/decisoes/proc-n-o-arb-41-2026-greve-na-cp-comboios-de-portugal-e-p-e-smaq/",
+            "published": "2026-12-14"
           }
         ]
       },
       {
         "region": "North America",
-        "checkedAt": "2026-12-15",
-        "note": "Evening review: Porter Airlines pilots remain under a formal 72-hour notice with a possible walkout from about 19:00 ET on 17 December. Flights operated normally on 15 December and no tentative agreement or cancellation of the notice was verified.",
+        "checkedAt": "2026-12-16",
+        "note": "Morning review: Porter Airlines pilots remain under a formal 72-hour notice with a possible walkout from about 19:00 ET on 17 December. Both sides report bargaining progress, but no tentative agreement, cancellation of the notice or flight-cancellation programme was verified.",
         "sources": [
-          {
-            "name": "United Steelworkers Canada · Highland Valley workers rally",
-            "url": "https://usw.ca/dont-be-a-grinch-teck-steelworkers-light-up-vancouver-as-hundreds-rally-in-solidarity/",
-            "published": "2026-11-26"
-          },
           {
             "name": "Unifor · contract negotiations and Brampton solidarity action",
             "url": "https://autotalks.uniforautohub.ca/update_on_four_party_meetings_and_resumption_of_contract_negotiations",
@@ -9111,13 +9334,18 @@
             "name": "Reuters · Porter 72-hour strike notice and continuing talks",
             "url": "https://www.reuters.com/business/world-at-work/canadas-porter-airlines-pilots-issue-72-hour-strike-notice-contract-talks-2026-12-15/",
             "published": "2026-12-15"
+          },
+          {
+            "name": "CBC · Porter talks report progress while notice remains active",
+            "url": "https://www.cbc.ca/news/business/porter-airlines-strike-9.7462351",
+            "published": "2026-12-15"
           }
         ]
       },
       {
         "region": "South America",
-        "checkedAt": "2026-12-15",
-        "note": "Evening review: ATE postponed the start of its ANAC action at 24 airports by 48 hours to 17 December after a minimum-service order. The separate 24-hour ATE public-sector strike and CGT’s four-hour nationwide stoppage remain called for 21 December.",
+        "checkedAt": "2026-12-16",
+        "note": "Morning review: Argentina’s ANAC airport action remains postponed to 17 December. The separate 24-hour ATE public-sector strike and CGT’s four-hour nationwide workplace stoppage remain called for 21 December; no cancellation or settlement was verified overnight.",
         "sources": [
           {
             "name": "El Comercio · November 16–18 Peruvian freight stoppage",
@@ -9197,8 +9425,8 @@
       },
       {
         "region": "Asia",
-        "checkedAt": "2026-12-15",
-        "note": "Evening review found no newly confirmed major national, port, rail, automotive or Volkswagen-linked strike call beyond the saved records. South Korea’s suspended KORAIL action remains on hold pending the tentative-agreement process.",
+        "checkedAt": "2026-12-16",
+        "note": "Morning review found no newly confirmed major national, port, rail, automotive or Volkswagen-linked strike call beyond the saved records. South Korea’s KORAIL action remains suspended after the tentative agreement and normal train operations continue.",
         "sources": [
           {
             "name": "Aju Press · 2 December KORAIL delay update",
@@ -9279,14 +9507,9 @@
       },
       {
         "region": "Africa",
-        "checkedAt": "2026-12-15",
-        "note": "Evening review: no formal KAWU seven-day notice or settlement with KCAA was verifiable after the 15 December deadline, so the Kenya item remains a risk and its prior verification date is preserved. TAAG’s suspended pilots’ strike remains cancelled before start.",
+        "checkedAt": "2026-12-16",
+        "note": "Morning review: added NAMDA’s completed one-week nationwide medical-academics warning strike for 7–13 December. No formal KAWU seven-day notice or KCAA settlement was verifiable after the Kenya aviation deadline, so that item remains a risk and its prior entry verification date is preserved.",
         "sources": [
-          {
-            "name": "The Guardian Nigeria · ASUP Zone D action",
-            "url": "https://guardian.ng/news/asup-begins-strike-in-enugu-edo-others-over-unpaid-allowances/",
-            "published": "2026-11-27"
-          },
           {
             "name": "Punch · ASUP Zone C action",
             "url": "https://punchng.com/asup-strike-rocks-four-swest-states/",
@@ -9356,13 +9579,18 @@
             "name": "Rádio Nacional de Angola · pilot strike suspension",
             "url": "https://rna.ao/rna.ao/2026/12/14/pilotos-da-taag-suspendem-greve-e-companhia-garante-normalidade-dos-voos-durante-a-quadra-festiva/",
             "published": "2026-12-14"
+          },
+          {
+            "name": "The Guardian Nigeria · NAMDA nationwide warning strike",
+            "url": "https://guardian.ng/news/lecturers-commence-warning-strike-over-unpaid-allowances-salary-disputes/",
+            "published": "2026-12-09"
           }
         ]
       },
       {
         "region": "Australia / Oceania",
-        "checkedAt": "2026-12-15",
-        "note": "Evening review: TWU members at Centurion are formally called to a 23-hour national-company freight stoppage on 16 December. QantasLink protected work bans remain separate from a strike and no new walkout was verified there.",
+        "checkedAt": "2026-12-16",
+        "note": "Morning review: Centurion’s 23-hour national-company freight stoppage began at 00:00 on 16 December and is due to end at 22:59. QantasLink protected work bans remain separate from a strike; no new walkout was verified.",
         "sources": [
           {
             "name": "ARTC · Fair Work Commission decision",
@@ -9433,13 +9661,18 @@
             "name": "TWU · Centurion 23-hour strike notice",
             "url": "https://www.twu.com.au/wp-content/uploads/2026/12/Centurion-23-hr-strike.pdf",
             "published": "2026-12-11"
+          },
+          {
+            "name": "TWU · Centurion drivers strike for 23 hours",
+            "url": "https://www.twu.com.au/media/",
+            "published": "2026-12-16"
           }
         ]
       }
     ],
-    "coverageNote": "Evening six-region review on 15 December: Volkswagen talks ended without agreement and a 21 December warning-strike decision meeting was set; Air France/Transavia crew notices were withdrawn; Argentina’s airport action was postponed to 17 December; a 23-hour Centurion freight strike was added; and two Italian transport cancellations were recorded. Unverified Bosch and Kenya deadline outcomes retain their prior entry dates.",
-    "refreshStatus": "Full six-region evening review refreshed on 2026-12-15; three events added, four existing events updated, and the Volkswagen risk milestone materially escalated without converting it into a strike call.",
-    "dailyTime": "19:00 Europe/Prague",
+    "coverageNote": "Six-region morning review on 16 December: advanced the rolling window; retained and strengthened the pending Volkswagen outcome; suspended four London Tube strike windows; added Portugal’s national CP strike programme and Nigeria’s completed NAMDA warning strike; activated Centurion and Italo action; and closed three 15 December strike windows. Incomplete Bosch and Kenya outcome checks retain their prior entry verification dates.",
+    "refreshStatus": "Full six-region morning review refreshed on 2026-12-16; two events added, eight existing events updated, four Tube windows suspended, and the prior pending publication reconciled.",
+    "dailyTime": "07:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -10461,12 +10694,12 @@
         "priority": "Nationwide / national-sector"
       },
       {
-        "name": "IG Metall · VW bargaining update",
+        "name": "IG Metall · second Volkswagen round ends without result",
         "url": "https://www.igmetall.de/en/tarif/tarifrunden/tarifrunde-volkswagen-2026",
-        "published": "2026-11-19",
+        "published": "2026-12-15",
         "region": "Europe",
         "country": "Germany",
-        "priority": "VW"
+        "priority": "Volkswagen Group"
       },
       {
         "name": "Tagesschau · northern supplier wave",
@@ -11499,6 +11732,46 @@
         "region": "Europe",
         "country": "Italy",
         "priority": "Transport / logistics"
+      },
+      {
+        "name": "Volkswagen Group · company statement after second bargaining round",
+        "url": "https://www.volkswagen-group.com/en/press-releases/second-round-of-collective-bargaining-talks-volkswagen-ag-remains-committed-to-swift-sustainable-solutions-on-costs-and-working-hours-20912",
+        "published": "2026-12-15",
+        "region": "Europe",
+        "country": "Germany",
+        "priority": "Volkswagen Group"
+      },
+      {
+        "name": "RMT · December and January Tube strikes suspended",
+        "url": "https://www.rmt.org.uk/news/tube-strikes-suspended/",
+        "published": "2026-12-15",
+        "region": "Europe",
+        "country": "United Kingdom",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Portugal CES · CP strike minimum-services ruling",
+        "url": "https://ces.pt/decisoes/proc-n-o-arb-41-2026-greve-na-cp-comboios-de-portugal-e-p-e-smaq/",
+        "published": "2026-12-14",
+        "region": "Europe",
+        "country": "Portugal",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "TWU · Centurion drivers strike for 23 hours",
+        "url": "https://www.twu.com.au/media/",
+        "published": "2026-12-16",
+        "region": "Australia / Oceania",
+        "country": "Australia",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "The Guardian Nigeria · NAMDA nationwide warning strike",
+        "url": "https://guardian.ng/news/lecturers-commence-warning-strike-over-unpaid-allowances-salary-disputes/",
+        "published": "2026-12-09",
+        "region": "Africa",
+        "country": "Nigeria",
+        "priority": "General / national-sector"
       }
     ]
   }
