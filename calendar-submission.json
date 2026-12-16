@@ -1,5 +1,5 @@
 {
-  "expectedRevision": 61,
+  "expectedRevision": 62,
   "snapshot": {
     "asOf": "2026-12-16",
     "rangeStart": "2026-12-16",
@@ -95,10 +95,10 @@
         "relevance": "supplier",
         "scope": "named-sites",
         "state": "ongoing",
-        "status": "Strike continues; bargaining resumes on 14 December after progress but no deal",
-        "summary": "More than 1,200 workers remain on strike at Highland Valley Copper while bargaining resumes on 14 December. A labour-arbitration decision made public this weekend found that Teck had relied too heavily on outside contractors, one of the dispute’s central issues. Several major bargaining items remain unresolved; no tentative agreement, ratification vote or return-to-work date has been announced.",
+        "status": "Strike continues; talks narrow issues but pensions remain unresolved",
+        "summary": "More than 1,200 workers remain on strike at Highland Valley Copper. Negotiators reported progress on dust control, training, health and safety, and mill housekeeping after talks resumed, while pensions and other major items remain unresolved. Bargaining continued on 16 December; no tentative agreement, ratification vote or return-to-work date has been announced.",
         "impact": "Confirmed copper and molybdenum supply disruption with reduced-capacity operations and previously reported terminal spillovers. Current Volkswagen purchasing exposure and any delivery loss remain unverified.",
-        "lastChecked": "2026-12-14",
+        "lastChecked": "2026-12-16",
         "reviewedAt": "2026-11-11T14:02:00+01:00",
         "sources": [
           {
@@ -172,6 +172,11 @@
             "name": "Castanet · HVC workers win contracting-out arbitration",
             "url": "https://www.castanetkamloops.net/news/Kamloops/640958/Striking-Highland-Valley-Copper-workers-win-arbitration-over-contracted-work",
             "published": "2026-12-14"
+          },
+          {
+            "name": "Castanet · HVC progress on safety; pensions unresolved",
+            "url": "https://www.castanetkamloops.net/news/Kamloops/641196/Striking-Highland-Valley-Copper-workers-see-progress-on-safety-but-not-pensions",
+            "published": "2026-12-15"
           }
         ],
         "screening": {
@@ -239,6 +244,14 @@
             "sources": [
               "https://cfjctoday.com/2026/12/11/contract-talks-between-usw-7619-teck-resources-to-continue-monday-after-fruitful-week/"
             ]
+          },
+          {
+            "checked": "2026-12-16",
+            "status": "Strike continues; talks narrow issues without a deal",
+            "summary": "The parties signed off several workplace-safety and operating issues, but pensions and other major items remain unresolved. Bargaining continued on 16 December with no tentative agreement or return-to-work date.",
+            "sources": [
+              "https://www.castanetkamloops.net/news/Kamloops/641196/Striking-Highland-Valley-Copper-workers-see-progress-on-safety-but-not-pensions"
+            ]
           }
         ],
         "id": "canada-hvc-20261024",
@@ -260,7 +273,7 @@
         "scope": "named-site",
         "category": "strike",
         "state": "ongoing",
-        "summary": "Bosch confirmed on 15 December that it will continue the proposed sale of its Vendôme steering-column plant to the Dubag group. The buyer’s economic plan still faces expert review in January, and reporting after the decision says the open-ended strike remains active while workers seek stronger employment and activity guarantees. Stellantis is a named customer; Volkswagen exposure and current outbound-delivery loss remain unverified.",
+        "summary": "Bosch is proceeding with the proposed sale of its Vendôme steering-column plant to Dubag. The preliminary plan could remove about 70 of roughly 250 jobs through voluntary departures from 2027–2028, subject to January expert review. Bosch has offered a €750 unconditional return bonus and a €2,500 early-2027 attendance bonus, but employees have not accepted a settlement and unions are returning to negotiations. Stellantis is a named customer; Volkswagen exposure and current outbound-delivery loss remain unverified.",
         "screening": {
           "decision": "candidate",
           "reason": "The named plant has an ongoing strike and restricted gate access. Check the exact Vendôme site in P-Mat orders for the last 12 months and ask about outbound deliveries.",
@@ -316,8 +329,8 @@
         "region": "Europe",
         "lastChecked": "2026-12-16",
         "relevance": "supplier",
-        "status": "Indefinite strike continues after Bosch confirms Dubag sale path",
-        "label": "Ongoing · sale path confirmed; guarantees disputed",
+        "status": "Strike continues; exit proposal on table amid plan affecting up to 70 jobs",
+        "label": "Ongoing · return proposal under negotiation",
         "evidenceHistory": [
           {
             "checked": "2026-12-02",
@@ -338,13 +351,14 @@
           },
           {
             "checked": "2026-12-16",
-            "status": "Strike continues after Bosch confirms Dubag sale path",
-            "summary": "Bosch confirmed that it intends to continue the proposed sale to Dubag. The potential buyer’s plan still requires expert review in January, and no strike settlement or return-to-work date was reported.",
+            "status": "Strike continues; exit proposal under negotiation",
+            "summary": "Bosch confirmed the Dubag sale path and a preliminary plan affecting up to about 70 jobs. Management offered €750 to return plus a €2,500 attendance bonus, but no settlement or return-to-work date was confirmed.",
             "sources": [
               "https://www.sweetfm.fr/a-vendome-bosch-maintient-le-cap-de-la-vente-avec-70-postes-dans-le-viseur"
             ]
           }
-        ]
+        ],
+        "impact": "The nine-week plant strike remains active. Bosch has proposed financial terms to support a return to work, but no settlement or return-to-work date is confirmed; potential buyer exposure remains unverified."
       },
       {
         "id": "argentina-conadu-20261028",
@@ -6767,6 +6781,58 @@
         ]
       },
       {
+        "id": "france-transilien-lja-20261213",
+        "date": "2026-12-13",
+        "endDate": "2026-12-18",
+        "title": "Paris Transilien L/J and western RER A strike",
+        "company": "SNCF Voyageurs Transilien staff · rail unions",
+        "site": "Transilien lines L and J; SNCF-operated western RER A branches",
+        "country": "France",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "regional rail",
+        "state": "ongoing",
+        "status": "Strike reconducted through 18 December; line L remains heavily disrupted",
+        "label": "Ongoing · regional rail",
+        "summary": "Rail staff began a renewable strike on 13 December over workforce transfers linked to rail-market opening. The action initially affected Transilien lines L and J and SNCF-operated western RER A branches. By 16 December, line L was running about one train in two and the western RER A about three in four; the strike is reconducted through Friday 18 December.",
+        "impact": "Confirmed passenger-rail disruption in western Île-de-France. No freight or Volkswagen-specific impact is established.",
+        "sources": [
+          {
+            "name": "Transilien · strike notice affecting L, J and RER A",
+            "url": "https://malignel.transilien.com/2026/12/11/informez-vous-avant-de-voyager/",
+            "published": "2026-12-11"
+          },
+          {
+            "name": "RATP traffic · line L disruption on 16 December",
+            "url": "https://www.ratp.fr/infos-trafic/rer-transilien/l",
+            "published": "2026-12-16"
+          },
+          {
+            "name": "Le Monde · strike reconducted through 18 December",
+            "url": "https://www.lemonde.fr/economie/article/2026/12/16/greve-tres-suivie-sur-la-ligne-l-du-transilien-premiere-ligne-ferroviaire-ouverte-a-la-concurrence-en-ile-de-france_6822174_3234.html",
+            "published": "2026-12-16"
+          }
+        ],
+        "lastChecked": "2026-12-16",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed active regional rail strike with significant passenger disruption.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-16",
+            "status": "Strike reconducted through 18 December",
+            "summary": "The renewable strike that began on 13 December remains active. Line L was operating about one train in two and the western RER A about three in four.",
+            "sources": [
+              "https://malignel.transilien.com/2026/12/11/informez-vous-avant-de-voyager/",
+              "https://www.lemonde.fr/economie/article/2026/12/16/greve-tres-suivie-sur-la-ligne-l-du-transilien-premiere-ligne-ferroviaire-ouverte-a-la-concurrence-en-ile-de-france_6822174_3234.html"
+            ]
+          }
+        ]
+      },
+      {
         "id": "italy-gls-pratosardo-20261214",
         "date": "2026-12-14",
         "endDate": "2026-12-15",
@@ -7322,11 +7388,11 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "national company network",
-        "state": "ongoing",
-        "status": "23-hour nationwide-company freight stoppage active until 22:59 on 16 December",
-        "label": "Ongoing · 23-hour freight stoppage",
-        "summary": "Hundreds of TWU members at Centurion began a 23-hour protected stoppage at 00:00 on 16 December, due to run until 22:59. Long-distance and heavy-haul drivers were instructed to park at the nearest roadhouse. The dispute concerns pay, backpay to 1 July, job security and a 2029 agreement expiry.",
-        "impact": "Confirmed disruption to Centurion road-freight movements, including some retail and resources supply chains. The company says essential remote-community supplies are protected and reports limited participation; no Volkswagen-specific cargo is verified.",
+        "state": "ended",
+        "status": "Scheduled 23-hour freight stoppage ended on 16 December",
+        "label": "Ended · national-company freight action",
+        "summary": "Hundreds of TWU members at Centurion completed the announced 23-hour protected stoppage on 16 December. Long-distance and heavy-haul drivers were instructed to park at the nearest roadhouse during the window. The bargaining dispute over pay, backpay and job security remains unresolved; no further dated strike call has been verified.",
+        "impact": "The scheduled freight stoppage has ended. Residual delays and future bargaining action remain possible, but no additional dated stoppage or Volkswagen-specific impact is confirmed.",
         "sources": [
           {
             "name": "TWU · Centurion 23-hour strike notice",
@@ -7362,6 +7428,15 @@
             "summary": "The 23-hour protected stoppage began at midnight. TWU reports hundreds involved; Centurion says essential remote-community supplies remain protected and participation is limited.",
             "sources": [
               "https://www.twu.com.au/media/",
+              "https://bigrigs.com.au/2026/12/16/centurion-truckies-told-to-park-up-in-23-hour-strike/"
+            ]
+          },
+          {
+            "checked": "2026-12-16",
+            "status": "Scheduled 23-hour freight stoppage ended",
+            "summary": "The announced stoppage reached its scheduled end. The underlying enterprise-bargaining dispute remains unresolved, with no additional dated action verified.",
+            "sources": [
+              "https://www.twu.com.au/press/centurion-truck-drivers-strike-for-23-hours-for-fair-pay-and-job-security/",
               "https://bigrigs.com.au/2026/12/16/centurion-truckies-told-to-park-up-in-23-hour-strike/"
             ]
           }
@@ -7412,6 +7487,42 @@
             ]
           }
         ]
+      },
+      {
+        "id": "france-rtm-marseille-cancelled-20261216",
+        "date": "2026-12-16",
+        "endDate": "2026-12-17",
+        "title": "Marseille RTM: 16–17 December strike call withdrawn",
+        "company": "Régie des transports métropolitains · CGT / CFDT / CFE-CGC / FO",
+        "site": "Marseille metro, tram and bus network",
+        "country": "France",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "urban transport",
+        "state": "cancelled",
+        "status": "16–17 December strike call withdrawn after management commitments",
+        "label": "Cancelled · normal service",
+        "summary": "The RTM inter-union group withdrew its call for a strike on 16–17 December after management commitments concerning 2026 assets and a €49.6 million metropolitan payment. The underlying notice and concerns about 2027 asset transfers remain, but no stoppage is called for these dates.",
+        "impact": "Marseille metro, tram and bus services are expected to operate normally for the cancelled dates. No freight or Volkswagen impact is established.",
+        "sources": [
+          {
+            "name": "Marsactu · RTM 16–17 December strike call withdrawn",
+            "url": "https://marsactu.fr/bref/pas-de-greve-a-la-rtm-les-16-et-17-decembre-prochains/",
+            "published": "2026-12-09"
+          },
+          {
+            "name": "Le Méridional · RTM strike withdrawn; concerns remain",
+            "url": "https://lemeridional.com/societe/marseille/rtm-la-greve-est-levee-les-inquietudes-demeurent/",
+            "published": "2026-12-15"
+          }
+        ],
+        "lastChecked": "2026-12-16",
+        "screening": {
+          "decision": "closed",
+          "reason": "Dated urban-transport strike call withdrawn before it began.",
+          "exposureVerified": false
+        }
       },
       {
         "id": "france-air-france-transavia-crews-20261217",
@@ -7611,9 +7722,9 @@
         "state": "announced",
         "date": "2026-12-17",
         "endDate": "2026-12-20",
-        "status": "Strike notices filed from 05:00 on 17 December through 20 December",
+        "status": "17–20 December ADP staff notices remain in place",
         "label": "Announced · Paris airport operations",
-        "summary": "CGT and FO at Aéroports de Paris filed strike notices covering staff at Paris-Charles de Gaulle and Orly from 05:00 on 17 December through midnight on 20 December. The call covers airport-operator employees; no airport-wide closure or flight-cancellation schedule has been established.",
+        "summary": "CGT and FO at Aéroports de Paris retain strike notices covering Paris-Charles de Gaulle and Orly from 05:00 on 17 December through midnight on 20 December. The call covers airport-operator employees; no airport-wide closure, airline cancellation programme or withdrawal was verified on 16 December.",
         "impact": "Potential passenger, airport-service and air-freight delays during the first holiday weekend; exact participation and flight effects remain unknown.",
         "sources": [
           {
@@ -7622,7 +7733,7 @@
             "published": "2026-11-28"
           }
         ],
-        "lastChecked": "2026-12-08",
+        "lastChecked": "2026-12-16",
         "screening": {
           "decision": "internal",
           "reason": "Dated airport-operations strike call; no blanket closure inferred.",
@@ -7725,7 +7836,7 @@
         "state": "announced",
         "date": "2026-12-17",
         "endDate": "2026-12-17",
-        "status": "National one-day strike called for more than 100,000 civil servants on 17 December",
+        "status": "More than 100,000 civil servants reconfirmed for national one-day strike on 17 December",
         "label": "Announced · national civil service",
         "summary": "PCS has called more than 100,000 members across 86 UK government employer areas to strike on 17 December. The strike will be followed from 18 December by action short of strike, including an overtime ban and working strictly to contracted hours, in departments with a mandate. Scottish Government workers are outside this dispute.",
         "impact": "Potential disruption to UK government services. No direct Volkswagen production impact is established; operational effects will depend on participation in individual departments.",
@@ -7739,14 +7850,29 @@
             "name": "PCS · more than 100,000 members across 86 areas",
             "url": "https://www.pcs.org.uk/contact-us/press-media-contacts/more-100000-pcs-members-strike-national-campaign",
             "published": "2026-12-07"
+          },
+          {
+            "name": "PCS · 17 December national strike practical confirmation",
+            "url": "https://www.pcs.org.uk/news-events/news/pcs-national-strike-17-december",
+            "published": "2026-12-15"
           }
         ],
-        "lastChecked": "2026-12-08",
+        "lastChecked": "2026-12-16",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed nationwide public-sector strike call, distinct from ballot and later action short of strike.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-16",
+            "status": "17 December national strike reconfirmed",
+            "summary": "PCS reconfirmed that more than 100,000 members with legal mandates will strike on 17 December; action short of strike follows from 18 December.",
+            "sources": [
+              "https://www.pcs.org.uk/news-events/news/pcs-national-strike-17-december"
+            ]
+          }
+        ]
       },
       {
         "id": "italy-usb-haulage-20261218",
@@ -8042,6 +8168,59 @@
           "exposureVerified": false
         },
         "evidenceHistory": []
+      },
+      {
+        "id": "kenya-kcaa-strike-notice-deadline-20261215",
+        "title": "Kenya aviation: KAWU issues strike notice for 23 December",
+        "company": "Kenya Aviation Workers Union · KCAA",
+        "country": "Kenya",
+        "region": "Africa",
+        "relevance": "logistics",
+        "scope": "national aviation sector",
+        "state": "announced",
+        "status": "Formal seven-day strike notice issued for action from 23 December",
+        "summary": "KAWU issued a formal seven-day strike notice on 16 December after its 15 December bargaining deadline passed. Members at the Kenya Civil Aviation Authority are due to down tools from 23 December unless outstanding collective agreements and disputed human-resources instruments are resolved.",
+        "sources": [
+          {
+            "name": "The Star Kenya · KAWU sets 15 December notice deadline",
+            "url": "https://www.the-star.co.ke/news/2026-12-11-kawu-threatens-fresh-strike-as-talks-with-kcaa-stall",
+            "published": "2026-12-11"
+          },
+          {
+            "name": "The Star Kenya · KAWU issues formal strike notice for 23 December",
+            "url": "https://www.the-star.co.ke/news/2026-12-16-kenya-airport-workers-issue-fresh-strike-notice",
+            "published": "2026-12-16"
+          }
+        ],
+        "lastChecked": "2026-12-16",
+        "screening": {
+          "decision": "internal",
+          "reason": "Formal dated aviation-sector strike notice, upgraded from an earlier undated risk.",
+          "exposureVerified": false
+        },
+        "date": "2026-12-23",
+        "endDate": null,
+        "category": "strike",
+        "label": "Announced · aviation-sector strike notice",
+        "impact": "Potential disruption to Kenyan airport operations and aviation services during the Christmas travel period. Participation levels and any effect on individual flights or air cargo remain unconfirmed.",
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-14",
+            "status": "Risk · notice threatened if talks fail",
+            "summary": "KAWU said it would issue a formal seven-day notice if three KCAA collective agreements were not concluded by 15 December.",
+            "sources": [
+              "https://www.the-star.co.ke/news/2026-12-11-kawu-threatens-fresh-strike-as-talks-with-kcaa-stall"
+            ]
+          },
+          {
+            "checked": "2026-12-16",
+            "status": "Formal strike notice issued for 23 December",
+            "summary": "KAWU issued the threatened seven-day notice after the deadline passed; action is due from 23 December unless the dispute is resolved.",
+            "sources": [
+              "https://www.the-star.co.ke/news/2026-12-16-kenya-airport-workers-issue-fresh-strike-notice"
+            ]
+          }
+        ]
       },
       {
         "id": "spain-road-transport-20261223",
@@ -9208,31 +9387,6 @@
         ]
       },
       {
-        "id": "kenya-kcaa-strike-notice-deadline-20261215",
-        "title": "Kenya aviation: KAWU threatens seven-day strike notice",
-        "company": "Kenya Aviation Workers Union · KCAA",
-        "country": "Kenya",
-        "region": "Africa",
-        "relevance": "logistics",
-        "scope": "civil aviation authority",
-        "state": "risk",
-        "status": "CBA deadline 15 December; no formal strike notice yet",
-        "summary": "KAWU says it will issue a formal seven-day strike notice on 15 December if three outstanding collective agreements with KCAA are not concluded. No notice or dated stoppage has yet been issued, so this remains a watchlist risk.",
-        "sources": [
-          {
-            "name": "The Star Kenya · KAWU sets 15 December notice deadline",
-            "url": "https://www.the-star.co.ke/news/2026-12-11-kawu-threatens-fresh-strike-as-talks-with-kcaa-stall",
-            "published": "2026-12-11"
-          }
-        ],
-        "lastChecked": "2026-12-14",
-        "screening": {
-          "decision": "watch",
-          "reason": "A threatened notice is not a confirmed strike call.",
-          "exposureVerified": false
-        }
-      },
-      {
         "id": "india-assam-transport-deadline-20261214",
         "title": "India: Assam commercial-transport strike resumption risk",
         "company": "All Assam Motor Transport Association",
@@ -9268,28 +9422,8 @@
       {
         "region": "Europe",
         "checkedAt": "2026-12-16",
-        "note": "Midday review: Bosch confirmed it will continue the proposed Vendôme sale to Dubag, but the indefinite steering-column-plant strike remains active and the buyer plan still faces January expert review. Added Icelandair’s short 11 December charter-only strike and settlement, and closed the Dutch regional-transit dispute after member ratification. Volkswagen’s second bargaining round remains a talks milestone: no VW strike is currently called.",
+        "note": "Evening review: Bosch Vendôme remains on strike; management’s return proposal and preliminary plan affecting up to about 70 jobs are now recorded without treating talks as a settlement. Added the active Transilien L/J/RER A action, the withdrawn Marseille RTM call and the 16 December PCS reconfirmation. ADP’s 17–20 December notices remain in place; no new VW strike call was found.",
         "sources": [
-          {
-            "name": "Mediapart · Bosch Vendôme strike enters seventh week",
-            "url": "https://www.mediapart.fr/journal/economie-et-social/101226/l-usine-bosch-de-vendome-sept-semaines-de-greve-contre-une-vente-aux-allures-d-enterrement",
-            "published": "2026-12-10"
-          },
-          {
-            "name": "IG Metall · demands before second Volkswagen bargaining round",
-            "url": "https://nieder-sachsen-anhalt.igmetall.de/Aktuelles/2026/2026-12-14-ig-metall-fordert-vom-vorstand-ein-belastbares-bekenntnis-zu-made-in-germany",
-            "published": "2026-12-14"
-          },
-          {
-            "name": "CGT Loir-et-Cher · Bosch picket ahead of management decision",
-            "url": "https://www.cgtud41.fr/actus/c/0/i/98995892/bosch-les-salarie-es-en-lutte-comptent-sur-vous",
-            "published": "2026-12-14"
-          },
-          {
-            "name": "MDR · Volkswagen bargaining resumes in Zwickau",
-            "url": "https://www.mdr.de/nachrichten/deutschland/wirtschaft/vw-tarifverhandlungen-werke-zwickau-ig-metall%2Cvolkswagen-474.html",
-            "published": "2026-12-15"
-          },
           {
             "name": "CGT social bodies · 15 December strike confirmation",
             "url": "https://orgasociaux.cgt.fr/mediatheque/appel-de-la-commission-executive-fnpos-cgt-des-8-9-decembre-2026-greve-et-manifestation-le-15-decembre/",
@@ -9343,23 +9477,34 @@
             "name": "FNV · Dutch public-transport agreement approved",
             "url": "https://www.fnv.nl/nieuwsbericht/sectornieuws/vervoer/2026/03/liveblog-onderhandelingen-cao-ov-2026",
             "published": "2026-12-11"
+          },
+          {
+            "name": "Sweet FM · Bosch return proposal and preliminary job plan",
+            "url": "https://www.sweetfm.fr/a-vendome-bosch-maintient-le-cap-de-la-vente-avec-70-postes-dans-le-viseur",
+            "published": "2026-12-16"
+          },
+          {
+            "name": "PCS · 17 December national civil-service strike confirmed",
+            "url": "https://www.pcs.org.uk/news-events/news/pcs-national-strike-17-december",
+            "published": "2026-12-15"
+          },
+          {
+            "name": "Transilien · L/J/RER A strike notice",
+            "url": "https://malignel.transilien.com/2026/12/11/informez-vous-avant-de-voyager/",
+            "published": "2026-12-11"
+          },
+          {
+            "name": "Marsactu · RTM strike call withdrawn",
+            "url": "https://marsactu.fr/bref/pas-de-greve-a-la-rtm-les-16-et-17-decembre-prochains/",
+            "published": "2026-12-09"
           }
         ]
       },
       {
         "region": "North America",
         "checkedAt": "2026-12-16",
-        "note": "Morning review: Porter Airlines pilots remain under a formal 72-hour notice with a possible walkout from about 19:00 ET on 17 December. Both sides report bargaining progress, but no tentative agreement, cancellation of the notice or flight-cancellation programme was verified.",
+        "note": "Evening review: Teck HVC bargaining narrowed several workplace issues, but pensions and other major terms remain unresolved and the strike continues. Porter’s formal notice remains active for a possible 19:00 ET walkout on 17 December; no tentative agreement or cancellation was found in the available afternoon reporting.",
         "sources": [
-          {
-            "name": "Unifor · contract negotiations and Brampton solidarity action",
-            "url": "https://autotalks.uniforautohub.ca/update_on_four_party_meetings_and_resumption_of_contract_negotiations",
-            "published": "2026-11-27"
-          },
-          {
-            "name": "Pacific Maritime Association · LA/Long Beach watchmen agreement",
-            "url": "https://www.pmanet.org/statements-and-press-releases/"
-          },
           {
             "name": "Public Service Alliance of Canada · scheduled strike votes",
             "url": "https://psacunion.ca/2026-strike-vote-tb"
@@ -9423,18 +9568,24 @@
             "name": "CBC · Porter talks report progress while notice remains active",
             "url": "https://www.cbc.ca/news/business/porter-airlines-strike-9.7462351",
             "published": "2026-12-15"
+          },
+          {
+            "name": "Global News · Porter productive talks while notice remains",
+            "url": "https://globalnews.ca/news/12194661/porter-pilots-strike-update-dec-16/",
+            "published": "2026-12-16"
+          },
+          {
+            "name": "Castanet · HVC progress on safety; pensions unresolved",
+            "url": "https://www.castanetkamloops.net/news/Kamloops/641196/Striking-Highland-Valley-Copper-workers-see-progress-on-safety-but-not-pensions",
+            "published": "2026-12-15"
           }
         ]
       },
       {
         "region": "South America",
         "checkedAt": "2026-12-16",
-        "note": "Morning review: Argentina’s ANAC airport action remains postponed to 17 December. The separate 24-hour ATE public-sector strike and CGT’s four-hour nationwide workplace stoppage remain called for 21 December; no cancellation or settlement was verified overnight.",
+        "note": "Evening review: Argentina’s 21 December ATE 24-hour national public-sector strike and CGT four-hour workplace stoppage remain confirmed; the banking union has joined the CGT action. The separate airport plan remains due to resume on 17 December. No cancellation or settlement was verified.",
         "sources": [
-          {
-            "name": "El Comercio · November 16–18 Peruvian freight stoppage",
-            "url": "https://elcomercio.pe/lima/transporte/transportistas-de-carga-pesada-anuncian-paro-nacional-de-72-horas-para-noviembre-ultimas-noticia/"
-          },
           {
             "name": "ATE · national airport action plan",
             "url": "https://ate.org.ar/author/pamartino/",
@@ -9504,13 +9655,18 @@
             "name": "TN · ATE postpones airport action to 17 December",
             "url": "https://tn.com.ar/economia/2026/12/15/paro-en-los-aeropuertos-ate-postergo-las-medidas-de-fuerza-por-48-horas-tras-una-intimacion-del-gobierno/",
             "published": "2026-12-15"
+          },
+          {
+            "name": "ATE · formal 21 December national strike notice",
+            "url": "https://ate.org.ar/wp-content/uploads/2026/12/20261221-Paro-Nacional-1.pdf",
+            "published": "2026-12-14"
           }
         ]
       },
       {
         "region": "Asia",
         "checkedAt": "2026-12-16",
-        "note": "Morning review found no newly confirmed major national, port, rail, automotive or Volkswagen-linked strike call beyond the saved records. South Korea’s KORAIL action remains suspended after the tentative agreement and normal train operations continue.",
+        "note": "Evening review found no new confirmed nationwide, transport, automotive, VW-linked or supplier strike call beyond the saved records. KORAIL’s 10 December action remains suspended under a tentative agreement; member ratification is still pending.",
         "sources": [
           {
             "name": "Aju Press · 2 December KORAIL delay update",
@@ -9592,13 +9748,8 @@
       {
         "region": "Africa",
         "checkedAt": "2026-12-16",
-        "note": "Morning review: added NAMDA’s completed one-week nationwide medical-academics warning strike for 7–13 December. No formal KAWU seven-day notice or KCAA settlement was verifiable after the Kenya aviation deadline, so that item remains a risk and its prior entry verification date is preserved.",
+        "note": "Evening review: KAWU issued the threatened formal seven-day notice after its KCAA deadline passed, upgrading the Kenya aviation item from risk to a confirmed strike call from 23 December. No other new major national, transport, automotive or supplier action was verified.",
         "sources": [
-          {
-            "name": "Punch · ASUP Zone C action",
-            "url": "https://punchng.com/asup-strike-rocks-four-swest-states/",
-            "published": "2026-11-20"
-          },
           {
             "name": "Vanguard · joint labour bulletin and possible national action",
             "url": "https://www.vanguardngr.com/2026/12/n70000-transport-intervention-nlc-gives-fg-friday-deadline-over-workers-entitlements/amp/",
@@ -9668,19 +9819,19 @@
             "name": "The Guardian Nigeria · NAMDA nationwide warning strike",
             "url": "https://guardian.ng/news/lecturers-commence-warning-strike-over-unpaid-allowances-salary-disputes/",
             "published": "2026-12-09"
+          },
+          {
+            "name": "The Star Kenya · KAWU formal strike notice for 23 December",
+            "url": "https://www.the-star.co.ke/news/2026-12-16-kenya-airport-workers-issue-fresh-strike-notice",
+            "published": "2026-12-16"
           }
         ]
       },
       {
         "region": "Australia / Oceania",
         "checkedAt": "2026-12-16",
-        "note": "Morning review: Centurion’s 23-hour national-company freight stoppage began at 00:00 on 16 December and is due to end at 22:59. QantasLink protected work bans remain separate from a strike; no new walkout was verified.",
+        "note": "Evening review: Centurion’s scheduled 23-hour freight stoppage reached its announced end on 16 December. The bargaining dispute remains unresolved, but no additional dated stoppage or new VW-linked action was verified.",
         "sources": [
-          {
-            "name": "ARTC · Fair Work Commission decision",
-            "url": "https://www.artc.com.au/2026/11/27/statement-on-decision-by-fair-work-commission-to-suspend-industrial-action-on-artcs-nsw-network/",
-            "published": "2026-11-27"
-          },
           {
             "name": "ABC News · Australian Services Union and Virgin Australia",
             "url": "https://www.abc.net.au/news/2026-11-26/virgin-australia-workers-industrial-action/107428072",
@@ -9750,13 +9901,18 @@
             "name": "TWU · Centurion drivers strike for 23 hours",
             "url": "https://www.twu.com.au/media/",
             "published": "2026-12-16"
+          },
+          {
+            "name": "TWU · Centurion 23-hour freight strike",
+            "url": "https://www.twu.com.au/press/centurion-truck-drivers-strike-for-23-hours-for-fair-pay-and-job-security/",
+            "published": "2026-12-16"
           }
         ]
       }
     ],
-    "coverageNote": "Six-region midday review on 16 December: recorded Bosch’s decision to continue the proposed Vendôme sale while the supplier strike remains active; added Icelandair’s completed charter-only strike and settlement; and closed the Dutch regional public-transport dispute after ratification. No new confirmed VW strike call, major general-strike call or other material regional change was verified beyond the morning publication.",
-    "refreshStatus": "Full six-region midday review refreshed on 2026-12-16; one event added and two existing events updated, with incomplete outcome checks retaining their prior event verification dates.",
-    "dailyTime": "13:00 Europe/Prague",
+    "coverageNote": "Six-region evening review on 16 December: upgraded Kenya aviation from an undated risk to a formal 23 December strike call; recorded progress without settlement at Teck Highland Valley Copper; expanded the Bosch Vendôme return proposal while keeping the strike ongoing; closed Centurion’s scheduled stoppage; and added one active and one withdrawn French transport action.",
+    "refreshStatus": "Full six-region evening review refreshed on 2026-12-16; three events added, three active records updated, one watchlist risk promoted to a dated strike call, and one completed stoppage closed.",
+    "dailyTime": "19:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -11214,13 +11370,6 @@
         "country": "Canada"
       },
       {
-        "name": "Castanet · HVC strike enters third week amid legal dispute",
-        "url": "https://www.castanetkamloops.net/edition/news-story--48-.htm",
-        "published": "2026-11-11",
-        "region": "North America",
-        "country": "Canada"
-      },
-      {
         "name": "Castanet · no return to HVC bargaining table",
         "url": "https://www.castanetkamloops.net/news/kamloops/637424/teck-seeks-injunction-as-highland-valley-union-alleges-use-of-scab-workers",
         "published": "2026-11-11",
@@ -11880,6 +12029,46 @@
         "region": "Europe",
         "country": "Netherlands",
         "priority": "National-sector"
+      },
+      {
+        "name": "The Star Kenya · KAWU formal strike notice for 23 December",
+        "url": "https://www.the-star.co.ke/news/2026-12-16-kenya-airport-workers-issue-fresh-strike-notice",
+        "published": "2026-12-16",
+        "region": "Africa",
+        "country": "Kenya",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Transilien · L/J/RER A strike notice",
+        "url": "https://malignel.transilien.com/2026/12/11/informez-vous-avant-de-voyager/",
+        "published": "2026-12-11",
+        "region": "Europe",
+        "country": "France",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Marsactu · RTM strike call withdrawn",
+        "url": "https://marsactu.fr/bref/pas-de-greve-a-la-rtm-les-16-et-17-decembre-prochains/",
+        "published": "2026-12-09",
+        "region": "Europe",
+        "country": "France",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "PCS · 17 December national civil-service strike confirmed",
+        "url": "https://www.pcs.org.uk/news-events/news/pcs-national-strike-17-december",
+        "published": "2026-12-15",
+        "region": "Europe",
+        "country": "United Kingdom",
+        "priority": "National-sector"
+      },
+      {
+        "name": "Castanet · HVC progress on safety; pensions unresolved",
+        "url": "https://www.castanetkamloops.net/news/Kamloops/641196/Striking-Highland-Valley-Copper-workers-see-progress-on-safety-but-not-pensions",
+        "published": "2026-12-15",
+        "region": "North America",
+        "country": "Canada",
+        "priority": "VW / supplier"
       }
     ]
   }
