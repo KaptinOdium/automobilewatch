@@ -7540,12 +7540,17 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "national-sector",
-        "state": "postponed",
-        "status": "Start postponed by 48 hours to 17 December; action plan still runs through 31 December",
-        "label": "Postponed · nationwide airport action now due from 17 December",
-        "summary": "ATE postponed the start of its nationwide ANAC airport action by 48 hours, from 15 to 17 December, after the government ordered the union to guarantee minimum services. The union says the plan remains in force through 31 December at 24 airports, with partial operational stoppages, full administrative and training stoppages, and assemblies. Exemptions and minimum services still apply.",
-        "impact": "Potential delays or rescheduling at 24 airports now begin no earlier than 17 December. This is not a blanket airport shutdown, and no confirmed cancellation list has been published.",
+        "state": "announced",
+        "status": "17–31 December airport action reconfirmed after 48-hour postponement",
+        "label": "Announced · nationwide airport action",
+        "summary": "ATE-ANAC reconfirmed its nationwide action at 24 airports from 17 through 31 December after answering the government’s minimum-service objections. The programme includes partial operational stoppages, full administrative and training stoppages, strict ground-operation checks and workplace assemblies. The union says at least 75% of flights and essential services will be protected; this is not a blanket airport shutdown.",
+        "impact": "Up to 25% of scheduled operations could face delays or changes at the 24 listed airports, subject to the union’s still-developing flight schedule. Public, medical, emergency, humanitarian and single-daily-frequency flights remain exempt.",
         "sources": [
+          {
+            "name": "Redacción Chubut · ATE-ANAC reconfirms 17–31 December airport action",
+            "url": "https://redaccionchubut.com/2026/12/17/ate-informara-vuelos-afectados-paro-24-aeropuertos/",
+            "published": "2026-12-17"
+          },
           {
             "name": "ATE · national airport action plan",
             "url": "https://ate.org.ar/author/pamartino/",
@@ -7572,7 +7577,7 @@
             "published": "2026-12-15"
           }
         ],
-        "lastChecked": "2026-12-15",
+        "lastChecked": "2026-12-17",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed nationwide aviation-sector industrial-action plan.",
@@ -7601,6 +7606,14 @@
             "summary": "ATE postponed the start of the 24-airport action plan from 15 to 17 December after a government minimum-service order; the plan otherwise remains announced through 31 December.",
             "sources": [
               "https://tn.com.ar/economia/2026/12/15/paro-en-los-aeropuertos-ate-postergo-las-medidas-de-fuerza-por-48-horas-tras-una-intimacion-del-gobierno/"
+            ]
+          },
+          {
+            "checked": "2026-12-17",
+            "status": "17–31 December airport action reconfirmed after 48-hour postponement",
+            "summary": "ATE-ANAC reconfirmed its nationwide action at 24 airports from 17 through 31 December after answering the government’s minimum-service objections. The programme includes partial operational stoppages, full administrative and training stoppages, strict ground-operation checks and workplace assemblies. The union says at least 75% of flights and essential services will be protected; this is not a blanket airport shutdown.",
+            "sources": [
+              "https://redaccionchubut.com/2026/12/17/ate-informara-vuelos-afectados-paro-24-aeropuertos/"
             ]
           }
         ]
@@ -8122,11 +8135,21 @@
         "relevance": "nationwide",
         "scope": "nationwide",
         "state": "announced",
-        "status": "Four-hour nationwide stoppage called for 10:00–14:00 on 21 December",
+        "status": "CATT, aviation and freight unions join four-hour national stoppage; buses remain outside",
         "label": "Announced · nationwide four-hour stoppage",
-        "summary": "Argentina’s CGT still calls nationwide workplace stoppages and assemblies from 10:00 to 14:00 on 21 December, rather than a conventional full-day general strike. Participation will be uneven: UTA says bus services will operate normally. Separately, ATE has now called a 24-hour nationwide public-sector strike for the same day; that confirmed call is recorded as its own event.",
-        "impact": "Major nationwide workplace action remains called, with a separate full-day public-sector strike increasing administrative, airport and customs disruption. Bus disruption cannot be assumed uniformly, and Volkswagen-specific participation remains unverified.",
+        "summary": "The CGT continues to call nationwide workplace stoppages and assemblies from 10:00 to 14:00 on 21 December. CATT has confirmed participation, with individual transport unions setting their operating method; aviation unions, port-related unions and Camioneros are among confirmed participants. UTA and more than 30 other unions say they will not join, so city buses are expected to run. ATE separately calls a full 24-hour national public-sector strike.",
+        "impact": "The action now has confirmed aviation, freight, port and banking participation, increasing nationwide logistics and administrative disruption. Bus services are expected to operate, rail participation remains unresolved, and Volkswagen-specific production effects are not established.",
         "sources": [
+          {
+            "name": "Infobae · CATT, aviation and freight participation in 21 December action",
+            "url": "https://www.infobae.com/politica/2026/12/17/paro-de-la-cgt-el-lunes-habra-colectivos-pero-los-vuelos-administracion-publica-y-recoleccion-de-basura-estaran-afectados/",
+            "published": "2026-12-17"
+          },
+          {
+            "name": "Noticias Argentinas · CATT confirms participation in CGT stoppage",
+            "url": "https://noticiasargentinas.com/politica/paro-de-4-horas-de-la-cgt--la-catt-confirmo-su-adhesion-total-para-el-lunes-_a6b22ddf8ce9db62e4a012423",
+            "published": "2026-12-16"
+          },
           {
             "name": "TN · CGT fixes four-hour nationwide stoppage for 21 December",
             "url": "https://tn.com.ar/politica/2026/12/03/empezo-la-reunion-de-la-cgt-para-definir-la-fecha-y-la-modalidad-del-paro-contra-el-gobierno-de-javier-milei/",
@@ -8153,7 +8176,7 @@
             "published": "2026-12-15"
           }
         ],
-        "lastChecked": "2026-12-15",
+        "lastChecked": "2026-12-17",
         "screening": {
           "decision": "internal",
           "reason": "Dated nationwide cessation of work.",
@@ -8175,6 +8198,15 @@
             "sources": [
               "https://ate.org.ar/261215-paro-nacional/",
               "https://www.infobae.com/politica/2026/12/15/tension-en-la-cgt-por-el-paro-de-cuatro-horas-mas-gremios-quieren-endurecer-las-protestas/"
+            ]
+          },
+          {
+            "checked": "2026-12-17",
+            "status": "CATT, aviation and freight unions join four-hour national stoppage; buses remain outside",
+            "summary": "The CGT continues to call nationwide workplace stoppages and assemblies from 10:00 to 14:00 on 21 December. CATT has confirmed participation, with individual transport unions setting their operating method; aviation unions, port-related unions and Camioneros are among confirmed participants. UTA and more than 30 other unions say they will not join, so city buses are expected to run. ATE separately calls a full 24-hour national public-sector strike.",
+            "sources": [
+              "https://www.infobae.com/politica/2026/12/17/paro-de-la-cgt-el-lunes-habra-colectivos-pero-los-vuelos-administracion-publica-y-recoleccion-de-basura-estaran-afectados/",
+              "https://noticiasargentinas.com/politica/paro-de-4-horas-de-la-cgt--la-catt-confirmo-su-adhesion-total-para-el-lunes-_a6b22ddf8ce9db62e4a012423"
             ]
           }
         ]
@@ -8328,24 +8360,45 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "national road freight and passenger transport",
-        "state": "announced",
-        "status": "Two-day nationwide road-transport strike maintained after mediation ended without agreement",
-        "label": "Announced · national road transport",
-        "summary": "FSC-CCOO maintained a nationwide strike call for professional road-freight and passenger-bus drivers on 23–24 December after pre-strike mediation ended without agreement. A 26 November Madrid demonstration is mobilisation, not a strike, and remains separate from the dated December call.",
-        "impact": "Potential national road-freight and passenger disruption during the Christmas peak. Participation and Volkswagen route exposure are not yet verified.",
+        "state": "cancelled",
+        "status": "23–24 December strike called off; unions shift to joint action from 15 January",
+        "label": "Cancelled · replaced by January call",
+        "summary": "CCOO called off its nationwide professional road-transport stoppage for 23–24 December after unions agreed to a joint indefinite campaign from 15 January 2027. No strike from this call will take place during the Christmas dates; the replacement January call is recorded separately.",
+        "impact": "The immediate Christmas road-freight and passenger-bus disruption is averted. A broader national-sector risk moves to 15 January.",
         "sources": [
+          {
+            "name": "CCOO Road and Logistics · 23–24 December action called off; joint January call",
+            "url": "https://carreteraylogistica.fsc.ccoo.es/noticia%3A775090--Convocada_huelga_indefinida_a_partir_del_15_de_enero_en_el_transporte_por_carretera%26opc_id%3D218ee8a46f3413595f9f3c0f800635c3",
+            "published": "2026-12-16"
+          },
+          {
+            "name": "UGT · joint indefinite road-transport call from 15 January",
+            "url": "https://www.fesmcugt.org/sectores/carreteras-urbanos-y-logistica/noticias/actualidad/ugt-resto-sindicatos-acuerdan-convocar-huelga-indefinida-transporte-carretera",
+            "published": "2026-12-16"
+          },
           {
             "name": "FSC-CCOO Road and Logistics · strike maintained after mediation",
             "url": "https://carreteraylogistica.fsc.ccoo.es/",
             "published": "2026-11-26"
           }
         ],
-        "lastChecked": "2026-12-08",
+        "lastChecked": "2026-12-17",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed national-sector freight and passenger-transport strike call.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-17",
+            "status": "23–24 December strike called off; unions shift to joint action from 15 January",
+            "summary": "CCOO called off its nationwide professional road-transport stoppage for 23–24 December after unions agreed to a joint indefinite campaign from 15 January 2027. No strike from this call will take place during the Christmas dates; the replacement January call is recorded separately.",
+            "sources": [
+              "https://carreteraylogistica.fsc.ccoo.es/noticia%3A775090--Convocada_huelga_indefinida_a_partir_del_15_de_enero_en_el_transporte_por_carretera%26opc_id%3D218ee8a46f3413595f9f3c0f800635c3",
+              "https://www.fesmcugt.org/sectores/carreteras-urbanos-y-logistica/noticias/actualidad/ugt-resto-sindicatos-acuerdan-convocar-huelga-indefinida-transporte-carretera"
+            ]
+          }
+        ]
       },
       {
         "id": "canada-cn-contract-20261231",
@@ -8593,6 +8646,53 @@
           "exposureVerified": false
         },
         "evidenceHistory": []
+      },
+      {
+        "id": "spain-road-transport-indefinite-20270115",
+        "title": "Spain: indefinite nationwide road-transport strike call",
+        "company": "Road-freight and passenger-bus drivers · CCOO · UGT · CGT · USO · SLT · CIG · CST",
+        "site": "National road-transport sector",
+        "country": "Spain",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "national road freight and passenger transport",
+        "state": "announced",
+        "date": "2027-01-15",
+        "endDate": null,
+        "status": "Joint indefinite national strike announced from 15 January, pending union-body ratification",
+        "label": "Announced · national road transport",
+        "summary": "CCOO, UGT, CGT, USO, SLT, CIG and CST agreed to call an indefinite nationwide strike in road freight and passenger transport by bus from 15 January 2027 over delayed recognition of early-retirement coefficients for professional drivers. CCOO and UGT describe the joint call as agreed; CCOO notes that each organisation’s decision-making bodies must still ratify it. The record therefore preserves the confirmed dated call while flagging the outstanding internal ratification.",
+        "impact": "Potential nationwide disruption to road freight, buses and coach services from 15 January if the unions complete ratification and no agreement intervenes. Volkswagen-specific routes or production effects are not established.",
+        "sources": [
+          {
+            "name": "CCOO Road and Logistics · 23–24 December action called off; joint January call",
+            "url": "https://carreteraylogistica.fsc.ccoo.es/noticia%3A775090--Convocada_huelga_indefinida_a_partir_del_15_de_enero_en_el_transporte_por_carretera%26opc_id%3D218ee8a46f3413595f9f3c0f800635c3",
+            "published": "2026-12-16"
+          },
+          {
+            "name": "UGT · joint indefinite road-transport call from 15 January",
+            "url": "https://www.fesmcugt.org/sectores/carreteras-urbanos-y-logistica/noticias/actualidad/ugt-resto-sindicatos-acuerdan-convocar-huelga-indefinida-transporte-carretera",
+            "published": "2026-12-16"
+          }
+        ],
+        "lastChecked": "2026-12-17",
+        "screening": {
+          "decision": "internal",
+          "reason": "Dated joint nationwide road-freight and passenger-bus strike call; internal ratification remains explicit.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-17",
+            "status": "Joint indefinite national call announced from 15 January",
+            "summary": "Seven union groupings replaced the 23–24 December CCOO action with a joint indefinite national call from 15 January, subject to internal ratification.",
+            "sources": [
+              "https://carreteraylogistica.fsc.ccoo.es/noticia%3A775090--Convocada_huelga_indefinida_a_partir_del_15_de_enero_en_el_transporte_por_carretera%26opc_id%3D218ee8a46f3413595f9f3c0f800635c3",
+              "https://www.fesmcugt.org/sectores/carreteras-urbanos-y-logistica/noticias/actualidad/ugt-resto-sindicatos-acuerdan-convocar-huelga-indefinida-transporte-carretera"
+            ]
+          }
+        ]
       },
       {
         "id": "canada-psac-vote-end-20270122",
@@ -9535,8 +9635,18 @@
       {
         "region": "Europe",
         "checkedAt": "2026-12-17",
-        "note": "Morning review: ADP’s 17–20 December Paris-airport strike notice was lifted after an agreement; Aer Lingus now has confirmed stoppages on 23 and 26 December plus a work-to-rule; the Italo action ended on schedule; and the PCS national civil-service strike is proceeding. France’s national confederations were rechecked. No new VW or automotive-supplier strike call or Bosch settlement was verified.",
+        "note": "Midday review: Spain cancelled the 23–24 December road-transport strike and seven union groupings announced a joint indefinite national freight and passenger-bus strike from 15 January, with internal ratification still pending. Morning ADP, Aer Lingus, Italo and PCS changes remain current. No new VW, Bosch or other automotive-supplier call or settlement was verified.",
         "sources": [
+          {
+            "name": "CCOO · indefinite national road-transport call from 15 January",
+            "url": "https://carreteraylogistica.fsc.ccoo.es/noticia%3A775090--Convocada_huelga_indefinida_a_partir_del_15_de_enero_en_el_transporte_por_carretera%26opc_id%3D218ee8a46f3413595f9f3c0f800635c3",
+            "published": "2026-12-16"
+          },
+          {
+            "name": "UGT · Christmas action cancelled and January call agreed",
+            "url": "https://www.fesmcugt.org/sectores/carreteras-urbanos-y-logistica/noticias/actualidad/ugt-resto-sindicatos-acuerdan-convocar-huelga-indefinida-transporte-carretera",
+            "published": "2026-12-16"
+          },
           {
             "name": "RTÉ · Aer Lingus adds 26 December strike",
             "url": "https://www.rte.ie/news/ireland/2026/1217/1603189-aer-lingus-strike/",
@@ -9600,23 +9710,13 @@
             "name": "Sweet FM · Bosch confirms Dubag sale path while strike continues",
             "url": "https://www.sweetfm.fr/a-vendome-bosch-maintient-le-cap-de-la-vente-avec-70-postes-dans-le-viseur",
             "published": "2026-12-16"
-          },
-          {
-            "name": "Icelandair · agreement and charter-strike cancellation",
-            "url": "https://view.news.eu.nasdaq.com/view?id=b7977527d0962b4162556c5c0c8d0cf33&lang=en&src=listed",
-            "published": "2026-12-11"
-          },
-          {
-            "name": "FNV · Dutch public-transport agreement approved",
-            "url": "https://www.fnv.nl/nieuwsbericht/sectornieuws/vervoer/2026/03/liveblog-onderhandelingen-cao-ov-2026",
-            "published": "2026-12-11"
           }
         ]
       },
       {
         "region": "North America",
         "checkedAt": "2026-12-17",
-        "note": "Morning review: Porter Airlines and its pilots reached a tentative first agreement, averting the 17 December walkout with flights operating normally. Teck Highland Valley Copper remains on strike; recent bargaining progress has not produced a verified settlement. No new automotive, VW-linked, national or major freight action was found.",
+        "note": "Midday review: Porter’s tentative pilot agreement continues to avert the 17 December walkout. Teck Highland Valley Copper remains on strike; no settlement was verified after the latest bargaining update. No new automotive, VW-linked, national or major freight action was found.",
         "sources": [
           {
             "name": "Reuters · Porter tentative agreement averts strike",
@@ -9697,8 +9797,18 @@
       {
         "region": "South America",
         "checkedAt": "2026-12-17",
-        "note": "Morning review: Argentina’s ATE-ANAC airport plan remains scheduled from 17 December after its 48-hour postponement; no fresh confirmation of the first stoppages or cancellation was found at the check. The separate 21 December ATE national strike and CGT four-hour stoppage remain announced. No new VW/supplier action was verified.",
+        "note": "Midday review: ATE-ANAC reconfirmed its 17–31 December programme at 24 airports with 75% minimum coverage. CATT, aviation, port-related and freight unions have joined the CGT’s 10:00–14:00 national stoppage on 21 December, while UTA says buses will run and rail participation remains unresolved. ATE’s separate 24-hour public-sector strike remains confirmed.",
         "sources": [
+          {
+            "name": "Infobae · CATT, aviation and freight participation on 21 December",
+            "url": "https://www.infobae.com/politica/2026/12/17/paro-de-la-cgt-el-lunes-habra-colectivos-pero-los-vuelos-administracion-publica-y-recoleccion-de-basura-estaran-afectados/",
+            "published": "2026-12-17"
+          },
+          {
+            "name": "Redacción Chubut · ATE-ANAC reconfirms airport action",
+            "url": "https://redaccionchubut.com/2026/12/17/ate-informara-vuelos-afectados-paro-24-aeropuertos/",
+            "published": "2026-12-17"
+          },
           {
             "name": "Bloomberg Línea · ATE airport action moved to 17 December",
             "url": "https://www.bloomberglinea.com/latinoamerica/argentina/paro-de-ate-en-24-aeropuertos-argentinos-pasa-al-17-de-diciembre-cuales-son-y-que-vuelos-afecta/",
@@ -9763,23 +9873,13 @@
             "name": "Infobae · CGT action faces transport split",
             "url": "https://www.infobae.com/politica/2026/12/15/tension-en-la-cgt-por-el-paro-de-cuatro-horas-mas-gremios-quieren-endurecer-las-protestas/",
             "published": "2026-12-15"
-          },
-          {
-            "name": "ATE · official 24-hour national public-sector strike call",
-            "url": "https://ate.org.ar/261215-paro-nacional/",
-            "published": "2026-12-15"
-          },
-          {
-            "name": "TN · ATE postpones airport action to 17 December",
-            "url": "https://tn.com.ar/economia/2026/12/15/paro-en-los-aeropuertos-ate-postergo-las-medidas-de-fuerza-por-48-horas-tras-una-intimacion-del-gobierno/",
-            "published": "2026-12-15"
           }
         ]
       },
       {
         "region": "Asia",
         "checkedAt": "2026-12-17",
-        "note": "Morning review found no new confirmed nationwide, transport, automotive, VW-linked or supplier strike call beyond the saved records. KORAIL’s December action remains suspended under a tentative agreement, and Assam’s 22–23 December commercial-transport shutdown remains announced.",
+        "note": "Midday review found no new confirmed nationwide, transport, automotive, VW-linked or supplier strike call beyond the saved records. KORAIL’s action remains suspended, and Assam’s 22–23 December commercial-transport shutdown remains announced.",
         "sources": [
           {
             "name": "Aju Press · 2 December KORAIL delay update",
@@ -9861,7 +9961,7 @@
       {
         "region": "Africa",
         "checkedAt": "2026-12-17",
-        "note": "Morning review: Kenya’s KAWU strike notice for KCAA members from 23 December remains active; no cancellation or settlement was verified. No other new major national, transport, automotive or supplier strike call was found.",
+        "note": "Midday review: Kenya’s KAWU notice for KCAA members from 23 December remains active; no cancellation or settlement was verified. No other new major national, transport, automotive or supplier strike call was found.",
         "sources": [
           {
             "name": "The Star Kenya · KAWU strike notice for 23 December",
@@ -9943,7 +10043,7 @@
       {
         "region": "Australia / Oceania",
         "checkedAt": "2026-12-17",
-        "note": "Morning review found no new dated national, transport, automotive, VW-linked or supplier action after Centurion’s completed 16 December stoppage. The underlying Centurion bargaining dispute remains unresolved, but no additional stoppage date was verified.",
+        "note": "Midday review found no new dated national, transport, automotive, VW-linked or supplier action after Centurion’s completed 16 December stoppage. No additional Centurion action date or settlement was verified.",
         "sources": [
           {
             "name": "Big Rigs · Centurion 23-hour strike ran on 16 December",
@@ -10023,9 +10123,9 @@
         ]
       }
     ],
-    "coverageNote": "Six-region morning review on 17 December: the ADP strike notice for Paris airports was lifted after an agreement; Porter Airlines and its pilots reached a tentative agreement with flights operating normally; Aer Lingus now has confirmed 12-hour and 14-hour Christmas stoppages plus a work-to-rule; the Italo action ended on schedule; and the UK civil-service strike is proceeding. No new Volkswagen Group or automotive-supplier strike call or settlement was verified.",
-    "refreshStatus": "Full six-region morning review refreshed on 2026-12-17; two announced transport strikes were closed after settlement or scheduled expiry, one national-sector strike was moved to ongoing, and the Aer Lingus ballot risk was converted to a confirmed two-day strike programme.",
-    "dailyTime": "07:00 Europe/Prague",
+    "coverageNote": "Six-region midday review on 17 December: retained the morning ADP, Porter, Aer Lingus, Italo and PCS changes; cancelled Spain’s 23–24 December road-transport stoppage and recorded the new indefinite nationwide call from 15 January; confirmed that Argentina’s 21 December CGT action now includes CATT transport participation while buses remain outside it; and reconfirmed the ATE-ANAC airport programme for 17–31 December.",
+    "refreshStatus": "Full six-region midday review refreshed on 2026-12-17; one Christmas road-transport strike was cancelled and replaced by a dated indefinite call, Argentina’s nationwide stoppage participation was expanded, and the ATE-ANAC airport action moved from postponed to reconfirmed announced status.",
+    "dailyTime": "13:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
