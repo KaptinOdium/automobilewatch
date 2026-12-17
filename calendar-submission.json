@@ -95,12 +95,17 @@
         "relevance": "supplier",
         "scope": "named-sites",
         "state": "ongoing",
-        "status": "Strike continues; talks narrow issues but pensions remain unresolved",
-        "summary": "More than 1,200 workers remain on strike at Highland Valley Copper. Negotiators reported progress on dust control, training, health and safety, and mill housekeeping after talks resumed, while pensions and other major items remain unresolved. Bargaining continued on 16 December; no tentative agreement, ratification vote or return-to-work date has been announced.",
-        "impact": "Confirmed copper and molybdenum supply disruption with reduced-capacity operations and previously reported terminal spillovers. Current Volkswagen purchasing exposure and any delivery loss remain unverified.",
-        "lastChecked": "2026-12-16",
+        "status": "Strike continues; union presents monetary package and awaits Teck response",
+        "summary": "More than 1,200 workers remain on strike at Highland Valley Copper. After the parties signed off several safety, training and housekeeping issues, USW Local 7619 presented its monetary package covering wages, travel, benefits and Red Seal compensation. Teck requested time to prepare a comprehensive response. Pensions and break arrangements remain disputed; no tentative agreement, ratification vote or return-to-work date has been announced.",
+        "impact": "Reduced-capacity copper production and possible downstream handling effects continue. The narrowing of issues improves the prospect of a deal but does not end the strike or establish Volkswagen-specific supply disruption.",
+        "lastChecked": "2026-12-17",
         "reviewedAt": "2026-11-11T14:02:00+01:00",
         "sources": [
+          {
+            "name": "Castanet · HVC union presents monetary package; Teck response awaited",
+            "url": "https://www.castanetkamloops.net/news/Kamloops/641428/Striking-Highland-Valley-Copper-workers-await-Teck-response-to-monetary-demands",
+            "published": "2026-12-17"
+          },
           {
             "name": "teck.com",
             "url": "https://www.teck.com/news/news-releases/2026/teck-provides-update-on-highland-valley-copper-operations"
@@ -167,11 +172,6 @@
             "name": "Castanet · HVC workers win contracting-out arbitration",
             "url": "https://www.castanetkamloops.net/news/Kamloops/640958/Striking-Highland-Valley-Copper-workers-win-arbitration-over-contracted-work",
             "published": "2026-12-14"
-          },
-          {
-            "name": "Castanet · HVC progress on safety; pensions unresolved",
-            "url": "https://www.castanetkamloops.net/news/Kamloops/641196/Striking-Highland-Valley-Copper-workers-see-progress-on-safety-but-not-pensions",
-            "published": "2026-12-15"
           }
         ],
         "screening": {
@@ -246,6 +246,14 @@
             "summary": "The parties signed off several workplace-safety and operating issues, but pensions and other major items remain unresolved. Bargaining continued on 16 December with no tentative agreement or return-to-work date.",
             "sources": [
               "https://www.castanetkamloops.net/news/Kamloops/641196/Striking-Highland-Valley-Copper-workers-see-progress-on-safety-but-not-pensions"
+            ]
+          },
+          {
+            "checked": "2026-12-17",
+            "status": "Strike continues; union presents monetary package and awaits Teck response",
+            "summary": "More than 1,200 workers remain on strike at Highland Valley Copper. After the parties signed off several safety, training and housekeeping issues, USW Local 7619 presented its monetary package covering wages, travel, benefits and Red Seal compensation. Teck requested time to prepare a comprehensive response. Pensions and break arrangements remain disputed; no tentative agreement, ratification vote or return-to-work date has been announced.",
+            "sources": [
+              "https://www.castanetkamloops.net/news/Kamloops/641428/Striking-Highland-Valley-Copper-workers-await-Teck-response-to-monetary-demands"
             ]
           }
         ],
@@ -8212,6 +8220,60 @@
         ]
       },
       {
+        "id": "greece-seafarers-cancelled-20261221",
+        "title": "Greece: nationwide seafarers’ strike suspended",
+        "company": "Panhellenic Seamen’s Federation (PNO) · coastal-shipping employers",
+        "site": "All vessel categories nationwide",
+        "country": "Greece",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "nationwide maritime and ferry sector",
+        "state": "cancelled",
+        "date": "2026-12-21",
+        "endDate": "2026-12-22",
+        "status": "48-hour nationwide maritime strike suspended after improved wage proposal",
+        "label": "Cancelled · nationwide maritime action",
+        "summary": "PNO suspended the nationwide 48-hour seafarers’ strike that had been called from 00:01 on 21 December through 24:00 on 22 December across all vessel categories. The decision followed an improved employer proposal for collective agreements, including a guaranteed 4% wage increase for 2027 and 3% for 2028, alongside commitments on the seafarers’ family-benefit account.",
+        "impact": "Ferry and maritime services are expected to operate normally on 21–22 December; the threatened island-supply and passenger disruption is averted.",
+        "sources": [
+          {
+            "name": "PNO · 21–22 December nationwide strike suspended",
+            "url": "https://www.pno.gr/post/%CF%80-%CE%BD-%CE%BF-%CE%B1%CE%BD%CE%B1%CF%83%CF%84%CE%BF%CE%BB%CE%AE-%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%85%CF%87%CE%B8%CE%B5%CE%AF%CF%83%CE%B1%CF%82-%CE%B1%CF%80%CE%B5%CF%81%CE%B3%CE%AF%CE%B1%CF%82-%CE%B3%CE%B9%CE%B1-21-22-%CE%B4%CE%B5%CE%BA%CE%B5%CE%BC%CE%B2%CF%81%CE%AF%CE%BF%CF%85",
+            "published": "2026-12-17"
+          },
+          {
+            "name": "PNO · nationwide 48-hour seafarers’ strike call",
+            "url": "https://www.pno.gr/post/%CE%BA%CE%B9%CE%BD%CE%B7%CF%84%CE%BF%CF%80%CE%BF%CE%B9%CE%AE%CF%83%CE%B5%CE%B9%CF%82-%CF%84%CF%89%CE%BD-%CE%BD%CE%B1%CF%85%CF%84%CE%B5%CF%81%CE%B3%CE%B1%CF%84%CF%8E%CE%BD",
+            "published": "2026-12-04"
+          }
+        ],
+        "lastChecked": "2026-12-17",
+        "screening": {
+          "decision": "internal",
+          "reason": "Nationwide maritime strike call and formal suspension retained for history.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-04",
+            "status": "48-hour nationwide warning strike called",
+            "summary": "PNO called all vessel categories to stop on 21–22 December.",
+            "sources": [
+              "https://www.pno.gr/post/%CE%BA%CE%B9%CE%BD%CE%B7%CF%84%CE%BF%CF%80%CE%BF%CE%B9%CE%AE%CF%83%CE%B5%CE%B9%CF%82-%CF%84%CF%89%CE%BD-%CE%BD%CE%B1%CF%85%CF%84%CE%B5%CF%81%CE%B3%CE%B1%CF%84%CF%8E%CE%BD"
+            ]
+          },
+          {
+            "checked": "2026-12-17",
+            "status": "Strike suspended after improved proposal",
+            "summary": "PNO suspended the action; ferry routes are expected to operate normally.",
+            "sources": [
+              "https://www.pno.gr/post/%CF%80-%CE%BD-%CE%BF-%CE%B1%CE%BD%CE%B1%CF%83%CF%84%CE%BF%CE%BB%CE%AE-%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%85%CF%87%CE%B8%CE%B5%CE%AF%CF%83%CE%B1%CF%82-%CE%B1%CF%80%CE%B5%CF%81%CE%B3%CE%AF%CE%B1%CF%82-%CE%B3%CE%B9%CE%B1-21-22-%CE%B4%CE%B5%CE%BA%CE%B5%CE%BC%CE%B2%CF%81%CE%AF%CE%BF%CF%85"
+            ]
+          }
+        ]
+      },
+      {
         "id": "india-assam-transport-20261222",
         "date": "2026-12-22",
         "endDate": "2026-12-23",
@@ -8261,20 +8323,20 @@
         "state": "announced",
         "date": "2026-12-23",
         "endDate": "2026-12-26",
-        "status": "12-hour stoppage on 23 December; 14-hour stoppage on 26 December; work-to-rule from 23 December",
+        "status": "23 and 26 December stoppages remain called while exploratory WRC talks proceed",
         "label": "Announced · airline strike programme",
-        "summary": "Fórsa has served notice for Aer Lingus cabin crew and office-based members to stop work from 05:00–17:00 on 23 December and from 05:00–19:00 on 26 December. A work-to-rule, including an overtime ban, begins on 23 December. The ballot returned 97.9% support on an 85.2% turnout. Talks could still avert the action, but these are confirmed strike calls rather than ballot-only risk.",
-        "impact": "Major Christmas-period passenger disruption is possible across the Aer Lingus network. The airline has not yet published a final cancellation programme; no Volkswagen-specific freight exposure is verified.",
+        "summary": "Fórsa’s confirmed stoppages for 05:00–17:00 on 23 December and 05:00–19:00 on 26 December, plus a work-to-rule from 23 December, remain in place. Fórsa and Aer Lingus entered exploratory talks at the Workplace Relations Commission on 17 December. The mediation is recorded separately from strike status: no suspension, withdrawal or settlement has been announced.",
+        "impact": "Major Christmas-period passenger disruption remains possible across the Aer Lingus network. Aer Lingus Regional flights operated by Emerald Airlines are unaffected; Volkswagen-specific freight exposure is not verified.",
         "sources": [
+          {
+            "name": "RTÉ · Fórsa and Aer Lingus enter exploratory WRC talks; strike notices remain",
+            "url": "https://www.rte.ie/news/ireland/2026/1217/1603189-aer-lingus-strike/",
+            "published": "2026-12-17"
+          },
           {
             "name": "Fórsa · Aer Lingus members back action and 23 December notice",
             "url": "https://www.forsa.ie/aer-lingus-cabin-crew-and-office-staff-back-industrial-action/",
             "published": "2026-12-16"
-          },
-          {
-            "name": "RTÉ · Aer Lingus adds 26 December stoppage",
-            "url": "https://www.rte.ie/news/ireland/2026/1217/1603189-aer-lingus-strike/",
-            "published": "2026-12-17"
           }
         ],
         "lastChecked": "2026-12-17",
@@ -8290,6 +8352,14 @@
             "summary": "Fórsa served notice for stoppages on 23 and 26 December plus a work-to-rule from 23 December.",
             "sources": [
               "https://www.forsa.ie/aer-lingus-cabin-crew-and-office-staff-back-industrial-action/",
+              "https://www.rte.ie/news/ireland/2026/1217/1603189-aer-lingus-strike/"
+            ]
+          },
+          {
+            "checked": "2026-12-17",
+            "status": "23 and 26 December stoppages remain called while exploratory WRC talks proceed",
+            "summary": "Fórsa’s confirmed stoppages for 05:00–17:00 on 23 December and 05:00–19:00 on 26 December, plus a work-to-rule from 23 December, remain in place. Fórsa and Aer Lingus entered exploratory talks at the Workplace Relations Commission on 17 December. The mediation is recorded separately from strike status: no suspension, withdrawal or settlement has been announced.",
+            "sources": [
               "https://www.rte.ie/news/ireland/2026/1217/1603189-aer-lingus-strike/"
             ]
           }
@@ -9635,8 +9705,18 @@
       {
         "region": "Europe",
         "checkedAt": "2026-12-17",
-        "note": "Midday review: Spain cancelled the 23–24 December road-transport strike and seven union groupings announced a joint indefinite national freight and passenger-bus strike from 15 January, with internal ratification still pending. Morning ADP, Aer Lingus, Italo and PCS changes remain current. No new VW, Bosch or other automotive-supplier call or settlement was verified.",
+        "note": "Evening review: PNO suspended Greece’s nationwide 21–22 December seafarers’ strike after an improved collective-agreement proposal; the cancelled call is retained for history. Aer Lingus exploratory WRC talks began, but the 23 and 26 December stoppages remain active. Spain’s January call and earlier ADP, Italo and PCS updates remain current. No new VW, Bosch or other automotive-supplier call or settlement was verified.",
         "sources": [
+          {
+            "name": "PNO · Greek seafarers’ strike suspended",
+            "url": "https://www.pno.gr/post/%CF%80-%CE%BD-%CE%BF-%CE%B1%CE%BD%CE%B1%CF%83%CF%84%CE%BF%CE%BB%CE%AE-%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%85%CF%87%CE%B8%CE%B5%CE%AF%CF%83%CE%B1%CF%82-%CE%B1%CF%80%CE%B5%CF%81%CE%B3%CE%AF%CE%B1%CF%82-%CE%B3%CE%B9%CE%B1-21-22-%CE%B4%CE%B5%CE%BA%CE%B5%CE%BC%CE%B2%CF%81%CE%AF%CE%BF%CF%85",
+            "published": "2026-12-17"
+          },
+          {
+            "name": "RTÉ · Aer Lingus WRC talks; strike programme remains",
+            "url": "https://www.rte.ie/news/ireland/2026/1217/1603189-aer-lingus-strike/",
+            "published": "2026-12-17"
+          },
           {
             "name": "CCOO · indefinite national road-transport call from 15 January",
             "url": "https://carreteraylogistica.fsc.ccoo.es/noticia%3A775090--Convocada_huelga_indefinida_a_partir_del_15_de_enero_en_el_transporte_por_carretera%26opc_id%3D218ee8a46f3413595f9f3c0f800635c3",
@@ -9646,11 +9726,6 @@
             "name": "UGT · Christmas action cancelled and January call agreed",
             "url": "https://www.fesmcugt.org/sectores/carreteras-urbanos-y-logistica/noticias/actualidad/ugt-resto-sindicatos-acuerdan-convocar-huelga-indefinida-transporte-carretera",
             "published": "2026-12-16"
-          },
-          {
-            "name": "RTÉ · Aer Lingus adds 26 December strike",
-            "url": "https://www.rte.ie/news/ireland/2026/1217/1603189-aer-lingus-strike/",
-            "published": "2026-12-17"
           },
           {
             "name": "Fórsa · Aer Lingus 23 December strike notice",
@@ -9705,19 +9780,19 @@
             "name": "Portugal CES · CP strike minimum-services ruling",
             "url": "https://ces.pt/decisoes/proc-n-o-arb-41-2026-greve-na-cp-comboios-de-portugal-e-p-e-smaq/",
             "published": "2026-12-14"
-          },
-          {
-            "name": "Sweet FM · Bosch confirms Dubag sale path while strike continues",
-            "url": "https://www.sweetfm.fr/a-vendome-bosch-maintient-le-cap-de-la-vente-avec-70-postes-dans-le-viseur",
-            "published": "2026-12-16"
           }
         ]
       },
       {
         "region": "North America",
         "checkedAt": "2026-12-17",
-        "note": "Midday review: Porter’s tentative pilot agreement continues to avert the 17 December walkout. Teck Highland Valley Copper remains on strike; no settlement was verified after the latest bargaining update. No new automotive, VW-linked, national or major freight action was found.",
+        "note": "Evening review: Highland Valley Copper remains on strike. USW presented its monetary package and awaits Teck’s comprehensive response; pensions and break arrangements remain unresolved, with no tentative agreement. Porter’s tentative pilot agreement continues to avert its walkout. No new automotive, VW-linked, national or major freight call was found.",
         "sources": [
+          {
+            "name": "Castanet · HVC monetary package and expected Teck response",
+            "url": "https://www.castanetkamloops.net/news/Kamloops/641428/Striking-Highland-Valley-Copper-workers-await-Teck-response-to-monetary-demands",
+            "published": "2026-12-17"
+          },
           {
             "name": "Reuters · Porter tentative agreement averts strike",
             "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/canadas-porter-airlines-reaches-tentative-deal-with-pilots-after-strike-notice-2026-12-17/",
@@ -9786,18 +9861,13 @@
             "name": "Reuters · Porter 72-hour strike notice and continuing talks",
             "url": "https://www.reuters.com/business/world-at-work/canadas-porter-airlines-pilots-issue-72-hour-strike-notice-contract-talks-2026-12-15/",
             "published": "2026-12-15"
-          },
-          {
-            "name": "CBC · Porter talks report progress while notice remains active",
-            "url": "https://www.cbc.ca/news/business/porter-airlines-strike-9.7462351",
-            "published": "2026-12-15"
           }
         ]
       },
       {
         "region": "South America",
         "checkedAt": "2026-12-17",
-        "note": "Midday review: ATE-ANAC reconfirmed its 17–31 December programme at 24 airports with 75% minimum coverage. CATT, aviation, port-related and freight unions have joined the CGT’s 10:00–14:00 national stoppage on 21 December, while UTA says buses will run and rail participation remains unresolved. ATE’s separate 24-hour public-sector strike remains confirmed.",
+        "note": "Evening review found no change beyond the midday update: ATE-ANAC’s 17–31 December programme remains reconfirmed, and CATT, aviation, port-related and freight unions remain set to join the CGT stoppage on 21 December while UTA buses remain outside it. ATE’s separate 24-hour public-sector strike remains confirmed.",
         "sources": [
           {
             "name": "Infobae · CATT, aviation and freight participation on 21 December",
@@ -9879,7 +9949,7 @@
       {
         "region": "Asia",
         "checkedAt": "2026-12-17",
-        "note": "Midday review found no new confirmed nationwide, transport, automotive, VW-linked or supplier strike call beyond the saved records. KORAIL’s action remains suspended, and Assam’s 22–23 December commercial-transport shutdown remains announced.",
+        "note": "Evening review found no new confirmed nationwide, transport, automotive, VW-linked or supplier strike call beyond the saved records. KORAIL’s action remains suspended, and Assam’s 22–23 December commercial-transport shutdown remains announced.",
         "sources": [
           {
             "name": "Aju Press · 2 December KORAIL delay update",
@@ -9961,7 +10031,7 @@
       {
         "region": "Africa",
         "checkedAt": "2026-12-17",
-        "note": "Midday review: Kenya’s KAWU notice for KCAA members from 23 December remains active; no cancellation or settlement was verified. No other new major national, transport, automotive or supplier strike call was found.",
+        "note": "Evening review: Kenya’s KAWU notice for KCAA members from 23 December remains active; no cancellation or settlement was verified. No other new major national, transport, automotive or supplier strike call was found.",
         "sources": [
           {
             "name": "The Star Kenya · KAWU strike notice for 23 December",
@@ -10043,7 +10113,7 @@
       {
         "region": "Australia / Oceania",
         "checkedAt": "2026-12-17",
-        "note": "Midday review found no new dated national, transport, automotive, VW-linked or supplier action after Centurion’s completed 16 December stoppage. No additional Centurion action date or settlement was verified.",
+        "note": "Evening review found no new dated national, transport, automotive, VW-linked or supplier action after Centurion’s completed 16 December stoppage. No additional Centurion action date or settlement was verified.",
         "sources": [
           {
             "name": "Big Rigs · Centurion 23-hour strike ran on 16 December",
@@ -10123,9 +10193,9 @@
         ]
       }
     ],
-    "coverageNote": "Six-region midday review on 17 December: retained the morning ADP, Porter, Aer Lingus, Italo and PCS changes; cancelled Spain’s 23–24 December road-transport stoppage and recorded the new indefinite nationwide call from 15 January; confirmed that Argentina’s 21 December CGT action now includes CATT transport participation while buses remain outside it; and reconfirmed the ATE-ANAC airport programme for 17–31 December.",
-    "refreshStatus": "Full six-region midday review refreshed on 2026-12-17; one Christmas road-transport strike was cancelled and replaced by a dated indefinite call, Argentina’s nationwide stoppage participation was expanded, and the ATE-ANAC airport action moved from postponed to reconfirmed announced status.",
-    "dailyTime": "13:00 Europe/Prague",
+    "coverageNote": "Six-region evening review on 17 December: retained all morning and midday changes; recorded Teck Highland Valley Copper’s move into monetary bargaining without implying settlement; kept the Aer Lingus strike programme active while exploratory WRC talks proceed; and added the formally suspended Greek nationwide seafarers’ strike for 21–22 December as a cancelled record.",
+    "refreshStatus": "Full six-region evening review refreshed on 2026-12-17; one active supplier-linked raw-material strike was updated, one announced airline strike programme was rechecked during talks, and one nationwide ferry strike was added as cancelled after an improved wage proposal.",
+    "dailyTime": "19:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
