@@ -1,9 +1,9 @@
 {
-  "expectedRevision": 62,
+  "expectedRevision": 63,
   "snapshot": {
-    "asOf": "2026-12-16",
-    "rangeStart": "2026-12-16",
-    "rangeEnd": "2027-03-15",
+    "asOf": "2026-12-17",
+    "rangeStart": "2026-12-17",
+    "rangeEnd": "2027-03-16",
     "events": [
       {
         "id": "nigeria-apmt-apapa-dockworkers-20261202",
@@ -1239,47 +1239,6 @@
         }
       },
       {
-        "id": "ghana-commercial-transport-20261104",
-        "date": "2026-11-04",
-        "title": "Ghana: nationwide commercial transport shutdown",
-        "company": "GPRTU and four commercial transport unions",
-        "site": "Nationwide commercial road-transport network",
-        "country": "Ghana",
-        "region": "Africa",
-        "category": "strike",
-        "relevance": "logistics",
-        "scope": "nationwide road transport",
-        "state": "cancelled",
-        "status": "Planned nationwide shutdown called off before it began",
-        "label": "Cancelled · transport services remained operational",
-        "summary": "GPRTU and the Ghana Road Transport Coordinating Council called off the planned 4 November nationwide commercial-transport shutdown after a government meeting produced commitments on street trading, road safety signage, public education and continued engagement. The unions set a 30-day implementation deadline but did not carry out this strike call.",
-        "impact": "Commercial transport services remained operational. A renewed action is only a future risk if the agreed measures are not implemented within 30 days; it is not a current strike.",
-        "sources": [
-          {
-            "name": "Rainbow Radio · Ghana transport strike called off",
-            "url": "https://rainbowradioonline.com/2026/11/04/road-transport-operators-suspend-intended-sit-down-strike/",
-            "published": "2026-11-04"
-          },
-          {
-            "name": "3News · five unions declare nationwide transport shutdown",
-            "url": "https://www.3news.com/news/five-transport-unions-declare-nationwide-commercial-vehicle-shutdown-on-november-4",
-            "published": "2026-11-02"
-          },
-          {
-            "name": "MyJoyOnline · nationwide commercial transport withdrawal",
-            "url": "https://www.myjoyonline.com/five-transport-unions-threaten-nationwide-shutdown-over-trading-activities-at-bus-stops/",
-            "published": "2026-11-02"
-          }
-        ],
-        "lastChecked": "2026-12-08",
-        "endDate": "2026-11-04",
-        "screening": {
-          "decision": "closed",
-          "reason": "Closed or changed action retained for history; see current status and sources.",
-          "exposureVerified": false
-        }
-      },
-      {
         "title": "Hyosung Changwon: office and technical staff action",
         "company": "Hyosung Heavy Industries",
         "site": "Changwon, South Korea",
@@ -1323,84 +1282,40 @@
         "id": "2026-11-04-KR-HYOSUNG"
       },
       {
-        "id": "germany-audi-neckarsulm-20261105",
-        "date": "2026-11-05",
-        "title": "Audi Neckarsulm: 6,500 join warning-strike rally",
-        "company": "Audi AG / Audi Sport and nearby suppliers",
-        "site": "Neckarsulm",
-        "country": "Germany",
-        "region": "Europe",
+        "id": "ghana-commercial-transport-20261104",
+        "date": "2026-11-04",
+        "title": "Ghana: nationwide commercial transport shutdown",
+        "company": "GPRTU and four commercial transport unions",
+        "site": "Nationwide commercial road-transport network",
+        "country": "Ghana",
+        "region": "Africa",
         "category": "strike",
-        "relevance": "vw",
-        "scope": "company and supplier workplaces",
-        "state": "ended",
-        "status": "Warning-strike rally completed on 5 November",
-        "label": "Ended · direct Audi action",
-        "lastChecked": "2026-12-08",
-        "summary": "IG Metall reports about 6,500 employees at Audi Neckarsulm and participating nearby workplaces joined a warning-strike rally on 5 November. The action formed part of the German metal/electrical sector wave.",
-        "impact": "Confirmed direct Volkswagen Group participation at Audi Neckarsulm. No quantified vehicle-production loss or lasting delivery impact was reported.",
+        "relevance": "logistics",
+        "scope": "nationwide road transport",
+        "state": "cancelled",
+        "status": "Planned nationwide shutdown called off before it began",
+        "label": "Cancelled · transport services remained operational",
+        "summary": "GPRTU and the Ghana Road Transport Coordinating Council called off the planned 4 November nationwide commercial-transport shutdown after a government meeting produced commitments on street trading, road safety signage, public education and continued engagement. The unions set a 30-day implementation deadline but did not carry out this strike call.",
+        "impact": "Commercial transport services remained operational. A renewed action is only a future risk if the agreed measures are not implemented within 30 days; it is not a current strike.",
         "sources": [
           {
-            "name": "IG Metall · 6,500 at Audi Neckarsulm warning-strike rally",
-            "url": "https://www.igmetall.de/en/tarif/tarifrunden/metall-und-elektro/aktionen-zur-metall-tarifrunde",
-            "published": "2026-11-09"
-          },
-          {
-            "name": "IG Metall Heilbronn-Neckarsulm · affected Audi and supplier workplaces",
-            "url": "https://heilbronn-neckarsulm.igmetall.de/aktuelles/2026/information-zum-morgigen-warnstreik-bei-audi-und-im-ks-areal",
-            "published": "2026-11-04"
-          }
-        ],
-        "screening": {
-          "decision": "closed",
-          "reason": "Closed or changed action retained for history; see current status and sources.",
-          "exposureVerified": false
-        }
-      },
-      {
-        "id": "france-interprofessional-20261105",
-        "date": "2026-11-05",
-        "title": "France: nationwide interprofessional strike",
-        "country": "France",
-        "company": "Cross-sector · CFDT, CGT, FO, UNSA, FSU",
-        "site": "Nationwide · public and private sectors",
-        "category": "strike",
-        "relevance": "nationwide",
-        "region": "Europe",
-        "scope": "nationwide",
-        "state": "ended",
-        "status": "Nationwide action completed on 5 November",
-        "label": "Ended · nationwide interprofessional action",
-        "lastChecked": "2026-12-08",
-        "summary": "The nationwide interprofessional strike and demonstrations took place on 5 November and the dated action has ended.",
-        "impact": "The recorded public-service and passenger-transport disruption is historical. No direct Volkswagen production or freight impact was verified.",
-        "sources": [
-          {
-            "name": "Reuters · France braces for 5 November strike and protests",
-            "url": "https://www.reuters.com/world/europe/france-braces-fresh-protests-macron-seeks-prevent-repeat-october-unrest-2026-11-05/",
-            "published": "2026-11-05"
-          },
-          {
-            "name": "SNCF Connect · 5 November nationwide industrial action",
-            "url": "https://www.sncf-connect.com/en-en/help/disruption-information",
+            "name": "Rainbow Radio · Ghana transport strike called off",
+            "url": "https://rainbowradioonline.com/2026/11/04/road-transport-operators-suspend-intended-sit-down-strike/",
             "published": "2026-11-04"
           },
           {
-            "name": "CGT · nationwide interunion call",
-            "url": "https://www.cgt.fr/5nov",
-            "published": "2026-10-19"
+            "name": "3News · five unions declare nationwide transport shutdown",
+            "url": "https://www.3news.com/news/five-transport-unions-declare-nationwide-commercial-vehicle-shutdown-on-november-4",
+            "published": "2026-11-02"
           },
           {
-            "name": "CGT · national strike call reaffirmed",
-            "url": "https://www.cgt.fr/actualites/france/mobilisation/la-cgt-appelle-generaliser-la-greve-le-5-novembre",
-            "published": "2026-10-22"
-          },
-          {
-            "name": "CFDT UFETAM · joint public/private-sector call",
-            "url": "https://www.cfdt-ufetam.org/appel-a-la-mobilisation-pour-les-salaires-les-services-publics-lemploi-et-lindustrie-le-jeudi-5-novembre-2026/",
-            "published": "2026-10-06"
+            "name": "MyJoyOnline · nationwide commercial transport withdrawal",
+            "url": "https://www.myjoyonline.com/five-transport-unions-threaten-nationwide-shutdown-over-trading-activities-at-bus-stops/",
+            "published": "2026-11-02"
           }
         ],
+        "lastChecked": "2026-12-08",
+        "endDate": "2026-11-04",
         "screening": {
           "decision": "closed",
           "reason": "Closed or changed action retained for history; see current status and sources.",
@@ -1455,6 +1370,121 @@
         "id": "2026-11-04-DE-ME-WARNINGSTRIKES"
       },
       {
+        "id": "france-interprofessional-20261105",
+        "date": "2026-11-05",
+        "title": "France: nationwide interprofessional strike",
+        "country": "France",
+        "company": "Cross-sector · CFDT, CGT, FO, UNSA, FSU",
+        "site": "Nationwide · public and private sectors",
+        "category": "strike",
+        "relevance": "nationwide",
+        "region": "Europe",
+        "scope": "nationwide",
+        "state": "ended",
+        "status": "Nationwide action completed on 5 November",
+        "label": "Ended · nationwide interprofessional action",
+        "lastChecked": "2026-12-08",
+        "summary": "The nationwide interprofessional strike and demonstrations took place on 5 November and the dated action has ended.",
+        "impact": "The recorded public-service and passenger-transport disruption is historical. No direct Volkswagen production or freight impact was verified.",
+        "sources": [
+          {
+            "name": "Reuters · France braces for 5 November strike and protests",
+            "url": "https://www.reuters.com/world/europe/france-braces-fresh-protests-macron-seeks-prevent-repeat-october-unrest-2026-11-05/",
+            "published": "2026-11-05"
+          },
+          {
+            "name": "SNCF Connect · 5 November nationwide industrial action",
+            "url": "https://www.sncf-connect.com/en-en/help/disruption-information",
+            "published": "2026-11-04"
+          },
+          {
+            "name": "CGT · nationwide interunion call",
+            "url": "https://www.cgt.fr/5nov",
+            "published": "2026-10-19"
+          },
+          {
+            "name": "CGT · national strike call reaffirmed",
+            "url": "https://www.cgt.fr/actualites/france/mobilisation/la-cgt-appelle-generaliser-la-greve-le-5-novembre",
+            "published": "2026-10-22"
+          },
+          {
+            "name": "CFDT UFETAM · joint public/private-sector call",
+            "url": "https://www.cfdt-ufetam.org/appel-a-la-mobilisation-pour-les-salaires-les-services-publics-lemploi-et-lindustrie-le-jeudi-5-novembre-2026/",
+            "published": "2026-10-06"
+          }
+        ],
+        "screening": {
+          "decision": "closed",
+          "reason": "Closed or changed action retained for history; see current status and sources.",
+          "exposureVerified": false
+        }
+      },
+      {
+        "id": "germany-audi-neckarsulm-20261105",
+        "date": "2026-11-05",
+        "title": "Audi Neckarsulm: 6,500 join warning-strike rally",
+        "company": "Audi AG / Audi Sport and nearby suppliers",
+        "site": "Neckarsulm",
+        "country": "Germany",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "vw",
+        "scope": "company and supplier workplaces",
+        "state": "ended",
+        "status": "Warning-strike rally completed on 5 November",
+        "label": "Ended · direct Audi action",
+        "lastChecked": "2026-12-08",
+        "summary": "IG Metall reports about 6,500 employees at Audi Neckarsulm and participating nearby workplaces joined a warning-strike rally on 5 November. The action formed part of the German metal/electrical sector wave.",
+        "impact": "Confirmed direct Volkswagen Group participation at Audi Neckarsulm. No quantified vehicle-production loss or lasting delivery impact was reported.",
+        "sources": [
+          {
+            "name": "IG Metall · 6,500 at Audi Neckarsulm warning-strike rally",
+            "url": "https://www.igmetall.de/en/tarif/tarifrunden/metall-und-elektro/aktionen-zur-metall-tarifrunde",
+            "published": "2026-11-09"
+          },
+          {
+            "name": "IG Metall Heilbronn-Neckarsulm · affected Audi and supplier workplaces",
+            "url": "https://heilbronn-neckarsulm.igmetall.de/aktuelles/2026/information-zum-morgigen-warnstreik-bei-audi-und-im-ks-areal",
+            "published": "2026-11-04"
+          }
+        ],
+        "screening": {
+          "decision": "closed",
+          "reason": "Closed or changed action retained for history; see current status and sources.",
+          "exposureVerified": false
+        }
+      },
+      {
+        "id": "greece-piraeus-container-20261105",
+        "date": "2026-11-05",
+        "endDate": "2026-11-06",
+        "title": "Piraeus container terminal: 48-hour strike",
+        "company": "Container Terminal Workers’ Union",
+        "site": "Port of Piraeus",
+        "country": "Greece",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "port",
+        "state": "ended",
+        "status": "48-hour action completed on 6 November",
+        "label": "Ended · container-terminal action",
+        "summary": "The announced 48-hour Piraeus container-terminal stoppage completed its scheduled 5–6 November window.",
+        "impact": "The dated container-handling disruption has ended. No specific Volkswagen cargo was confirmed.",
+        "sources": [
+          {
+            "name": "GAC · Piraeus strike notice",
+            "url": "https://www.gac.com/hot-port-news/48-hour-strikes-announced"
+          }
+        ],
+        "lastChecked": "2026-12-08",
+        "screening": {
+          "decision": "closed",
+          "reason": "Closed or changed action retained for history; see current status and sources.",
+          "exposureVerified": false
+        }
+      },
+      {
         "id": "kenya-mombasa-cargo-loading-20261105",
         "date": "2026-11-05",
         "title": "Mombasa: transporters suspend RECTS-sealed cargo loading",
@@ -1490,36 +1520,6 @@
         ]
       },
       {
-        "id": "greece-piraeus-container-20261105",
-        "date": "2026-11-05",
-        "endDate": "2026-11-06",
-        "title": "Piraeus container terminal: 48-hour strike",
-        "company": "Container Terminal Workers’ Union",
-        "site": "Port of Piraeus",
-        "country": "Greece",
-        "region": "Europe",
-        "category": "strike",
-        "relevance": "logistics",
-        "scope": "port",
-        "state": "ended",
-        "status": "48-hour action completed on 6 November",
-        "label": "Ended · container-terminal action",
-        "summary": "The announced 48-hour Piraeus container-terminal stoppage completed its scheduled 5–6 November window.",
-        "impact": "The dated container-handling disruption has ended. No specific Volkswagen cargo was confirmed.",
-        "sources": [
-          {
-            "name": "GAC · Piraeus strike notice",
-            "url": "https://www.gac.com/hot-port-news/48-hour-strikes-announced"
-          }
-        ],
-        "lastChecked": "2026-12-08",
-        "screening": {
-          "decision": "closed",
-          "reason": "Closed or changed action retained for history; see current status and sources.",
-          "exposureVerified": false
-        }
-      },
-      {
         "id": "renault-20261105",
         "date": "2026-11-05",
         "title": "Renault Le Mans: CGT strike call",
@@ -1548,6 +1548,53 @@
           "reason": "Closed or changed action retained for history; see current status and sources.",
           "exposureVerified": false
         }
+      },
+      {
+        "title": "IG Metall: cumulative short-action update",
+        "company": "IG Metall — named German automotive sites",
+        "site": "Sindelfingen; Neckarsulm; Zuffenhausen; Dingolfing and named Bosch/MAN/ZF sites",
+        "category": "strike",
+        "relevance": "supplier",
+        "scope": "named-sites",
+        "state": "ended",
+        "status": "Confirmed short warning strikes",
+        "summary": "IG Metall reported 413,000 participants in 2,800 actions since 1 Nov. BMW Dingolfing ended an early shift 2.5 hours early; no material delivery loss was verified.",
+        "impact": "Actions generally remain below the 24-hour threshold.",
+        "lastChecked": "2026-12-08",
+        "reviewedAt": "2026-11-09T09:10:00+01:00",
+        "sources": [
+          {
+            "name": "igmetall.de",
+            "url": "https://www.igmetall.de/presse/pressemitteilungen/2026/warnstreik-welle-ueber-400000-beschaeftigte-fordern-von-arbeitgebern-bewegung-und-verbindlichkeit"
+          },
+          {
+            "name": "bayern.igmetall.de",
+            "url": "https://bayern.igmetall.de/2026/75000-warnstreikende-in-erster-woche-in-bayern"
+          }
+        ],
+        "screening": {
+          "decision": "watch",
+          "reason": "Named JIT-relevant sites, but short duration and no material impact.",
+          "check": "Only named plants and direct flows in the union notices",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-11-09",
+            "status": "Confirmed short warning strikes",
+            "summary": "IG Metall reported 413,000 participants in 2,800 actions since 1 Nov. BMW Dingolfing ended an early shift 2.5 hours early; no material delivery loss was verified.",
+            "sources": [
+              "https://www.igmetall.de/presse/pressemitteilungen/2026/warnstreik-welle-ueber-400000-beschaeftigte-fordern-von-arbeitgebern-bewegung-und-verbindlichkeit",
+              "https://bayern.igmetall.de/2026/75000-warnstreikende-in-erster-woche-in-bayern"
+            ]
+          }
+        ],
+        "date": "2026-11-06",
+        "endDate": "2026-11-06",
+        "country": "Germany",
+        "decision": "watch",
+        "region": "Europe",
+        "id": "2026-11-06-DE-WARNINGSTRIKES"
       },
       {
         "title": "France towage: scheduled action elapsed; operations observed",
@@ -1604,53 +1651,6 @@
           "2026-11-06-FR-TOWAGE-RECOVERY"
         ],
         "decision": "closed"
-      },
-      {
-        "title": "IG Metall: cumulative short-action update",
-        "company": "IG Metall — named German automotive sites",
-        "site": "Sindelfingen; Neckarsulm; Zuffenhausen; Dingolfing and named Bosch/MAN/ZF sites",
-        "category": "strike",
-        "relevance": "supplier",
-        "scope": "named-sites",
-        "state": "ended",
-        "status": "Confirmed short warning strikes",
-        "summary": "IG Metall reported 413,000 participants in 2,800 actions since 1 Nov. BMW Dingolfing ended an early shift 2.5 hours early; no material delivery loss was verified.",
-        "impact": "Actions generally remain below the 24-hour threshold.",
-        "lastChecked": "2026-12-08",
-        "reviewedAt": "2026-11-09T09:10:00+01:00",
-        "sources": [
-          {
-            "name": "igmetall.de",
-            "url": "https://www.igmetall.de/presse/pressemitteilungen/2026/warnstreik-welle-ueber-400000-beschaeftigte-fordern-von-arbeitgebern-bewegung-und-verbindlichkeit"
-          },
-          {
-            "name": "bayern.igmetall.de",
-            "url": "https://bayern.igmetall.de/2026/75000-warnstreikende-in-erster-woche-in-bayern"
-          }
-        ],
-        "screening": {
-          "decision": "watch",
-          "reason": "Named JIT-relevant sites, but short duration and no material impact.",
-          "check": "Only named plants and direct flows in the union notices",
-          "exposureVerified": false
-        },
-        "evidenceHistory": [
-          {
-            "checked": "2026-11-09",
-            "status": "Confirmed short warning strikes",
-            "summary": "IG Metall reported 413,000 participants in 2,800 actions since 1 Nov. BMW Dingolfing ended an early shift 2.5 hours early; no material delivery loss was verified.",
-            "sources": [
-              "https://www.igmetall.de/presse/pressemitteilungen/2026/warnstreik-welle-ueber-400000-beschaeftigte-fordern-von-arbeitgebern-bewegung-und-verbindlichkeit",
-              "https://bayern.igmetall.de/2026/75000-warnstreikende-in-erster-woche-in-bayern"
-            ]
-          }
-        ],
-        "date": "2026-11-06",
-        "endDate": "2026-11-06",
-        "country": "Germany",
-        "decision": "watch",
-        "region": "Europe",
-        "id": "2026-11-06-DE-WARNINGSTRIKES"
       },
       {
         "id": "new-zealand-firefighters-20261106",
@@ -1751,6 +1751,41 @@
         }
       },
       {
+        "id": "korea-posco-ratification-20261107",
+        "date": "2026-11-07",
+        "title": "POSCO: membership vote on tentative wage agreement",
+        "company": "POSCO",
+        "site": "Pohang / Gwangyang steel operations",
+        "country": "South Korea",
+        "region": "Asia",
+        "category": "milestone",
+        "relevance": "supplier",
+        "scope": "company bargaining",
+        "state": "milestone",
+        "status": "Ratification ballot rejected the tentative agreement",
+        "label": "Settlement rejected · supplier",
+        "summary": "POSCO union members rejected the tentative wage agreement: 51.69% voted against and 48.31% in favour. Talks subsequently resumed.",
+        "impact": "The ballot itself was not industrial action, but its rejection reopened the dispute and led to separately recorded overtime and holiday-work refusals.",
+        "sources": [
+          {
+            "name": "Yonhap · POSCO ratification vote set for 7 November",
+            "url": "https://en.yna.co.kr/view/AEN20261101001100320",
+            "published": "2026-11-01"
+          },
+          {
+            "name": "Yonhap · POSCO tentative wage deal rejected",
+            "url": "https://en.yna.co.kr/view/AEN20261107002500315",
+            "published": "2026-11-07"
+          }
+        ],
+        "lastChecked": "2026-12-08",
+        "screening": {
+          "decision": "watch",
+          "reason": "A ballot, negotiation milestone or threat is not confirmed stoppage.",
+          "exposureVerified": false
+        }
+      },
+      {
         "id": "new-zealand-firefighters-20261107",
         "date": "2026-11-07",
         "time": "12:00–13:00 New Zealand local time",
@@ -1783,41 +1818,6 @@
         "screening": {
           "decision": "excluded",
           "reason": "Retained source-list entry; no manufacturing, automotive supplier or freight interruption is established in the saved evidence.",
-          "exposureVerified": false
-        }
-      },
-      {
-        "id": "korea-posco-ratification-20261107",
-        "date": "2026-11-07",
-        "title": "POSCO: membership vote on tentative wage agreement",
-        "company": "POSCO",
-        "site": "Pohang / Gwangyang steel operations",
-        "country": "South Korea",
-        "region": "Asia",
-        "category": "milestone",
-        "relevance": "supplier",
-        "scope": "company bargaining",
-        "state": "milestone",
-        "status": "Ratification ballot rejected the tentative agreement",
-        "label": "Settlement rejected · supplier",
-        "summary": "POSCO union members rejected the tentative wage agreement: 51.69% voted against and 48.31% in favour. Talks subsequently resumed.",
-        "impact": "The ballot itself was not industrial action, but its rejection reopened the dispute and led to separately recorded overtime and holiday-work refusals.",
-        "sources": [
-          {
-            "name": "Yonhap · POSCO ratification vote set for 7 November",
-            "url": "https://en.yna.co.kr/view/AEN20261101001100320",
-            "published": "2026-11-01"
-          },
-          {
-            "name": "Yonhap · POSCO tentative wage deal rejected",
-            "url": "https://en.yna.co.kr/view/AEN20261107002500315",
-            "published": "2026-11-07"
-          }
-        ],
-        "lastChecked": "2026-12-08",
-        "screening": {
-          "decision": "watch",
-          "reason": "A ballot, negotiation milestone or threat is not confirmed stoppage.",
           "exposureVerified": false
         }
       },
@@ -2359,6 +2359,35 @@
         }
       },
       {
+        "company": "SWEG Bus GmbH / SWEG Schienenwege GmbH",
+        "site": "Scope stated in source",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "national-sector",
+        "state": "cancelled",
+        "lastChecked": "2026-12-08",
+        "title": "SWEG: 12–13 November strikes cancelled",
+        "country": "Germany",
+        "date": "2026-11-12",
+        "endDate": "2026-11-13",
+        "status": "Cancelled by 11 November",
+        "summary": "Operator says the announced 12–13 November warning strikes are cancelled. Union and company agreed exploratory talks on 26 November; industrial action suspended pending clarification.",
+        "impact": "Passenger rail/bus action cancelled. Freight effects were never established.",
+        "sources": [
+          {
+            "name": "www.sweg.de",
+            "url": "https://www.sweg.de/de/service/aktuelles/warnstreiks-bei-der-sweg-sind-abgesagt/",
+            "published": "2026-11-11"
+          }
+        ],
+        "screening": {
+          "decision": "closed",
+          "reason": "The primary union/operator cancelled the announced action."
+        },
+        "region": "Europe",
+        "id": "DE-SWEG-2026-11-12"
+      },
+      {
         "company": "IG Metall",
         "site": "Scope stated in source",
         "category": "milestone",
@@ -2495,33 +2524,29 @@
         ]
       },
       {
-        "company": "SWEG Bus GmbH / SWEG Schienenwege GmbH",
-        "site": "Scope stated in source",
+        "id": "australia-sydney-bus-20261113",
+        "date": "2026-11-13",
+        "title": "Sydney bus peak-hour stoppages called off",
+        "company": "Rail, Tram and Bus Union / NSW bus operators",
+        "site": "Sydney north and east bus regions",
+        "country": "Australia",
+        "region": "Australia / Oceania",
         "category": "strike",
         "relevance": "logistics",
-        "scope": "national-sector",
+        "scope": "regional public transport",
         "state": "cancelled",
+        "status": "Planned 13 November peak-hour stoppages cancelled after in-principle agreement",
+        "label": "Cancelled · regional bus transport",
         "lastChecked": "2026-12-08",
-        "title": "SWEG: 12–13 November strikes cancelled",
-        "country": "Germany",
-        "date": "2026-11-12",
-        "endDate": "2026-11-13",
-        "status": "Cancelled by 11 November",
-        "summary": "Operator says the announced 12–13 November warning strikes are cancelled. Union and company agreed exploratory talks on 26 November; industrial action suspended pending clarification.",
-        "impact": "Passenger rail/bus action cancelled. Freight effects were never established.",
+        "summary": "The RTBU called off planned one-hour stoppages during Sydney’s morning and evening peaks on 13 November after reaching an in-principle agreement with the NSW government. The call is retained as a cancellation, not an active disruption.",
+        "impact": "The anticipated commuter disruption will not proceed. No freight or Volkswagen-specific impact was established.",
         "sources": [
           {
-            "name": "www.sweg.de",
-            "url": "https://www.sweg.de/de/service/aktuelles/warnstreiks-bei-der-sweg-sind-abgesagt/",
-            "published": "2026-11-11"
+            "name": "Daily Telegraph · Sydney bus strikes called off after agreement",
+            "url": "https://www.dailytelegraph.com.au/news/nsw/sydney-bus-passengers-warned-of-major-disruption-as-union-plans-twohour-strike-across-key-suburbs/news-story/8608f4b97c258152bf4b040e0017d190",
+            "published": "2026-11-12"
           }
-        ],
-        "screening": {
-          "decision": "closed",
-          "reason": "The primary union/operator cancelled the announced action."
-        },
-        "region": "Europe",
-        "id": "DE-SWEG-2026-11-12"
+        ]
       },
       {
         "id": "new-zealand-firefighters-20261113",
@@ -2560,31 +2585,6 @@
         }
       },
       {
-        "id": "australia-sydney-bus-20261113",
-        "date": "2026-11-13",
-        "title": "Sydney bus peak-hour stoppages called off",
-        "company": "Rail, Tram and Bus Union / NSW bus operators",
-        "site": "Sydney north and east bus regions",
-        "country": "Australia",
-        "region": "Australia / Oceania",
-        "category": "strike",
-        "relevance": "logistics",
-        "scope": "regional public transport",
-        "state": "cancelled",
-        "status": "Planned 13 November peak-hour stoppages cancelled after in-principle agreement",
-        "label": "Cancelled · regional bus transport",
-        "lastChecked": "2026-12-08",
-        "summary": "The RTBU called off planned one-hour stoppages during Sydney’s morning and evening peaks on 13 November after reaching an in-principle agreement with the NSW government. The call is retained as a cancellation, not an active disruption.",
-        "impact": "The anticipated commuter disruption will not proceed. No freight or Volkswagen-specific impact was established.",
-        "sources": [
-          {
-            "name": "Daily Telegraph · Sydney bus strikes called off after agreement",
-            "url": "https://www.dailytelegraph.com.au/news/nsw/sydney-bus-passengers-warned-of-major-disruption-as-union-plans-twohour-strike-across-key-suburbs/news-story/8608f4b97c258152bf4b040e0017d190",
-            "published": "2026-11-12"
-          }
-        ]
-      },
-      {
         "id": "argentina-fatun-20261116",
         "date": "2026-11-16",
         "title": "Argentina: national university non-teaching staff strike",
@@ -2611,6 +2611,48 @@
         "screening": {
           "decision": "closed",
           "reason": "Dated national-sector action elapsed; retained for history.",
+          "exposureVerified": false
+        }
+      },
+      {
+        "id": "australia-virgin-guest-services-20261116",
+        "date": "2026-11-16",
+        "endDate": "2026-11-16",
+        "title": "Virgin Australia guest services: partial airport stoppages",
+        "company": "Virgin Australia guest-services employees · TWU",
+        "site": "Adelaide, Brisbane, Melbourne and Sydney airports",
+        "country": "Australia",
+        "region": "Australia / Oceania",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "four major airports",
+        "state": "ended",
+        "status": "Partial stoppages occurred on 16 November; Virgin reported no resulting flight disruption",
+        "label": "Announced · aviation services action",
+        "summary": "Guest-services workers conducted the two one-hour stoppages at Adelaide, Brisbane, Melbourne and Sydney airports on 16 November and continued limited boarding-related bans. Virgin Australia said contingency measures prevented flight disruption attributable to the industrial action. Further action remains possible if talks fail, but no new dated stoppage is confirmed.",
+        "impact": "Potential check-in, boarding and schedule disruption at four major airports. Virgin’s policy allows voluntary changes; actual cancellations, freight effects and Volkswagen shipment exposure are not confirmed.",
+        "sources": [
+          {
+            "name": "TWU · Virgin guest-services 16 November stoppage schedule",
+            "url": "https://www.twu.com.au/wp-content/uploads/2026/11/Virgin-Guest-Services-second-action-2.pdf",
+            "published": "2026-11-11"
+          },
+          {
+            "name": "Virgin Australia · industrial-action customer policy",
+            "url": "https://www.virginaustralia.com/content/dam/vaa/documents/agency-hub/policies/Virgin-Australia-Commercial-Policy-Planned-Industrial-Action-November.pdf",
+            "published": "2026-11-13"
+          },
+          {
+            "name": "Australian Aviation · Virgin stoppages occurred without flight disruption",
+            "url": "https://australianaviation.com.au/2026/11/virgin-australia-airport-workers-flag-further-possible-strikes/",
+            "published": "2026-11-18"
+          }
+        ],
+        "lastChecked": "2026-12-08",
+        "screening": {
+          "decision": "internal",
+          "reason": "Dated partial stoppages at four airports; actual cancellations and freight effects remain unverified.",
+          "durationHours": 2,
           "exposureVerified": false
         }
       },
@@ -2820,80 +2862,6 @@
         }
       },
       {
-        "id": "australia-virgin-guest-services-20261116",
-        "date": "2026-11-16",
-        "endDate": "2026-11-16",
-        "title": "Virgin Australia guest services: partial airport stoppages",
-        "company": "Virgin Australia guest-services employees · TWU",
-        "site": "Adelaide, Brisbane, Melbourne and Sydney airports",
-        "country": "Australia",
-        "region": "Australia / Oceania",
-        "category": "strike",
-        "relevance": "logistics",
-        "scope": "four major airports",
-        "state": "ended",
-        "status": "Partial stoppages occurred on 16 November; Virgin reported no resulting flight disruption",
-        "label": "Announced · aviation services action",
-        "summary": "Guest-services workers conducted the two one-hour stoppages at Adelaide, Brisbane, Melbourne and Sydney airports on 16 November and continued limited boarding-related bans. Virgin Australia said contingency measures prevented flight disruption attributable to the industrial action. Further action remains possible if talks fail, but no new dated stoppage is confirmed.",
-        "impact": "Potential check-in, boarding and schedule disruption at four major airports. Virgin’s policy allows voluntary changes; actual cancellations, freight effects and Volkswagen shipment exposure are not confirmed.",
-        "sources": [
-          {
-            "name": "TWU · Virgin guest-services 16 November stoppage schedule",
-            "url": "https://www.twu.com.au/wp-content/uploads/2026/11/Virgin-Guest-Services-second-action-2.pdf",
-            "published": "2026-11-11"
-          },
-          {
-            "name": "Virgin Australia · industrial-action customer policy",
-            "url": "https://www.virginaustralia.com/content/dam/vaa/documents/agency-hub/policies/Virgin-Australia-Commercial-Policy-Planned-Industrial-Action-November.pdf",
-            "published": "2026-11-13"
-          },
-          {
-            "name": "Australian Aviation · Virgin stoppages occurred without flight disruption",
-            "url": "https://australianaviation.com.au/2026/11/virgin-australia-airport-workers-flag-further-possible-strikes/",
-            "published": "2026-11-18"
-          }
-        ],
-        "lastChecked": "2026-12-08",
-        "screening": {
-          "decision": "internal",
-          "reason": "Dated partial stoppages at four airports; actual cancellations and freight effects remain unverified.",
-          "durationHours": 2,
-          "exposureVerified": false
-        }
-      },
-      {
-        "id": "france-ports-20261117",
-        "date": "2026-11-17",
-        "endDate": "2026-11-17",
-        "title": "France: 24-hour national ports and docks strike",
-        "company": "Fédération nationale des ports et docks CGT",
-        "site": "French commercial ports, including Marseille-Fos",
-        "country": "France",
-        "region": "Europe",
-        "category": "strike",
-        "relevance": "logistics",
-        "scope": "national ports and docks",
-        "state": "ended",
-        "status": "National 24-hour ports-and-docks action window ended",
-        "label": "Announced · national port logistics",
-        "summary": "The national ports-and-docks federation's 24-hour 17 November action window has ended. Marseille-Fos was reported as running from 20:00 on 16 November to 20:00 on 17 November. No consolidated terminal participation or quantified Volkswagen cargo effect was found.",
-        "impact": "Potential container-handling and maritime-freight delays. This sector call overlaps the nationwide 17 November mobilisation and must not be counted as a separate nationwide production loss.",
-        "sources": [
-          {
-            "name": "Qualitair&Sea · French national port strike notice",
-            "url": "https://www.qualitairsea.com/newsroom/fret-maritime/articles/dernieres-infos-fret-maritime-greves-delais-taux-de-fret",
-            "published": "2026-11-12"
-          }
-        ],
-        "lastChecked": "2026-12-08",
-        "screening": {
-          "decision": "internal",
-          "reason": "Confirmed national 24-hour port call; local terminal effects and VW cargo exposure remain unverified.",
-          "durationHours": 24,
-          "exposureVerified": false
-        }
-      },
-      {
         "id": "france-interprofessional-20261117",
         "date": "2026-11-17",
         "endDate": "2026-11-17",
@@ -2941,6 +2909,38 @@
         "screening": {
           "decision": "internal",
           "reason": "Confirmed nationwide cross-sector call. Workplace participation and VW production effects remain unverified.",
+          "exposureVerified": false
+        }
+      },
+      {
+        "id": "france-ports-20261117",
+        "date": "2026-11-17",
+        "endDate": "2026-11-17",
+        "title": "France: 24-hour national ports and docks strike",
+        "company": "Fédération nationale des ports et docks CGT",
+        "site": "French commercial ports, including Marseille-Fos",
+        "country": "France",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "national ports and docks",
+        "state": "ended",
+        "status": "National 24-hour ports-and-docks action window ended",
+        "label": "Announced · national port logistics",
+        "summary": "The national ports-and-docks federation's 24-hour 17 November action window has ended. Marseille-Fos was reported as running from 20:00 on 16 November to 20:00 on 17 November. No consolidated terminal participation or quantified Volkswagen cargo effect was found.",
+        "impact": "Potential container-handling and maritime-freight delays. This sector call overlaps the nationwide 17 November mobilisation and must not be counted as a separate nationwide production loss.",
+        "sources": [
+          {
+            "name": "Qualitair&Sea · French national port strike notice",
+            "url": "https://www.qualitairsea.com/newsroom/fret-maritime/articles/dernieres-infos-fret-maritime-greves-delais-taux-de-fret",
+            "published": "2026-11-12"
+          }
+        ],
+        "lastChecked": "2026-12-08",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed national 24-hour port call; local terminal effects and VW cargo exposure remain unverified.",
+          "durationHours": 24,
           "exposureVerified": false
         }
       },
@@ -3761,6 +3761,52 @@
         ]
       },
       {
+        "id": "2026-11-23-portugal-teijin-palmela-overtime-ban",
+        "date": "2026-11-23",
+        "endDate": "2026-12-31",
+        "title": "Teijin Palmela overtime ban at Volkswagen Autoeuropa industrial park",
+        "country": "Portugal",
+        "site": "Palmela, Parque Industrial da Autoeuropa, Quinta da Marquesa",
+        "company": "Teijin Automotive Technologies Portugal SA",
+        "scope": "named-site",
+        "category": "strike",
+        "state": "ongoing",
+        "summary": "Two-hour stoppages per shift ended on 27 November at Palmela and Leça do Balio. SITE Sul called an overtime and supplementary-work ban at Palmela through 31 December. The supplier makes composite automotive components inside the Volkswagen Autoeuropa industrial park. A VW line stop or delivery shortfall has not been confirmed.",
+        "screening": {
+          "decision": "watch",
+          "reason": "Check whether the Palmela plant needs overtime to meet current orders. The union distinguishes the completed weekday walkouts from the continuing overtime ban.",
+          "operationalImpactVerified": false,
+          "exposureVerified": false,
+          "buyerActionVerified": false
+        },
+        "sources": [
+          {
+            "name": "CGTP / Fiequimetal",
+            "url": "https://m.cgtp.pt/en/accao-e-luta/22921-greves-na-teijin-vao-comecar-na-proxima-semana",
+            "published": "2026-11-18"
+          },
+          {
+            "name": "Diário do Distrito",
+            "url": "https://diariodistrito.sapo.pt/trabalhadores-da-teijin-em-matosinhos-e-palmela-iniciam-greves-na-proxima-semana/",
+            "published": "2026-11-18"
+          },
+          {
+            "name": "Teijin Automotive Technologies Europe",
+            "url": "https://www.linkedin.com/company/teijinautomotive/"
+          },
+          {
+            "name": "CGTP · workplace update",
+            "url": "https://m.cgtp.pt/accao-e-luta/22950-continuacao-da-luta-em-greve-dos-trabalhadores-da-teijin-automotive",
+            "published": "2026-11-26"
+          }
+        ],
+        "region": "Europe",
+        "lastChecked": "2026-12-08",
+        "relevance": "supplier",
+        "status": "Under review · active or continuing action",
+        "label": "Under review · active or continuing action"
+      },
+      {
         "id": "belgium-national-action-20261123",
         "date": "2026-11-23",
         "title": "Belgium: national union action and transport strike disruption",
@@ -4043,50 +4089,6 @@
         ]
       },
       {
-        "company": "SEMAF / Spanish rail sector",
-        "site": "Scope stated in source",
-        "category": "strike",
-        "relevance": "logistics",
-        "scope": "national-sector",
-        "state": "cancelled",
-        "lastChecked": "2026-12-08",
-        "date": "2026-11-23",
-        "country": "Spain",
-        "title": "SEMAF: rescheduled 23 November action",
-        "status": "23 November strike cancelled after agreement",
-        "summary": "SEMAF formally cancelled the 23 November strike after reaching an agreement it says converts all demands into operational and verifiable measures.",
-        "impact": "The planned national rail-sector disruption will not proceed on 23 November. Preserve the earlier rescheduling history; no freight or Volkswagen disruption is expected from this cancelled date.",
-        "sources": [
-          {
-            "name": "semaf.org",
-            "url": "https://www.semaf.org/informaciones/primer-real-decreto-ley-aprobado-semaf-mueve-el-paro-del-12-al-23-de-noviembre-para-facilitar-la-negociacion-sin-levantar-la-presion/"
-          },
-          {
-            "name": "SEMAF · official 23 November cancellation",
-            "url": "https://www.semaf.org/informaciones/desconvocamos-la-huelga-del-23-de-noviembre-tras-conseguir-todas-las-reivindicaciones/",
-            "published": "2026-11-20"
-          }
-        ],
-        "screening": {
-          "decision": "internal",
-          "reason": "Confirmed rail action merits preliminary internal information; duration, freight operations and finite affected routes are not established.",
-          "exposureVerified": false
-        },
-        "region": "Europe",
-        "id": "spain-semaf-20261123",
-        "label": "Cancelled · agreement reached",
-        "evidenceHistory": [
-          {
-            "checked": "2026-11-21",
-            "status": "23 November strike cancelled",
-            "summary": "SEMAF cancelled the replacement date after reaching agreement on the demands.",
-            "sources": [
-              "https://www.semaf.org/informaciones/desconvocamos-la-huelga-del-23-de-noviembre-tras-conseguir-todas-las-reivindicaciones/"
-            ]
-          }
-        ]
-      },
-      {
         "id": "south-africa-tfg-logistics-20261123",
         "date": "2026-11-23",
         "title": "South Africa: TFG distribution-centre strike",
@@ -4154,50 +4156,48 @@
         ]
       },
       {
-        "id": "2026-11-23-portugal-teijin-palmela-overtime-ban",
-        "date": "2026-11-23",
-        "endDate": "2026-12-31",
-        "title": "Teijin Palmela overtime ban at Volkswagen Autoeuropa industrial park",
-        "country": "Portugal",
-        "site": "Palmela, Parque Industrial da Autoeuropa, Quinta da Marquesa",
-        "company": "Teijin Automotive Technologies Portugal SA",
-        "scope": "named-site",
+        "company": "SEMAF / Spanish rail sector",
+        "site": "Scope stated in source",
         "category": "strike",
-        "state": "ongoing",
-        "summary": "Two-hour stoppages per shift ended on 27 November at Palmela and Leça do Balio. SITE Sul called an overtime and supplementary-work ban at Palmela through 31 December. The supplier makes composite automotive components inside the Volkswagen Autoeuropa industrial park. A VW line stop or delivery shortfall has not been confirmed.",
-        "screening": {
-          "decision": "watch",
-          "reason": "Check whether the Palmela plant needs overtime to meet current orders. The union distinguishes the completed weekday walkouts from the continuing overtime ban.",
-          "operationalImpactVerified": false,
-          "exposureVerified": false,
-          "buyerActionVerified": false
-        },
+        "relevance": "logistics",
+        "scope": "national-sector",
+        "state": "cancelled",
+        "lastChecked": "2026-12-08",
+        "date": "2026-11-23",
+        "country": "Spain",
+        "title": "SEMAF: rescheduled 23 November action",
+        "status": "23 November strike cancelled after agreement",
+        "summary": "SEMAF formally cancelled the 23 November strike after reaching an agreement it says converts all demands into operational and verifiable measures.",
+        "impact": "The planned national rail-sector disruption will not proceed on 23 November. Preserve the earlier rescheduling history; no freight or Volkswagen disruption is expected from this cancelled date.",
         "sources": [
           {
-            "name": "CGTP / Fiequimetal",
-            "url": "https://m.cgtp.pt/en/accao-e-luta/22921-greves-na-teijin-vao-comecar-na-proxima-semana",
-            "published": "2026-11-18"
+            "name": "semaf.org",
+            "url": "https://www.semaf.org/informaciones/primer-real-decreto-ley-aprobado-semaf-mueve-el-paro-del-12-al-23-de-noviembre-para-facilitar-la-negociacion-sin-levantar-la-presion/"
           },
           {
-            "name": "Diário do Distrito",
-            "url": "https://diariodistrito.sapo.pt/trabalhadores-da-teijin-em-matosinhos-e-palmela-iniciam-greves-na-proxima-semana/",
-            "published": "2026-11-18"
-          },
-          {
-            "name": "Teijin Automotive Technologies Europe",
-            "url": "https://www.linkedin.com/company/teijinautomotive/"
-          },
-          {
-            "name": "CGTP · workplace update",
-            "url": "https://m.cgtp.pt/accao-e-luta/22950-continuacao-da-luta-em-greve-dos-trabalhadores-da-teijin-automotive",
-            "published": "2026-11-26"
+            "name": "SEMAF · official 23 November cancellation",
+            "url": "https://www.semaf.org/informaciones/desconvocamos-la-huelga-del-23-de-noviembre-tras-conseguir-todas-las-reivindicaciones/",
+            "published": "2026-11-20"
           }
         ],
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed rail action merits preliminary internal information; duration, freight operations and finite affected routes are not established.",
+          "exposureVerified": false
+        },
         "region": "Europe",
-        "lastChecked": "2026-12-08",
-        "relevance": "supplier",
-        "status": "Under review · active or continuing action",
-        "label": "Under review · active or continuing action"
+        "id": "spain-semaf-20261123",
+        "label": "Cancelled · agreement reached",
+        "evidenceHistory": [
+          {
+            "checked": "2026-11-21",
+            "status": "23 November strike cancelled",
+            "summary": "SEMAF cancelled the replacement date after reaching agreement on the demands.",
+            "sources": [
+              "https://www.semaf.org/informaciones/desconvocamos-la-huelga-del-23-de-noviembre-tras-conseguir-todas-las-reivindicaciones/"
+            ]
+          }
+        ]
       },
       {
         "id": "tunisia-fuel-transport-20261123",
@@ -4530,71 +4530,77 @@
         ]
       },
       {
-        "id": "uk-london-underground-20261126",
+        "id": "australia-virgin-guest-services-20261126",
         "date": "2026-11-26",
-        "endDate": "2026-11-27",
-        "title": "London Underground: network-wide strike action",
-        "company": "London Underground · TSSA",
-        "site": "London Underground network",
-        "country": "United Kingdom",
-        "region": "Europe",
+        "title": "Virgin Australia guest services: airport stoppages",
+        "company": "Virgin Australia · Australian Services Union",
+        "site": "Sydney, Melbourne, Brisbane and Adelaide airports",
+        "country": "Australia",
+        "region": "Australia / Oceania",
         "category": "strike",
         "relevance": "logistics",
-        "scope": "metropolitan transport network",
+        "scope": "airport check-in and gate services",
         "state": "ended",
-        "status": "26–27 November window ended",
-        "label": "26–27 November window ended",
-        "summary": "The first driver strike window ran from noon on 26 November to 11:59 on 27 November. TfL and National Rail list separate later windows. These affect metropolitan passenger travel.",
-        "impact": "Commuter services were affected during this window; no freight stoppage is identified.",
+        "status": "26 November stoppage windows have ended",
+        "label": "Ended · airport services",
+        "summary": "The union reported morning stoppages at Sydney, Brisbane and Melbourne. Additional afternoon windows were announced at these airports and Adelaide. All published windows ended on 26 November. A further cabin-crew ballot is a separate matter.",
+        "impact": "Short passenger ground-service stoppages. Freight disruption was unverified.",
         "sources": [
           {
-            "name": "Transport for London · strike schedule",
-            "url": "https://tfl.gov.uk/status-updates/strikes",
-            "published": "2026-11-17"
+            "name": "Australian Services Union · further Virgin guest-services action",
+            "url": "https://www.theservicesunion.com.au/Search?ctl01_TemplateBody_WebPartManager1_gwpciSearchresults_ciSearchresults_lstSearchResults_Grid1ChangePage=5_50",
+            "published": "2026-11-23"
           },
           {
-            "name": "RMT · 26 November Tube strike to go ahead",
-            "url": "https://www.rmt.org.uk/news/tube-drivers-strike-to-go-ahead/",
-            "published": "2026-11-24"
+            "name": "Australian Aviation · times, demands and company response",
+            "url": "https://australianaviation.com.au/2026/11/virgin-australia-airport-staff-to-strike-again-as-negotiations-stall/",
+            "published": "2026-11-25"
           },
           {
-            "name": "National Rail · London Underground industrial action",
-            "url": "https://www.nationalrail.co.uk/disruptions/london-underground-industrial-action-20261106/"
+            "name": "ABC News · Australian Services Union and Virgin Australia",
+            "url": "https://www.abc.net.au/news/2026-11-26/virgin-australia-workers-industrial-action/107428072",
+            "published": "2026-11-26"
           }
         ],
         "lastChecked": "2026-12-08",
         "screening": {
           "decision": "closed",
-          "reason": "26–27 November window ended",
+          "reason": "The published stoppage windows have passed. No continuing disruption to freight was verified.",
           "exposureVerified": false
         },
         "evidenceHistory": [
           {
-            "checked": "2026-11-25",
-            "status": "Strike reconfirmed after ACAS talks",
-            "summary": "The union said the 26 November action will proceed; it remains announced until the noon start.",
-            "sources": [
-              "https://www.rmt.org.uk/news/tube-drivers-strike-to-go-ahead/"
-            ]
-          },
-          {
             "checked": "2026-11-26",
-            "status": "Strike remains confirmed before noon start",
-            "summary": "No cancellation or settlement was found; the action remains announced until its noon start.",
+            "status": "Dated stoppages begin",
+            "summary": "Morning windows occurred at three airports; later windows remain scheduled for the same day.",
             "sources": [
-              "https://www.rmt.org.uk/news/tube-drivers-strike-to-go-ahead/"
+              "https://www.abc.net.au/news/2026-11-26/virgin-australia-workers-industrial-action/107428072"
             ]
           },
           {
-            "checked": "2026-11-30",
-            "status": "26–27 November window ended",
-            "summary": "The first driver strike window ran from noon on 26 November to 11:59 on 27 November. TfL and National Rail list separate later windows. These affect metropolitan passenger travel.",
+            "lastChecked": "2026-11-26",
+            "state": "ongoing",
+            "summary": "ASU-represented check-in and gate staff carried out morning stoppages at Sydney, Melbourne and Brisbane on 26 November. Further stoppages are scheduled later in Adelaide, Brisbane, Sydney and Melbourne. The union warned of delays, while Virgin said contingencies should prevent operational impact.",
             "sources": [
-              "https://tfl.gov.uk/status-updates/strikes",
-              "https://www.nationalrail.co.uk/disruptions/london-underground-industrial-action-20261106/"
+              {
+                "name": "Australian Services Union · further Virgin guest-services action",
+                "url": "https://www.theservicesunion.com.au/Search?ctl01_TemplateBody_WebPartManager1_gwpciSearchresults_ciSearchresults_lstSearchResults_Grid1ChangePage=5_50",
+                "published": "2026-11-23"
+              },
+              {
+                "name": "Australian Aviation · times, demands and company response",
+                "url": "https://australianaviation.com.au/2026/11/virgin-australia-airport-staff-to-strike-again-as-negotiations-stall/",
+                "published": "2026-11-25"
+              },
+              {
+                "name": "ABC News · Virgin airport stoppages underway",
+                "url": "https://www.abc.net.au/news/2026-11-26/virgin-australia-workers-industrial-action/107428072",
+                "published": "2026-11-26"
+              }
             ]
           }
-        ]
+        ],
+        "endDate": "2026-11-26"
       },
       {
         "id": "korea-rail-work-to-rule-20261120",
@@ -4780,77 +4786,103 @@
         "label": "Work-to-rule ended on schedule on 4 December; normal operation due from 5 December"
       },
       {
-        "id": "australia-virgin-guest-services-20261126",
+        "id": "uk-london-underground-20261126",
         "date": "2026-11-26",
-        "title": "Virgin Australia guest services: airport stoppages",
-        "company": "Virgin Australia · Australian Services Union",
-        "site": "Sydney, Melbourne, Brisbane and Adelaide airports",
-        "country": "Australia",
-        "region": "Australia / Oceania",
+        "endDate": "2026-11-27",
+        "title": "London Underground: network-wide strike action",
+        "company": "London Underground · TSSA",
+        "site": "London Underground network",
+        "country": "United Kingdom",
+        "region": "Europe",
         "category": "strike",
         "relevance": "logistics",
-        "scope": "airport check-in and gate services",
+        "scope": "metropolitan transport network",
         "state": "ended",
-        "status": "26 November stoppage windows have ended",
-        "label": "Ended · airport services",
-        "summary": "The union reported morning stoppages at Sydney, Brisbane and Melbourne. Additional afternoon windows were announced at these airports and Adelaide. All published windows ended on 26 November. A further cabin-crew ballot is a separate matter.",
-        "impact": "Short passenger ground-service stoppages. Freight disruption was unverified.",
+        "status": "26–27 November window ended",
+        "label": "26–27 November window ended",
+        "summary": "The first driver strike window ran from noon on 26 November to 11:59 on 27 November. TfL and National Rail list separate later windows. These affect metropolitan passenger travel.",
+        "impact": "Commuter services were affected during this window; no freight stoppage is identified.",
         "sources": [
           {
-            "name": "Australian Services Union · further Virgin guest-services action",
-            "url": "https://www.theservicesunion.com.au/Search?ctl01_TemplateBody_WebPartManager1_gwpciSearchresults_ciSearchresults_lstSearchResults_Grid1ChangePage=5_50",
-            "published": "2026-11-23"
+            "name": "Transport for London · strike schedule",
+            "url": "https://tfl.gov.uk/status-updates/strikes",
+            "published": "2026-11-17"
           },
           {
-            "name": "Australian Aviation · times, demands and company response",
-            "url": "https://australianaviation.com.au/2026/11/virgin-australia-airport-staff-to-strike-again-as-negotiations-stall/",
-            "published": "2026-11-25"
+            "name": "RMT · 26 November Tube strike to go ahead",
+            "url": "https://www.rmt.org.uk/news/tube-drivers-strike-to-go-ahead/",
+            "published": "2026-11-24"
           },
           {
-            "name": "ABC News · Australian Services Union and Virgin Australia",
-            "url": "https://www.abc.net.au/news/2026-11-26/virgin-australia-workers-industrial-action/107428072",
-            "published": "2026-11-26"
+            "name": "National Rail · London Underground industrial action",
+            "url": "https://www.nationalrail.co.uk/disruptions/london-underground-industrial-action-20261106/"
           }
         ],
         "lastChecked": "2026-12-08",
         "screening": {
           "decision": "closed",
-          "reason": "The published stoppage windows have passed. No continuing disruption to freight was verified.",
+          "reason": "26–27 November window ended",
           "exposureVerified": false
         },
         "evidenceHistory": [
           {
-            "checked": "2026-11-26",
-            "status": "Dated stoppages begin",
-            "summary": "Morning windows occurred at three airports; later windows remain scheduled for the same day.",
+            "checked": "2026-11-25",
+            "status": "Strike reconfirmed after ACAS talks",
+            "summary": "The union said the 26 November action will proceed; it remains announced until the noon start.",
             "sources": [
-              "https://www.abc.net.au/news/2026-11-26/virgin-australia-workers-industrial-action/107428072"
+              "https://www.rmt.org.uk/news/tube-drivers-strike-to-go-ahead/"
             ]
           },
           {
-            "lastChecked": "2026-11-26",
-            "state": "ongoing",
-            "summary": "ASU-represented check-in and gate staff carried out morning stoppages at Sydney, Melbourne and Brisbane on 26 November. Further stoppages are scheduled later in Adelaide, Brisbane, Sydney and Melbourne. The union warned of delays, while Virgin said contingencies should prevent operational impact.",
+            "checked": "2026-11-26",
+            "status": "Strike remains confirmed before noon start",
+            "summary": "No cancellation or settlement was found; the action remains announced until its noon start.",
             "sources": [
-              {
-                "name": "Australian Services Union · further Virgin guest-services action",
-                "url": "https://www.theservicesunion.com.au/Search?ctl01_TemplateBody_WebPartManager1_gwpciSearchresults_ciSearchresults_lstSearchResults_Grid1ChangePage=5_50",
-                "published": "2026-11-23"
-              },
-              {
-                "name": "Australian Aviation · times, demands and company response",
-                "url": "https://australianaviation.com.au/2026/11/virgin-australia-airport-staff-to-strike-again-as-negotiations-stall/",
-                "published": "2026-11-25"
-              },
-              {
-                "name": "ABC News · Virgin airport stoppages underway",
-                "url": "https://www.abc.net.au/news/2026-11-26/virgin-australia-workers-industrial-action/107428072",
-                "published": "2026-11-26"
-              }
+              "https://www.rmt.org.uk/news/tube-drivers-strike-to-go-ahead/"
+            ]
+          },
+          {
+            "checked": "2026-11-30",
+            "status": "26–27 November window ended",
+            "summary": "The first driver strike window ran from noon on 26 November to 11:59 on 27 November. TfL and National Rail list separate later windows. These affect metropolitan passenger travel.",
+            "sources": [
+              "https://tfl.gov.uk/status-updates/strikes",
+              "https://www.nationalrail.co.uk/disruptions/london-underground-industrial-action-20261106/"
             ]
           }
+        ]
+      },
+      {
+        "id": "2026-11-27-whs-plastics-dudley-strike",
+        "date": "2026-11-27",
+        "endDate": "2026-11-27",
+        "title": "WHS Plastics Dudley one-day pay strike ended",
+        "country": "United Kingdom",
+        "site": "Dudley, West Midlands",
+        "company": "WHS Plastics",
+        "scope": "named-site",
+        "category": "strike",
+        "state": "ended",
+        "summary": "Around 50 GMB members walked out at WHS Plastics in Dudley on 27 November in a one-day pay strike. The company supplies automotive components. A Volkswagen Group delivery effect and further action were not verified.",
+        "screening": {
+          "decision": "closed",
+          "reason": "The reported action covered one day. Reopen on confirmed renewed action or outstanding deliveries.",
+          "operationalImpactVerified": false,
+          "exposureVerified": false,
+          "buyerActionVerified": false
+        },
+        "sources": [
+          {
+            "name": "Express & Star, quoting GMB",
+            "url": "https://www.expressandstar.com/news/whs-plastics-aston-martin-jlr-strike-industrial-action-9378866",
+            "published": "2026-11-27"
+          }
         ],
-        "endDate": "2026-11-26"
+        "region": "Europe",
+        "lastChecked": "2026-12-08",
+        "relevance": "supplier",
+        "status": "Ended · one-day action",
+        "label": "Ended · one-day action"
       },
       {
         "id": "australia-artc-20261127",
@@ -4973,38 +5005,6 @@
             ]
           }
         ]
-      },
-      {
-        "id": "2026-11-27-whs-plastics-dudley-strike",
-        "date": "2026-11-27",
-        "endDate": "2026-11-27",
-        "title": "WHS Plastics Dudley one-day pay strike ended",
-        "country": "United Kingdom",
-        "site": "Dudley, West Midlands",
-        "company": "WHS Plastics",
-        "scope": "named-site",
-        "category": "strike",
-        "state": "ended",
-        "summary": "Around 50 GMB members walked out at WHS Plastics in Dudley on 27 November in a one-day pay strike. The company supplies automotive components. A Volkswagen Group delivery effect and further action were not verified.",
-        "screening": {
-          "decision": "closed",
-          "reason": "The reported action covered one day. Reopen on confirmed renewed action or outstanding deliveries.",
-          "operationalImpactVerified": false,
-          "exposureVerified": false,
-          "buyerActionVerified": false
-        },
-        "sources": [
-          {
-            "name": "Express & Star, quoting GMB",
-            "url": "https://www.expressandstar.com/news/whs-plastics-aston-martin-jlr-strike-industrial-action-9378866",
-            "published": "2026-11-27"
-          }
-        ],
-        "region": "Europe",
-        "lastChecked": "2026-12-08",
-        "relevance": "supplier",
-        "status": "Ended · one-day action",
-        "label": "Ended · one-day action"
       },
       {
         "id": "bolivia-national-transport-20261130",
@@ -5520,6 +5520,36 @@
         ]
       },
       {
+        "id": "australia-virgin-asu-fee-action-20261203",
+        "date": "2026-12-03",
+        "title": "Virgin Australia customer-service staff: fee-waiver action",
+        "company": "Virgin Australia customer-service employees · ASU",
+        "site": "Australian airports",
+        "country": "Australia",
+        "region": "Australia / Oceania",
+        "category": "milestone",
+        "relevance": "logistics",
+        "scope": "national aviation services",
+        "state": "milestone",
+        "status": "Fee-waiver protected action scheduled for 3 December; not a strike",
+        "label": "Protected action · no stoppage called",
+        "summary": "ASU-represented Virgin Australia customer-service staff planned to waive passenger fees on 3 December, including excess-baggage, overweight-luggage, seat-change and late-booking fees. This is protected industrial action but not a work stoppage, and it is separate from the FAAA cabin-crew strike call for 7 December.",
+        "impact": "Possible check-in and revenue-control effects; no flight, freight or VW shipment disruption is verified.",
+        "sources": [
+          {
+            "name": "ABC News · continuing ASU action at Virgin Australia",
+            "url": "https://www.abc.net.au/news/2026-12-02/virgin-flight-crew-reach-pay-deal-after-strike-threat/107452694",
+            "published": "2026-12-02"
+          }
+        ],
+        "lastChecked": "2026-12-08",
+        "screening": {
+          "decision": "internal",
+          "reason": "Dated non-stoppage industrial action is recorded as a milestone, not as a strike.",
+          "exposureVerified": false
+        }
+      },
+      {
         "id": "india-idbi-bank-solidarity-20261203",
         "date": "2026-12-03",
         "title": "India: IDBI Bank and solidarity strike",
@@ -5718,36 +5748,6 @@
             ]
           }
         ]
-      },
-      {
-        "id": "australia-virgin-asu-fee-action-20261203",
-        "date": "2026-12-03",
-        "title": "Virgin Australia customer-service staff: fee-waiver action",
-        "company": "Virgin Australia customer-service employees · ASU",
-        "site": "Australian airports",
-        "country": "Australia",
-        "region": "Australia / Oceania",
-        "category": "milestone",
-        "relevance": "logistics",
-        "scope": "national aviation services",
-        "state": "milestone",
-        "status": "Fee-waiver protected action scheduled for 3 December; not a strike",
-        "label": "Protected action · no stoppage called",
-        "summary": "ASU-represented Virgin Australia customer-service staff planned to waive passenger fees on 3 December, including excess-baggage, overweight-luggage, seat-change and late-booking fees. This is protected industrial action but not a work stoppage, and it is separate from the FAAA cabin-crew strike call for 7 December.",
-        "impact": "Possible check-in and revenue-control effects; no flight, freight or VW shipment disruption is verified.",
-        "sources": [
-          {
-            "name": "ABC News · continuing ASU action at Virgin Australia",
-            "url": "https://www.abc.net.au/news/2026-12-02/virgin-flight-crew-reach-pay-deal-after-strike-threat/107452694",
-            "published": "2026-12-02"
-          }
-        ],
-        "lastChecked": "2026-12-08",
-        "screening": {
-          "decision": "internal",
-          "reason": "Dated non-stoppage industrial action is recorded as a milestone, not as a strike.",
-          "exposureVerified": false
-        }
       },
       {
         "id": "australia-armaguard-20261204",
@@ -6033,6 +6033,107 @@
         "endDate": "2026-12-05"
       },
       {
+        "id": "australia-virgin-cabin-crew-20261207",
+        "date": "2026-12-07",
+        "title": "Virgin Australia cabin crew: twice-daily stoppages",
+        "company": "Virgin Australia cabin crew · FAAA",
+        "site": "All Virgin Australia ports",
+        "country": "Australia",
+        "region": "Australia / Oceania",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "national aviation",
+        "state": "cancelled",
+        "status": "FAAA withdrew the 5 December bans and 7 December stoppages",
+        "label": "FAAA withdrew the 5 December bans and 7 December stoppages",
+        "summary": "FAAA withdrew the cleaning and onboard-retail bans planned from 5 December and both one-hour national stoppages scheduled for 7 December. Virgin said none of those actions would proceed after late negotiations. The withdrawal is separate from the earlier TWU in-principle agreement; reporting indicates another FAAA cleaning ban may still be planned from 10 December, but that is not treated as a strike call without a full notice.",
+        "impact": "Potential passenger-flight delays or cancellations; freight exposure is not established.",
+        "sources": [
+          {
+            "name": "News.com.au · Virgin cabin-crew stoppage schedule",
+            "url": "https://www.news.com.au/travel/travel-updates/flight-updates/virgin-australia-cabin-crew-vote-to-strike-before-christmas-amid-bitter-pay-dispute/news-story/1889c27c61e9e4c12fcb7d7ab1b041eb",
+            "published": "2026-12-02"
+          },
+          {
+            "name": "TWU · Virgin cabin-crew protected-action ballot result",
+            "url": "https://www.twu.com.au/wp-content/uploads/2026/11/WA-VACC-PAB-Results.pdf",
+            "published": "2026-11-12"
+          },
+          {
+            "name": "ABC News · TWU agreement and continuing FAAA action",
+            "url": "https://www.abc.net.au/news/2026-12-02/virgin-flight-crew-reach-pay-deal-after-strike-threat/107452694",
+            "published": "2026-12-02"
+          },
+          {
+            "name": "ABC News · Virgin FAAA stoppages called off",
+            "url": "https://www.abc.net.au/news/2026-12-07/christmas-travel-disruption-looms-qantaslink-pilot-strike/107468886",
+            "published": "2026-12-07"
+          },
+          {
+            "name": "Australian Aviation · FAAA withdraws 5 and 7 December action",
+            "url": "https://australianaviation.com.au/2026/12/faaa-calls-off-virgin-strike-but-further-action-still-planned/",
+            "published": "2026-12-07"
+          }
+        ],
+        "lastChecked": "2026-12-08",
+        "screening": {
+          "decision": "internal",
+          "reason": "Dated national aviation strike call; ballot evidence is kept separate from the call.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-02",
+            "status": "FAAA one-hour morning and evening stoppages remain called for 7 December",
+            "summary": "FAAA-represented Virgin Australia cabin crew have called one-hour stoppages across all ports on 7 December, scheduled for 06:00–07:00 and 17:00–18:00 local time. The separate TWU cabin-crew group reached an in-principle pay and conditions agreement on 2 December and is not part of this FAAA strike call. FAAA work bans on onboard retail sales and between-port cabin cleaning are due to begin on 5 December. Exact flight impact remains unconfirmed.",
+            "sources": [
+              "https://www.abc.net.au/news/2026-12-02/virgin-flight-crew-reach-pay-deal-after-strike-threat/107452694"
+            ]
+          },
+          {
+            "checked": "2026-12-07",
+            "status": "FAAA withdrew the 5 December bans and 7 December stoppages",
+            "summary": "FAAA withdrew the cleaning and onboard-retail bans planned from 5 December and both one-hour national stoppages scheduled for 7 December. Virgin said none of those actions would proceed after late negotiations. The withdrawal is separate from the earlier TWU in-principle agreement; reporting indicates another FAAA cleaning ban may still be planned from 10 December, but that is not treated as a strike call without a full notice.",
+            "sources": [
+              "https://www.abc.net.au/news/2026-12-07/christmas-travel-disruption-looms-qantaslink-pilot-strike/107468886",
+              "https://australianaviation.com.au/2026/12/faaa-calls-off-virgin-strike-but-further-action-still-planned/"
+            ]
+          }
+        ],
+        "endDate": "2026-12-07"
+      },
+      {
+        "id": "canada-pal-airlines-pilots-settlement-20261207",
+        "date": "2026-12-07",
+        "endDate": "2026-12-07",
+        "title": "PAL Airlines pilots: tentative agreement averts strike",
+        "company": "PAL Airlines · ALPA",
+        "site": "Eastern Canada passenger, cargo and charter network",
+        "country": "Canada",
+        "region": "North America",
+        "category": "milestone",
+        "relevance": "logistics",
+        "scope": "airline",
+        "state": "ended",
+        "status": "Tentative agreement approved by pilot leaders; no strike notice served",
+        "label": "Settlement · ratification pending",
+        "summary": "PAL Airlines pilot leaders approved a tentative agreement for member ratification on 7 December. Although pilots had entered a legal strike position after an authorization vote, no 72-hour strike notice was served and no stoppage began. This record is a settlement milestone, not a strike event.",
+        "impact": "The immediate labour-disruption risk to PAL passenger, cargo and charter operations has been removed, subject to ratification.",
+        "sources": [
+          {
+            "name": "ALPA · PAL pilot leaders approve tentative agreement",
+            "url": "https://www.alpa.org/press-room/2026/12/pal-airlines-pilot-leaders-approve-tentative-agreement-for-member-ratification",
+            "published": "2026-12-07"
+          }
+        ],
+        "lastChecked": "2026-12-08",
+        "screening": {
+          "decision": "closed",
+          "reason": "Tentative agreement reached before any strike notice or stoppage.",
+          "exposureVerified": false
+        }
+      },
+      {
         "id": "italy-usb-haulage-20261207",
         "title": "Italy: 24-hour stoppage called for general-goods hauliers",
         "country": "Italy",
@@ -6139,107 +6240,6 @@
           "reason": "Confirmed fixed one-week national-sector warning strike; the published window elapsed without a verified extension.",
           "exposureVerified": false
         }
-      },
-      {
-        "id": "canada-pal-airlines-pilots-settlement-20261207",
-        "date": "2026-12-07",
-        "endDate": "2026-12-07",
-        "title": "PAL Airlines pilots: tentative agreement averts strike",
-        "company": "PAL Airlines · ALPA",
-        "site": "Eastern Canada passenger, cargo and charter network",
-        "country": "Canada",
-        "region": "North America",
-        "category": "milestone",
-        "relevance": "logistics",
-        "scope": "airline",
-        "state": "ended",
-        "status": "Tentative agreement approved by pilot leaders; no strike notice served",
-        "label": "Settlement · ratification pending",
-        "summary": "PAL Airlines pilot leaders approved a tentative agreement for member ratification on 7 December. Although pilots had entered a legal strike position after an authorization vote, no 72-hour strike notice was served and no stoppage began. This record is a settlement milestone, not a strike event.",
-        "impact": "The immediate labour-disruption risk to PAL passenger, cargo and charter operations has been removed, subject to ratification.",
-        "sources": [
-          {
-            "name": "ALPA · PAL pilot leaders approve tentative agreement",
-            "url": "https://www.alpa.org/press-room/2026/12/pal-airlines-pilot-leaders-approve-tentative-agreement-for-member-ratification",
-            "published": "2026-12-07"
-          }
-        ],
-        "lastChecked": "2026-12-08",
-        "screening": {
-          "decision": "closed",
-          "reason": "Tentative agreement reached before any strike notice or stoppage.",
-          "exposureVerified": false
-        }
-      },
-      {
-        "id": "australia-virgin-cabin-crew-20261207",
-        "date": "2026-12-07",
-        "title": "Virgin Australia cabin crew: twice-daily stoppages",
-        "company": "Virgin Australia cabin crew · FAAA",
-        "site": "All Virgin Australia ports",
-        "country": "Australia",
-        "region": "Australia / Oceania",
-        "category": "strike",
-        "relevance": "logistics",
-        "scope": "national aviation",
-        "state": "cancelled",
-        "status": "FAAA withdrew the 5 December bans and 7 December stoppages",
-        "label": "FAAA withdrew the 5 December bans and 7 December stoppages",
-        "summary": "FAAA withdrew the cleaning and onboard-retail bans planned from 5 December and both one-hour national stoppages scheduled for 7 December. Virgin said none of those actions would proceed after late negotiations. The withdrawal is separate from the earlier TWU in-principle agreement; reporting indicates another FAAA cleaning ban may still be planned from 10 December, but that is not treated as a strike call without a full notice.",
-        "impact": "Potential passenger-flight delays or cancellations; freight exposure is not established.",
-        "sources": [
-          {
-            "name": "News.com.au · Virgin cabin-crew stoppage schedule",
-            "url": "https://www.news.com.au/travel/travel-updates/flight-updates/virgin-australia-cabin-crew-vote-to-strike-before-christmas-amid-bitter-pay-dispute/news-story/1889c27c61e9e4c12fcb7d7ab1b041eb",
-            "published": "2026-12-02"
-          },
-          {
-            "name": "TWU · Virgin cabin-crew protected-action ballot result",
-            "url": "https://www.twu.com.au/wp-content/uploads/2026/11/WA-VACC-PAB-Results.pdf",
-            "published": "2026-11-12"
-          },
-          {
-            "name": "ABC News · TWU agreement and continuing FAAA action",
-            "url": "https://www.abc.net.au/news/2026-12-02/virgin-flight-crew-reach-pay-deal-after-strike-threat/107452694",
-            "published": "2026-12-02"
-          },
-          {
-            "name": "ABC News · Virgin FAAA stoppages called off",
-            "url": "https://www.abc.net.au/news/2026-12-07/christmas-travel-disruption-looms-qantaslink-pilot-strike/107468886",
-            "published": "2026-12-07"
-          },
-          {
-            "name": "Australian Aviation · FAAA withdraws 5 and 7 December action",
-            "url": "https://australianaviation.com.au/2026/12/faaa-calls-off-virgin-strike-but-further-action-still-planned/",
-            "published": "2026-12-07"
-          }
-        ],
-        "lastChecked": "2026-12-08",
-        "screening": {
-          "decision": "internal",
-          "reason": "Dated national aviation strike call; ballot evidence is kept separate from the call.",
-          "exposureVerified": false
-        },
-        "evidenceHistory": [
-          {
-            "checked": "2026-12-02",
-            "status": "FAAA one-hour morning and evening stoppages remain called for 7 December",
-            "summary": "FAAA-represented Virgin Australia cabin crew have called one-hour stoppages across all ports on 7 December, scheduled for 06:00–07:00 and 17:00–18:00 local time. The separate TWU cabin-crew group reached an in-principle pay and conditions agreement on 2 December and is not part of this FAAA strike call. FAAA work bans on onboard retail sales and between-port cabin cleaning are due to begin on 5 December. Exact flight impact remains unconfirmed.",
-            "sources": [
-              "https://www.abc.net.au/news/2026-12-02/virgin-flight-crew-reach-pay-deal-after-strike-threat/107452694"
-            ]
-          },
-          {
-            "checked": "2026-12-07",
-            "status": "FAAA withdrew the 5 December bans and 7 December stoppages",
-            "summary": "FAAA withdrew the cleaning and onboard-retail bans planned from 5 December and both one-hour national stoppages scheduled for 7 December. Virgin said none of those actions would proceed after late negotiations. The withdrawal is separate from the earlier TWU in-principle agreement; reporting indicates another FAAA cleaning ban may still be planned from 10 December, but that is not treated as a strike call without a full notice.",
-            "sources": [
-              "https://www.abc.net.au/news/2026-12-07/christmas-travel-disruption-looms-qantaslink-pilot-strike/107468886",
-              "https://australianaviation.com.au/2026/12/faaa-calls-off-virgin-strike-but-further-action-still-planned/"
-            ]
-          }
-        ],
-        "endDate": "2026-12-07"
       },
       {
         "id": "france-marseille-tug-extension-20261208",
@@ -6659,58 +6659,6 @@
         ]
       },
       {
-        "id": "iceland-icelandair-charter-pilots-20261211",
-        "date": "2026-12-11",
-        "endDate": "2026-12-11",
-        "title": "Iceland: Icelandair charter pilots’ strike",
-        "company": "Icelandair · Icelandic Airline Pilots’ Association (FÍA)",
-        "site": "Icelandair third-party charter operations",
-        "country": "Iceland",
-        "region": "Europe",
-        "category": "strike",
-        "relevance": "logistics",
-        "scope": "airline charter operations",
-        "state": "ended",
-        "status": "Same-day charter strike ended after collective agreement",
-        "label": "Ended · settlement signed",
-        "summary": "Icelandair charter pilots began a strike at midnight on 11 December. After about 15 hours, Icelandair and FÍA signed a collective agreement running through 31 December 2028 and the union called off the action.",
-        "impact": "The action affected charter flying only; Icelandair’s scheduled passenger and cargo services were not affected. The dispute is settled.",
-        "sources": [
-          {
-            "name": "Icelandair · exchange announcement of agreement and strike cancellation",
-            "url": "https://view.news.eu.nasdaq.com/view?id=b7977527d0962b4162556c5c0c8d0cf33&lang=en&src=listed",
-            "published": "2026-12-11"
-          },
-          {
-            "name": "RÚV · charter strike began; scheduled passenger and cargo services unaffected",
-            "url": "https://www.ruv.is/english/2026-12-11-charter-pilot-strike-underway-despite-overnight-talks-495665",
-            "published": "2026-12-11"
-          },
-          {
-            "name": "RÚV · Icelandair and FÍA reach agreement",
-            "url": "https://www.ruv.is/english/2026-12-11-icelandair-reaches-agreement-with-pilots-495715",
-            "published": "2026-12-11"
-          }
-        ],
-        "lastChecked": "2026-12-16",
-        "screening": {
-          "decision": "closed",
-          "reason": "Confirmed same-day charter-only strike ended after a signed collective agreement; scheduled passenger and cargo services were unaffected.",
-          "exposureVerified": false
-        },
-        "evidenceHistory": [
-          {
-            "checked": "2026-12-16",
-            "status": "Same-day charter strike ended after agreement",
-            "summary": "The charter pilots’ strike began at midnight on 11 December and was called off later that day when Icelandair and FÍA signed an agreement through the end of 2028.",
-            "sources": [
-              "https://view.news.eu.nasdaq.com/view?id=b7977527d0962b4162556c5c0c8d0cf33&lang=en&src=listed",
-              "https://www.ruv.is/english/2026-12-11-icelandair-reaches-agreement-with-pilots-495715"
-            ]
-          }
-        ]
-      },
-      {
         "id": "australia-qantaslink-pilot-bans-20261211",
         "title": "QantasLink A220 pilots: protected work bans",
         "company": "National Jet Systems / QantasLink · TWU · AIPA · AFAP",
@@ -6771,6 +6719,58 @@
             "summary": "The protected action remains limited to work bans; no walkout or confirmed customer disruption has been announced.",
             "sources": [
               "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iceland-icelandair-charter-pilots-20261211",
+        "date": "2026-12-11",
+        "endDate": "2026-12-11",
+        "title": "Iceland: Icelandair charter pilots’ strike",
+        "company": "Icelandair · Icelandic Airline Pilots’ Association (FÍA)",
+        "site": "Icelandair third-party charter operations",
+        "country": "Iceland",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "airline charter operations",
+        "state": "ended",
+        "status": "Same-day charter strike ended after collective agreement",
+        "label": "Ended · settlement signed",
+        "summary": "Icelandair charter pilots began a strike at midnight on 11 December. After about 15 hours, Icelandair and FÍA signed a collective agreement running through 31 December 2028 and the union called off the action.",
+        "impact": "The action affected charter flying only; Icelandair’s scheduled passenger and cargo services were not affected. The dispute is settled.",
+        "sources": [
+          {
+            "name": "Icelandair · exchange announcement of agreement and strike cancellation",
+            "url": "https://view.news.eu.nasdaq.com/view?id=b7977527d0962b4162556c5c0c8d0cf33&lang=en&src=listed",
+            "published": "2026-12-11"
+          },
+          {
+            "name": "RÚV · charter strike began; scheduled passenger and cargo services unaffected",
+            "url": "https://www.ruv.is/english/2026-12-11-charter-pilot-strike-underway-despite-overnight-talks-495665",
+            "published": "2026-12-11"
+          },
+          {
+            "name": "RÚV · Icelandair and FÍA reach agreement",
+            "url": "https://www.ruv.is/english/2026-12-11-icelandair-reaches-agreement-with-pilots-495715",
+            "published": "2026-12-11"
+          }
+        ],
+        "lastChecked": "2026-12-16",
+        "screening": {
+          "decision": "closed",
+          "reason": "Confirmed same-day charter-only strike ended after a signed collective agreement; scheduled passenger and cargo services were unaffected.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-16",
+            "status": "Same-day charter strike ended after agreement",
+            "summary": "The charter pilots’ strike began at midnight on 11 December and was called off later that day when Icelandair and FÍA signed an agreement through the end of 2028.",
+            "sources": [
+              "https://view.news.eu.nasdaq.com/view?id=b7977527d0962b4162556c5c0c8d0cf33&lang=en&src=listed",
+              "https://www.ruv.is/english/2026-12-11-icelandair-reaches-agreement-with-pilots-495715"
             ]
           }
         ]
@@ -6869,6 +6869,75 @@
         ]
       },
       {
+        "id": "italy-rome-airports-services-20261214",
+        "date": "2026-12-14",
+        "endDate": "2026-12-14",
+        "title": "Rome airports: ground-handling and security strikes",
+        "company": "Aviation Services · ADR Security · FAST-Confsal",
+        "site": "Rome Fiumicino and Ciampino airports",
+        "country": "Italy",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "airport services",
+        "state": "ended",
+        "status": "14 December ground-handling and security strike windows elapsed",
+        "label": "Ended · scheduled airport actions elapsed",
+        "summary": "The 14 December Aviation Services ground-handling stoppage at Rome Fiumicino and Ciampino and the ADR Security action reached their scheduled end. No continuing action or verified cancellation programme was found in the 15 December evening review.",
+        "impact": "Potential check-in, baggage, boarding and security delays at Fiumicino and Ciampino. Flight cancellations are not automatic, protected flight windows apply, and no Volkswagen freight impact is confirmed.",
+        "sources": [
+          {
+            "name": "Italian Ministry of Infrastructure and Transport · official strike register",
+            "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
+            "published": "2026-10-08"
+          },
+          {
+            "name": "Fiumicino.it · Rome airport strike register summary",
+            "url": "https://www.fiumicino.it/scioperi"
+          },
+          {
+            "name": "Scioperi Italia · official-derived live register for 14 December Rome airport actions",
+            "url": "https://scioperiitalia.it/",
+            "published": "2026-12-14"
+          }
+        ],
+        "lastChecked": "2026-12-15",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed dated airport-services actions at Rome’s two main airports; scope is site-specific despite national register classification.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-11",
+            "status": "Two Rome airport-service strike notices remain listed",
+            "summary": "The official register lists a 24-hour Aviation Services action and a 10:00–18:00 ADR Security action at Fiumicino and Ciampino on 14 December.",
+            "sources": [
+              "https://scioperi.mit.gov.it/mit2/public/scioperi",
+              "https://www.fiumicino.it/scioperi"
+            ]
+          },
+          {
+            "checked": "2026-12-14",
+            "status": "Strike calls active on scheduled date",
+            "summary": "The register continues to list both Rome airport actions; participation and actual flight impact remain unverified.",
+            "sources": [
+              "https://scioperiitalia.it/"
+            ]
+          },
+          {
+            "checked": "2026-12-15",
+            "status": "14 December ground-handling and security strike windows elapsed",
+            "summary": "The 14 December Aviation Services ground-handling stoppage at Rome Fiumicino and Ciampino and the ADR Security action reached their scheduled end. No continuing action or verified cancellation programme was found in the 15 December evening review.",
+            "sources": [
+              "https://scioperi.mit.gov.it/mit2/public/scioperi",
+              "https://www.fiumicino.it/scioperi",
+              "https://scioperiitalia.it/"
+            ]
+          }
+        ]
+      },
+      {
         "id": "liberia-national-transport-20261214",
         "title": "Liberia: nationwide commercial-transport shutdown",
         "company": "National Collaborating Transport Unions of Liberia",
@@ -6953,75 +7022,6 @@
             "summary": "FNV and CNV reached a tentative regional public-transport agreement with employers on 1 December. All five remaining December strike days were cancelled while members are consulted on the agreement.",
             "sources": [
               "https://9292.nl/en/news/staking-streekvervoer-december-public-transport-strike/"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "italy-rome-airports-services-20261214",
-        "date": "2026-12-14",
-        "endDate": "2026-12-14",
-        "title": "Rome airports: ground-handling and security strikes",
-        "company": "Aviation Services · ADR Security · FAST-Confsal",
-        "site": "Rome Fiumicino and Ciampino airports",
-        "country": "Italy",
-        "region": "Europe",
-        "category": "strike",
-        "relevance": "logistics",
-        "scope": "airport services",
-        "state": "ended",
-        "status": "14 December ground-handling and security strike windows elapsed",
-        "label": "Ended · scheduled airport actions elapsed",
-        "summary": "The 14 December Aviation Services ground-handling stoppage at Rome Fiumicino and Ciampino and the ADR Security action reached their scheduled end. No continuing action or verified cancellation programme was found in the 15 December evening review.",
-        "impact": "Potential check-in, baggage, boarding and security delays at Fiumicino and Ciampino. Flight cancellations are not automatic, protected flight windows apply, and no Volkswagen freight impact is confirmed.",
-        "sources": [
-          {
-            "name": "Italian Ministry of Infrastructure and Transport · official strike register",
-            "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
-            "published": "2026-10-08"
-          },
-          {
-            "name": "Fiumicino.it · Rome airport strike register summary",
-            "url": "https://www.fiumicino.it/scioperi"
-          },
-          {
-            "name": "Scioperi Italia · official-derived live register for 14 December Rome airport actions",
-            "url": "https://scioperiitalia.it/",
-            "published": "2026-12-14"
-          }
-        ],
-        "lastChecked": "2026-12-15",
-        "screening": {
-          "decision": "internal",
-          "reason": "Confirmed dated airport-services actions at Rome’s two main airports; scope is site-specific despite national register classification.",
-          "exposureVerified": false
-        },
-        "evidenceHistory": [
-          {
-            "checked": "2026-12-11",
-            "status": "Two Rome airport-service strike notices remain listed",
-            "summary": "The official register lists a 24-hour Aviation Services action and a 10:00–18:00 ADR Security action at Fiumicino and Ciampino on 14 December.",
-            "sources": [
-              "https://scioperi.mit.gov.it/mit2/public/scioperi",
-              "https://www.fiumicino.it/scioperi"
-            ]
-          },
-          {
-            "checked": "2026-12-14",
-            "status": "Strike calls active on scheduled date",
-            "summary": "The register continues to list both Rome airport actions; participation and actual flight impact remain unverified.",
-            "sources": [
-              "https://scioperiitalia.it/"
-            ]
-          },
-          {
-            "checked": "2026-12-15",
-            "status": "14 December ground-handling and security strike windows elapsed",
-            "summary": "The 14 December Aviation Services ground-handling stoppage at Rome Fiumicino and Ciampino and the ADR Security action reached their scheduled end. No continuing action or verified cancellation programme was found in the 15 December evening review.",
-            "sources": [
-              "https://scioperi.mit.gov.it/mit2/public/scioperi",
-              "https://www.fiumicino.it/scioperi",
-              "https://scioperiitalia.it/"
             ]
           }
         ]
@@ -7114,41 +7114,6 @@
         }
       },
       {
-        "id": "italy-bologna-enav-cancelled-20261215",
-        "date": "2026-12-15",
-        "endDate": "2026-12-15",
-        "title": "Bologna airport: ENAV air-traffic-control strike called off",
-        "company": "ENAV Bologna · UILT-UIL",
-        "site": "Bologna Guglielmo Marconi Airport",
-        "country": "Italy",
-        "region": "Europe",
-        "category": "strike",
-        "relevance": "logistics",
-        "scope": "airport air traffic control",
-        "state": "cancelled",
-        "status": "24-hour ENAV Bologna strike withdrawn before 15 December",
-        "label": "Cancelled · airport ATC action did not proceed",
-        "summary": "The 24-hour ENAV air-traffic-control strike scheduled at Bologna airport for 15 December was listed as revoked, suspended or postponed in Italy’s official transport-strike calendar. It did not proceed as a confirmed 24-hour stoppage.",
-        "impact": "The planned ATC disruption at Bologna airport was averted; separate airport-cleaning action remains listed for 16 December.",
-        "sources": [
-          {
-            "name": "Italian Transport Ministry · official strike database",
-            "url": "https://scioperi.mit.gov.it/mit2/public/scioperi/ricerca"
-          },
-          {
-            "name": "Sciopero Oggi · MIT-based 15 December cancellation status",
-            "url": "https://scioperooggi.it/sciopero-15-dicembre-2026",
-            "published": "2026-12-15"
-          }
-        ],
-        "lastChecked": "2026-12-15",
-        "screening": {
-          "decision": "closed",
-          "reason": "Dated airport strike was withdrawn before it began; retained as cancellation history.",
-          "exposureVerified": false
-        }
-      },
-      {
         "id": "france-social-security-20261215",
         "date": "2026-12-15",
         "endDate": "2026-12-15",
@@ -7194,6 +7159,41 @@
             ]
           }
         ]
+      },
+      {
+        "id": "italy-bologna-enav-cancelled-20261215",
+        "date": "2026-12-15",
+        "endDate": "2026-12-15",
+        "title": "Bologna airport: ENAV air-traffic-control strike called off",
+        "company": "ENAV Bologna · UILT-UIL",
+        "site": "Bologna Guglielmo Marconi Airport",
+        "country": "Italy",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "airport air traffic control",
+        "state": "cancelled",
+        "status": "24-hour ENAV Bologna strike withdrawn before 15 December",
+        "label": "Cancelled · airport ATC action did not proceed",
+        "summary": "The 24-hour ENAV air-traffic-control strike scheduled at Bologna airport for 15 December was listed as revoked, suspended or postponed in Italy’s official transport-strike calendar. It did not proceed as a confirmed 24-hour stoppage.",
+        "impact": "The planned ATC disruption at Bologna airport was averted; separate airport-cleaning action remains listed for 16 December.",
+        "sources": [
+          {
+            "name": "Italian Transport Ministry · official strike database",
+            "url": "https://scioperi.mit.gov.it/mit2/public/scioperi/ricerca"
+          },
+          {
+            "name": "Sciopero Oggi · MIT-based 15 December cancellation status",
+            "url": "https://scioperooggi.it/sciopero-15-dicembre-2026",
+            "published": "2026-12-15"
+          }
+        ],
+        "lastChecked": "2026-12-15",
+        "screening": {
+          "decision": "closed",
+          "reason": "Dated airport strike was withdrawn before it began; retained as cancellation history.",
+          "exposureVerified": false
+        }
       },
       {
         "id": "italy-national-taxi-cancelled-20261215",
@@ -7438,52 +7438,6 @@
         ]
       },
       {
-        "id": "italy-italo-national-rail-20261216",
-        "title": "Italy: nationwide Italo rail strikes",
-        "company": "Italo NTV · UILT-UIL · FILT-CGIL · FIT-CISL · UGL Ferrovieri · FAST-Confsal",
-        "site": "Italo high-speed rail network",
-        "country": "Italy",
-        "region": "Europe",
-        "category": "strike",
-        "relevance": "logistics",
-        "scope": "national rail sector",
-        "state": "ongoing",
-        "date": "2026-12-16",
-        "endDate": "2026-12-17",
-        "status": "Overlapping nationwide Italo strike windows active on 16 December",
-        "label": "Ongoing · national rail action",
-        "summary": "Overlapping nationwide Italo strike calls are active on 16 December: a 23-hour onboard-crew action from 03:00 on 16 December to 02:00 on 17 December and separate all-staff calls from 09:01 to 16:59. Guaranteed trains apply; delays and cancellations are expected.",
-        "impact": "Potential cancellations and timetable disruption on Italo’s national high-speed network. Guaranteed-train details were not yet published at the check.",
-        "sources": [
-          {
-            "name": "FILT-CGIL · Italo strike declaration",
-            "url": "https://www.filtcgil.it/images/Italo_Dichiarazione_Sciopero.pdf",
-            "published": "2026-11-22"
-          },
-          {
-            "name": "FILT-CGIL · Italo strike notice",
-            "url": "https://www.filtcgil.it/notizie/2771-16-12-sciopero-italo.html"
-          }
-        ],
-        "lastChecked": "2026-12-16",
-        "screening": {
-          "decision": "internal",
-          "reason": "Dated nationwide rail-sector strike calls within the planning window.",
-          "exposureVerified": false
-        },
-        "evidenceHistory": [
-          {
-            "checked": "2026-12-16",
-            "status": "Overlapping nationwide Italo strike windows active on 16 December",
-            "summary": "Overlapping nationwide Italo strike calls are active on 16 December: a 23-hour onboard-crew action from 03:00 on 16 December to 02:00 on 17 December and separate all-staff calls from 09:01 to 16:59. Guaranteed trains apply; delays and cancellations are expected.",
-            "sources": [
-              "https://www.filtcgil.it/images/Italo_Dichiarazione_Sciopero.pdf",
-              "https://www.filtcgil.it/notizie/2771-16-12-sciopero-italo.html"
-            ]
-          }
-        ]
-      },
-      {
         "id": "france-rtm-marseille-cancelled-20261216",
         "date": "2026-12-16",
         "endDate": "2026-12-17",
@@ -7520,58 +7474,56 @@
         }
       },
       {
-        "id": "france-air-france-transavia-crews-20261217",
-        "title": "Air France and Transavia: Christmas-period crew strike call",
-        "company": "Air France · Transavia France · SNPL · SPAF · UNAC · UNSA PNC/SNPNC-FO",
-        "site": "Air France and Transavia France networks",
-        "country": "France",
+        "id": "italy-italo-national-rail-20261216",
+        "title": "Italy: nationwide Italo rail strikes",
+        "company": "Italo NTV · UILT-UIL · FILT-CGIL · FIT-CISL · UGL Ferrovieri · FAST-Confsal",
+        "site": "Italo high-speed rail network",
+        "country": "Italy",
         "region": "Europe",
         "category": "strike",
         "relevance": "logistics",
-        "scope": "airline sector",
-        "state": "cancelled",
-        "date": "2026-12-17",
-        "endDate": "2026-12-26",
-        "status": "17–26 December pilot and cabin-crew strike notices withdrawn",
-        "label": "Cancelled · Christmas-period crew notices lifted",
-        "summary": "The SPAF and SNPL pilot unions withdrew their 17–26 December strike notice for Air France and Transavia after a budget amendment preserved the prior tax treatment of end-of-career payments. SNPNC-FO and its cabin-crew partners also withdrew their national notice. The separate Aéroports de Paris staff strike call for 17–20 December remains in place.",
-        "impact": "The Air France and Transavia crew action recorded here is no longer expected to proceed. This does not cancel the separate ADP airport-staff notices at Paris-CDG and Orly.",
+        "scope": "national rail sector",
+        "state": "ended",
+        "date": "2026-12-16",
+        "endDate": "2026-12-17",
+        "status": "Nationwide Italo strike windows ended on schedule by 02:00 on 17 December",
+        "label": "Ended · national rail action",
+        "summary": "The overlapping nationwide Italo strike windows concluded on schedule: the all-staff calls ended on 16 December and the 23-hour onboard-crew action ended at 02:00 on 17 December. The calendar preserves the completed action; no extension or additional Italo stoppage was verified.",
+        "impact": "The scheduled strike windows have ended. Residual timetable recovery may occur, but no continuing industrial action from these calls is recorded.",
         "sources": [
           {
-            "name": "SPAF · Air France and Transavia pilot strike call",
-            "url": "https://syndicatspaf.com/wp-content/uploads/2026/12/Preavis-de-greve-du-SPAF-%E2%80%93-Defendons-nos-indemnites-de-fin-de-carriere-Mobilisation-du-17-au-26-decembre-2026_compressed.pdf",
-            "published": "2026-12-08"
+            "name": "FILT-CGIL · Italo strike declaration",
+            "url": "https://www.filtcgil.it/images/Italo_Dichiarazione_Sciopero.pdf",
+            "published": "2026-11-22"
           },
           {
-            "name": "UNSA PNC · Air France cabin-crew strike notice",
-            "url": "https://www.unsa-pnc.com/fiscalisation-des-ics-appel-a-la-greve-du-17-au-26-decembre",
-            "published": "2026-12-08"
-          },
-          {
-            "name": "SPAF · 17–26 December pilot notice withdrawn",
-            "url": "https://syndicatspaf.com/wp-content/uploads/2026/12/IFC-levee-du-preavis_compressed.pdf",
-            "published": "2026-12-12"
-          },
-          {
-            "name": "SNPNC-FO · national cabin-crew notice withdrawn",
-            "url": "https://snpnc.org/communique-de-presse/indemnites-de-depart-le-snpnc-fo-leve-son-preavis-de-greve/",
-            "published": "2026-12-12"
+            "name": "FILT-CGIL · Italo strike notice",
+            "url": "https://www.filtcgil.it/notizie/2771-16-12-sciopero-italo.html"
           }
         ],
-        "lastChecked": "2026-12-15",
+        "lastChecked": "2026-12-17",
         "screening": {
           "decision": "internal",
-          "reason": "Dated airline-sector strike call by multiple pilot and cabin-crew unions; participation and flight impact remain unconfirmed.",
+          "reason": "Dated nationwide rail-sector strike calls within the planning window.",
           "exposureVerified": false
         },
         "evidenceHistory": [
           {
-            "checked": "2026-12-15",
-            "status": "17–26 December pilot and cabin-crew strike notices withdrawn",
-            "summary": "Pilot and cabin-crew unions withdrew their 17–26 December notices after the budget text preserved the relevant tax treatment. The separate ADP airport-staff action remains announced.",
+            "checked": "2026-12-16",
+            "status": "Overlapping nationwide Italo strike windows active on 16 December",
+            "summary": "Overlapping nationwide Italo strike calls are active on 16 December: a 23-hour onboard-crew action from 03:00 on 16 December to 02:00 on 17 December and separate all-staff calls from 09:01 to 16:59. Guaranteed trains apply; delays and cancellations are expected.",
             "sources": [
-              "https://syndicatspaf.com/wp-content/uploads/2026/12/IFC-levee-du-preavis_compressed.pdf",
-              "https://snpnc.org/communique-de-presse/indemnites-de-depart-le-snpnc-fo-leve-son-preavis-de-greve/"
+              "https://www.filtcgil.it/images/Italo_Dichiarazione_Sciopero.pdf",
+              "https://www.filtcgil.it/notizie/2771-16-12-sciopero-italo.html"
+            ]
+          },
+          {
+            "checked": "2026-12-17",
+            "status": "Nationwide Italo strike windows ended on schedule by 02:00 on 17 December",
+            "summary": "The overlapping nationwide Italo strike windows concluded on schedule: the all-staff calls ended on 16 December and the 23-hour onboard-crew action ended at 02:00 on 17 December. The calendar preserves the completed action; no extension or additional Italo stoppage was verified.",
+            "sources": [
+              "https://www.filtcgil.it/images/Italo_Dichiarazione_Sciopero.pdf",
+              "https://www.filtcgil.it/notizie/2771-16-12-sciopero-italo.html"
             ]
           }
         ]
@@ -7654,6 +7606,206 @@
         ]
       },
       {
+        "id": "canada-porter-pilots-20261217",
+        "date": "2026-12-17",
+        "endDate": "2026-12-17",
+        "title": "Porter Airlines pilots: formal 72-hour strike notice",
+        "country": "Canada",
+        "company": "Porter Airlines · Air Line Pilots Association",
+        "site": "Canada-wide airline network",
+        "category": "strike",
+        "relevance": "logistics",
+        "region": "North America",
+        "status": "Tentative first agreement reached; flights operating as scheduled",
+        "label": "Cancelled · tentative agreement",
+        "summary": "Porter Airlines and ALPA reached a tentative first collective agreement on 16 December after the union's 72-hour strike notice. The pilot council voted to send the agreement to members for ratification. Porter says no flights were cancelled and all future flights will operate as scheduled. The strike notice was not separately described as withdrawn, but no stoppage is proceeding while members review the deal.",
+        "impact": "The threatened 17 December walkout and associated holiday-network disruption are averted. Ratification remains pending, so the wider bargaining record is preserved.",
+        "sources": [
+          {
+            "name": "Reuters · Porter and pilots reach tentative agreement",
+            "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/canadas-porter-airlines-reaches-tentative-deal-with-pilots-after-strike-notice-2026-12-17/",
+            "published": "2026-12-17"
+          },
+          {
+            "name": "Reuters · Porter pilots issue 72-hour strike notice",
+            "url": "https://www.reuters.com/business/world-at-work/canadas-porter-airlines-pilots-issue-72-hour-strike-notice-contract-talks-2026-12-15/",
+            "published": "2026-12-15"
+          },
+          {
+            "name": "Global News · Porter strike notice countdown",
+            "url": "https://globalnews.ca/news/12192705/porter-pilots-strike-notice/",
+            "published": "2026-12-14"
+          },
+          {
+            "name": "ALPA · Porter strike mandate background",
+            "url": "https://www.alpa.org/press-room/2026/12/porter-pilots-vote-to-authorize-strike",
+            "published": "2026-12-04"
+          }
+        ],
+        "state": "cancelled",
+        "lastChecked": "2026-12-17",
+        "scope": "airline",
+        "screening": {
+          "decision": "monitor",
+          "reason": "A formal 72-hour notice creates a dated possible stoppage; settlement could still avert action.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-17",
+            "status": "Tentative first agreement reached; flights operating as scheduled",
+            "summary": "Porter Airlines and ALPA reached a tentative first collective agreement on 16 December after the union's 72-hour strike notice. The pilot council voted to send the agreement to members for ratification. Porter says no flights were cancelled and all future flights will operate as scheduled. The strike notice was not separately described as withdrawn, but no stoppage is proceeding while members review the deal.",
+            "sources": [
+              "https://www.reuters.com/sustainability/sustainable-finance-reporting/canadas-porter-airlines-reaches-tentative-deal-with-pilots-after-strike-notice-2026-12-17/"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "france-adp-airports-20261217",
+        "title": "Paris airports: ADP staff strike call",
+        "company": "Aéroports de Paris staff · CGT · FO",
+        "site": "Paris Charles de Gaulle and Orly airports",
+        "country": "France",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "airports",
+        "state": "cancelled",
+        "date": "2026-12-17",
+        "endDate": "2026-12-20",
+        "status": "17–20 December ADP strike notice lifted after signed agreement",
+        "label": "Cancelled · agreement reached",
+        "summary": "CGT and FO lifted their Aéroports de Paris strike notice on 16 December after signing an agreement with management. The planned action at Paris-Charles de Gaulle and Orly from 17–20 December will not proceed. The agreement includes a January transport-cost payment, a staffing review in early 2027 and a review mechanism for employees who lose security clearance.",
+        "impact": "The threatened holiday-period disruption at Charles de Gaulle and Orly is averted; no strike-related airport or flight disruption is expected from this call.",
+        "sources": [
+          {
+            "name": "TF1 Info / AFP · ADP strike notice lifted after agreement",
+            "url": "https://www.tf1info.fr/transports/le-preavis-de-greve-a-roissy-et-orly-leve-pour-le-debut-des-vacances-de-noel-2483107.html",
+            "published": "2026-12-16"
+          },
+          {
+            "name": "Le Parisien · CGT and FO ADP strike notices",
+            "url": "https://www.leparisien.fr/economie/transport-aerien-deux-syndicats-daeroports-de-paris-appellent-a-la-greve-le-premier-week-end-des-vacances-de-noel-28-11-2026-5TRCVJBJZ5C5VL3FBINGYLU5SI.php",
+            "published": "2026-11-28"
+          }
+        ],
+        "lastChecked": "2026-12-17",
+        "screening": {
+          "decision": "internal",
+          "reason": "Dated airport-operations strike call; no blanket closure inferred.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-17",
+            "status": "17–20 December ADP strike notice lifted after signed agreement",
+            "summary": "CGT and FO lifted their Aéroports de Paris strike notice on 16 December after signing an agreement with management. The planned action at Paris-Charles de Gaulle and Orly from 17–20 December will not proceed. The agreement includes a January transport-cost payment, a staffing review in early 2027 and a review mechanism for employees who lose security clearance.",
+            "sources": [
+              "https://www.tf1info.fr/transports/le-preavis-de-greve-a-roissy-et-orly-leve-pour-le-debut-des-vacances-de-noel-2483107.html"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "france-air-france-transavia-crews-20261217",
+        "title": "Air France and Transavia: Christmas-period crew strike call",
+        "company": "Air France · Transavia France · SNPL · SPAF · UNAC · UNSA PNC/SNPNC-FO",
+        "site": "Air France and Transavia France networks",
+        "country": "France",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "airline sector",
+        "state": "cancelled",
+        "date": "2026-12-17",
+        "endDate": "2026-12-26",
+        "status": "17–26 December pilot and cabin-crew strike notices withdrawn",
+        "label": "Cancelled · Christmas-period crew notices lifted",
+        "summary": "The SPAF and SNPL pilot unions withdrew their 17–26 December strike notice for Air France and Transavia after a budget amendment preserved the prior tax treatment of end-of-career payments. SNPNC-FO and its cabin-crew partners also withdrew their national notice. The separate Aéroports de Paris staff strike call for 17–20 December remains in place.",
+        "impact": "The Air France and Transavia crew action recorded here is no longer expected to proceed. This does not cancel the separate ADP airport-staff notices at Paris-CDG and Orly.",
+        "sources": [
+          {
+            "name": "SPAF · Air France and Transavia pilot strike call",
+            "url": "https://syndicatspaf.com/wp-content/uploads/2026/12/Preavis-de-greve-du-SPAF-%E2%80%93-Defendons-nos-indemnites-de-fin-de-carriere-Mobilisation-du-17-au-26-decembre-2026_compressed.pdf",
+            "published": "2026-12-08"
+          },
+          {
+            "name": "UNSA PNC · Air France cabin-crew strike notice",
+            "url": "https://www.unsa-pnc.com/fiscalisation-des-ics-appel-a-la-greve-du-17-au-26-decembre",
+            "published": "2026-12-08"
+          },
+          {
+            "name": "SPAF · 17–26 December pilot notice withdrawn",
+            "url": "https://syndicatspaf.com/wp-content/uploads/2026/12/IFC-levee-du-preavis_compressed.pdf",
+            "published": "2026-12-12"
+          },
+          {
+            "name": "SNPNC-FO · national cabin-crew notice withdrawn",
+            "url": "https://snpnc.org/communique-de-presse/indemnites-de-depart-le-snpnc-fo-leve-son-preavis-de-greve/",
+            "published": "2026-12-12"
+          }
+        ],
+        "lastChecked": "2026-12-15",
+        "screening": {
+          "decision": "internal",
+          "reason": "Dated airline-sector strike call by multiple pilot and cabin-crew unions; participation and flight impact remain unconfirmed.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-15",
+            "status": "17–26 December pilot and cabin-crew strike notices withdrawn",
+            "summary": "Pilot and cabin-crew unions withdrew their 17–26 December notices after the budget text preserved the relevant tax treatment. The separate ADP airport-staff action remains announced.",
+            "sources": [
+              "https://syndicatspaf.com/wp-content/uploads/2026/12/IFC-levee-du-preavis_compressed.pdf",
+              "https://snpnc.org/communique-de-presse/indemnites-de-depart-le-snpnc-fo-leve-son-preavis-de-greve/"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "portugal-cp-drivers-20261217",
+        "date": "2026-12-17",
+        "endDate": "2027-01-01",
+        "title": "Portugal: CP train drivers’ national strike programme",
+        "company": "CP – Comboios de Portugal · SMAQ",
+        "site": "National CP rail network",
+        "country": "Portugal",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "national rail sector",
+        "state": "announced",
+        "status": "National partial and full strike periods called from 17 December to 1 January",
+        "label": "Announced · national rail-sector action",
+        "summary": "SMAQ has called a programme of partial and full strike action at national rail operator CP from 17 December through 1 January. It includes action affecting specific services on 17 December, a full stoppage on 18 December with minimum urban services, partial Lisbon urban action from 19–23 December, and a full stoppage from 20:00 on 31 December to 06:00 on 1 January.",
+        "impact": "National passenger-rail disruption is expected across multiple periods. The 18 December minimum-service ruling provides roughly 25% of normal urban services in Lisbon and Porto; no Volkswagen-specific freight impact is established.",
+        "sources": [
+          {
+            "name": "Portugal Economic and Social Council · CP strike minimum-services case",
+            "url": "https://ces.pt/decisoes/proc-n-o-arb-41-2026-greve-na-cp-comboios-de-portugal-e-p-e-smaq/",
+            "published": "2026-12-14"
+          },
+          {
+            "name": "RTP · CP drivers’ strike periods and minimum services",
+            "url": "https://www.rtp.pt/noticias/economia/greve-de-maquinistas-da-cp-decretados-servicos-minimos-para-urbanos-de-lisboa-e-porto_n1785552",
+            "published": "2026-12-15"
+          },
+          {
+            "name": "CP · service disruption notice",
+            "url": "https://www.cp.pt/info/en/search?delta=4&modifiedFrom=2026-12-15&modifiedTo=2026-12-16&q=horarios+comboios&sort=modified-",
+            "published": "2026-12-15"
+          }
+        ],
+        "lastChecked": "2026-12-16",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed dated national rail-sector strike programme with official minimum-service ruling.",
+          "exposureVerified": false
+        }
+      },
+      {
         "id": "uk-london-underground-20261217",
         "title": "London Underground: RMT Tube-driver strike window",
         "country": "United Kingdom",
@@ -7705,120 +7857,6 @@
         ]
       },
       {
-        "id": "france-adp-airports-20261217",
-        "title": "Paris airports: ADP staff strike call",
-        "company": "Aéroports de Paris staff · CGT · FO",
-        "site": "Paris Charles de Gaulle and Orly airports",
-        "country": "France",
-        "region": "Europe",
-        "category": "strike",
-        "relevance": "logistics",
-        "scope": "airports",
-        "state": "announced",
-        "date": "2026-12-17",
-        "endDate": "2026-12-20",
-        "status": "17–20 December ADP staff notices remain in place",
-        "label": "Announced · Paris airport operations",
-        "summary": "CGT and FO at Aéroports de Paris retain strike notices covering Paris-Charles de Gaulle and Orly from 05:00 on 17 December through midnight on 20 December. The call covers airport-operator employees; no airport-wide closure, airline cancellation programme or withdrawal was verified on 16 December.",
-        "impact": "Potential passenger, airport-service and air-freight delays during the first holiday weekend; exact participation and flight effects remain unknown.",
-        "sources": [
-          {
-            "name": "Le Parisien · CGT and FO ADP strike notices",
-            "url": "https://www.leparisien.fr/economie/transport-aerien-deux-syndicats-daeroports-de-paris-appellent-a-la-greve-le-premier-week-end-des-vacances-de-noel-28-11-2026-5TRCVJBJZ5C5VL3FBINGYLU5SI.php",
-            "published": "2026-11-28"
-          }
-        ],
-        "lastChecked": "2026-12-16",
-        "screening": {
-          "decision": "internal",
-          "reason": "Dated airport-operations strike call; no blanket closure inferred.",
-          "exposureVerified": false
-        }
-      },
-      {
-        "id": "canada-porter-pilots-20261217",
-        "date": "2026-12-17",
-        "endDate": null,
-        "title": "Porter Airlines pilots: formal 72-hour strike notice",
-        "country": "Canada",
-        "company": "Porter Airlines · Air Line Pilots Association",
-        "site": "Canada-wide airline network",
-        "category": "strike",
-        "relevance": "logistics",
-        "region": "North America",
-        "status": "Formal strike notice served; talks continue",
-        "label": "Announced",
-        "summary": "ALPA served Porter Airlines with a formal 72-hour strike notice at 19:00 ET on 14 December. The roughly 920 pilots may begin a strike from about 19:00 ET on 17 December if no agreement is reached. Negotiations remain active, and Porter says it does not currently expect disruption; the notice is a confirmed strike call, not proof that a stoppage will occur.",
-        "impact": "Potential cancellations and disruption across Porter’s Canadian, US, Mexican, Caribbean and Costa Rican passenger network from Thursday evening; no Volkswagen-specific freight or production exposure is verified.",
-        "sources": [
-          {
-            "name": "Reuters · Porter pilots issue 72-hour strike notice",
-            "url": "https://www.reuters.com/business/world-at-work/canadas-porter-airlines-pilots-issue-72-hour-strike-notice-contract-talks-2026-12-15/",
-            "published": "2026-12-15"
-          },
-          {
-            "name": "Global News · Porter strike notice countdown",
-            "url": "https://globalnews.ca/news/12192705/porter-pilots-strike-notice/",
-            "published": "2026-12-14"
-          },
-          {
-            "name": "ALPA · Porter strike mandate background",
-            "url": "https://www.alpa.org/press-room/2026/12/porter-pilots-vote-to-authorize-strike",
-            "published": "2026-12-04"
-          }
-        ],
-        "state": "announced",
-        "lastChecked": "2026-12-15",
-        "scope": "airline",
-        "screening": {
-          "decision": "monitor",
-          "reason": "A formal 72-hour notice creates a dated possible stoppage; settlement could still avert action.",
-          "exposureVerified": false
-        },
-        "evidenceHistory": []
-      },
-      {
-        "id": "portugal-cp-drivers-20261217",
-        "date": "2026-12-17",
-        "endDate": "2027-01-01",
-        "title": "Portugal: CP train drivers’ national strike programme",
-        "company": "CP – Comboios de Portugal · SMAQ",
-        "site": "National CP rail network",
-        "country": "Portugal",
-        "region": "Europe",
-        "category": "strike",
-        "relevance": "logistics",
-        "scope": "national rail sector",
-        "state": "announced",
-        "status": "National partial and full strike periods called from 17 December to 1 January",
-        "label": "Announced · national rail-sector action",
-        "summary": "SMAQ has called a programme of partial and full strike action at national rail operator CP from 17 December through 1 January. It includes action affecting specific services on 17 December, a full stoppage on 18 December with minimum urban services, partial Lisbon urban action from 19–23 December, and a full stoppage from 20:00 on 31 December to 06:00 on 1 January.",
-        "impact": "National passenger-rail disruption is expected across multiple periods. The 18 December minimum-service ruling provides roughly 25% of normal urban services in Lisbon and Porto; no Volkswagen-specific freight impact is established.",
-        "sources": [
-          {
-            "name": "Portugal Economic and Social Council · CP strike minimum-services case",
-            "url": "https://ces.pt/decisoes/proc-n-o-arb-41-2026-greve-na-cp-comboios-de-portugal-e-p-e-smaq/",
-            "published": "2026-12-14"
-          },
-          {
-            "name": "RTP · CP drivers’ strike periods and minimum services",
-            "url": "https://www.rtp.pt/noticias/economia/greve-de-maquinistas-da-cp-decretados-servicos-minimos-para-urbanos-de-lisboa-e-porto_n1785552",
-            "published": "2026-12-15"
-          },
-          {
-            "name": "CP · service disruption notice",
-            "url": "https://www.cp.pt/info/en/search?delta=4&modifiedFrom=2026-12-15&modifiedTo=2026-12-16&q=horarios+comboios&sort=modified-",
-            "published": "2026-12-15"
-          }
-        ],
-        "lastChecked": "2026-12-16",
-        "screening": {
-          "decision": "internal",
-          "reason": "Confirmed dated national rail-sector strike programme with official minimum-service ruling.",
-          "exposureVerified": false
-        }
-      },
-      {
         "id": "uk-pcs-civil-service-20261217",
         "title": "UK: national civil-service strike",
         "company": "UK government employers · PCS",
@@ -7828,14 +7866,19 @@
         "category": "strike",
         "relevance": "nationwide",
         "scope": "national-sector",
-        "state": "announced",
+        "state": "ongoing",
         "date": "2026-12-17",
         "endDate": "2026-12-17",
-        "status": "More than 100,000 civil servants reconfirmed for national one-day strike on 17 December",
-        "label": "Announced · national civil service",
-        "summary": "PCS has called more than 100,000 members across 86 UK government employer areas to strike on 17 December. The strike will be followed from 18 December by action short of strike, including an overtime ban and working strictly to contracted hours, in departments with a mandate. Scottish Government workers are outside this dispute.",
-        "impact": "Potential disruption to UK government services. No direct Volkswagen production impact is established; operational effects will depend on participation in individual departments.",
+        "status": "More than 100,000 PCS members begin national one-day strike",
+        "label": "Ongoing · national civil service",
+        "summary": "More than 100,000 PCS members with legal mandates across UK government employer areas are taking national strike action on 17 December over pay, jobs, pensions, terms and industrial relations. The strike is followed from 18 December by continuous action short of strike, including an overtime ban and working contracted hours, in mandated areas.",
+        "impact": "Disruption is possible across UK government services. No direct Volkswagen production effect is established; operational effects depend on participation in individual departments.",
         "sources": [
+          {
+            "name": "PCS · 2026 national campaign and 17 December action",
+            "url": "https://www.pcs.org.uk/campaigns/national-campaign-2026",
+            "published": "2026-12-16"
+          },
           {
             "name": "PCS · national strike announcement",
             "url": "https://www.pcs.org.uk/news-events/news/national-day-strike-action-announced-nec",
@@ -7852,7 +7895,7 @@
             "published": "2026-12-15"
           }
         ],
-        "lastChecked": "2026-12-16",
+        "lastChecked": "2026-12-17",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed nationwide public-sector strike call, distinct from ballot and later action short of strike.",
@@ -7865,6 +7908,15 @@
             "summary": "PCS reconfirmed that more than 100,000 members with legal mandates will strike on 17 December; action short of strike follows from 18 December.",
             "sources": [
               "https://www.pcs.org.uk/news-events/news/pcs-national-strike-17-december"
+            ]
+          },
+          {
+            "checked": "2026-12-17",
+            "status": "More than 100,000 PCS members begin national one-day strike",
+            "summary": "More than 100,000 PCS members with legal mandates across UK government employer areas are taking national strike action on 17 December over pay, jobs, pensions, terms and industrial relations. The strike is followed from 18 December by continuous action short of strike, including an overtime ban and working contracted hours, in mandated areas.",
+            "sources": [
+              "https://www.pcs.org.uk/news-events/news/pcs-national-strike-17-december",
+              "https://www.pcs.org.uk/campaigns/national-campaign-2026"
             ]
           }
         ]
@@ -8163,6 +8215,53 @@
           "exposureVerified": false
         },
         "evidenceHistory": []
+      },
+      {
+        "id": "ireland-aer-lingus-strike-programme-20261223",
+        "title": "Aer Lingus: Christmas-period strike programme",
+        "company": "Aer Lingus · Fórsa",
+        "site": "Aer Lingus network and offices",
+        "country": "Ireland",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "airline",
+        "state": "announced",
+        "date": "2026-12-23",
+        "endDate": "2026-12-26",
+        "status": "12-hour stoppage on 23 December; 14-hour stoppage on 26 December; work-to-rule from 23 December",
+        "label": "Announced · airline strike programme",
+        "summary": "Fórsa has served notice for Aer Lingus cabin crew and office-based members to stop work from 05:00–17:00 on 23 December and from 05:00–19:00 on 26 December. A work-to-rule, including an overtime ban, begins on 23 December. The ballot returned 97.9% support on an 85.2% turnout. Talks could still avert the action, but these are confirmed strike calls rather than ballot-only risk.",
+        "impact": "Major Christmas-period passenger disruption is possible across the Aer Lingus network. The airline has not yet published a final cancellation programme; no Volkswagen-specific freight exposure is verified.",
+        "sources": [
+          {
+            "name": "Fórsa · Aer Lingus members back action and 23 December notice",
+            "url": "https://www.forsa.ie/aer-lingus-cabin-crew-and-office-staff-back-industrial-action/",
+            "published": "2026-12-16"
+          },
+          {
+            "name": "RTÉ · Aer Lingus adds 26 December stoppage",
+            "url": "https://www.rte.ie/news/ireland/2026/1217/1603189-aer-lingus-strike/",
+            "published": "2026-12-17"
+          }
+        ],
+        "lastChecked": "2026-12-17",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed dated airline stoppages and work-to-rule during peak holiday travel.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-17",
+            "status": "Dated strike programme confirmed",
+            "summary": "Fórsa served notice for stoppages on 23 and 26 December plus a work-to-rule from 23 December.",
+            "sources": [
+              "https://www.forsa.ie/aer-lingus-cabin-crew-and-office-staff-back-industrial-action/",
+              "https://www.rte.ie/news/ireland/2026/1217/1603189-aer-lingus-strike/"
+            ]
+          }
+        ]
       },
       {
         "id": "kenya-kcaa-strike-notice-deadline-20261215",
@@ -9334,12 +9433,22 @@
         "relevance": "logistics",
         "scope": "airline",
         "category": "risk",
-        "state": "risk",
-        "title": "Aer Lingus: Fórsa industrial-action ballot",
-        "status": "Ballot closes 15 December; no action called",
-        "summary": "Fórsa is balloting just over 2,000 Aer Lingus cabin-crew and office-based members over threatened compulsory redundancies. Voting closes at noon on 15 December and the union disputes committee will then decide whether to serve notice. No action has been called; 22 December is only the earliest possible date if a positive ballot is followed by notice.",
-        "lastChecked": "2026-12-14",
+        "state": "ended",
+        "title": "Aer Lingus: ballot converted to dated Christmas strike action",
+        "status": "Ballot converted to dated strike programme",
+        "summary": "Fórsa members backed action by 97.9%. The disputes committee then served notice for a 12-hour stoppage on 23 December, a work-to-rule from that date and a second 14-hour stoppage on 26 December. The confirmed action is now recorded separately as a calendar event.",
+        "lastChecked": "2026-12-17",
         "sources": [
+          {
+            "name": "RTÉ · Aer Lingus adds 26 December stoppage",
+            "url": "https://www.rte.ie/news/ireland/2026/1217/1603189-aer-lingus-strike/",
+            "published": "2026-12-17"
+          },
+          {
+            "name": "Fórsa · Aer Lingus members back action and 23 December notice",
+            "url": "https://www.forsa.ie/aer-lingus-cabin-crew-and-office-staff-back-industrial-action/",
+            "published": "2026-12-16"
+          },
           {
             "name": "Fórsa · official Aer Lingus ballot notice",
             "url": "https://www.forsa.ie/aer-lingus-ballot-opens-over-compulsory-redundancy-threat/",
@@ -9377,6 +9486,15 @@
             "summary": "The ballot remains open until noon on 15 December. No notice or dated industrial action has been issued.",
             "sources": [
               "https://www.forsa.ie/ballot-aer-lingus-members/"
+            ]
+          },
+          {
+            "checked": "2026-12-17",
+            "status": "Ballot converted to dated strike programme",
+            "summary": "Fórsa members backed action by 97.9%. The disputes committee then served notice for a 12-hour stoppage on 23 December, a work-to-rule from that date and a second 14-hour stoppage on 26 December. The confirmed action is now recorded separately as a calendar event.",
+            "sources": [
+              "https://www.forsa.ie/aer-lingus-cabin-crew-and-office-staff-back-industrial-action/",
+              "https://www.rte.ie/news/ireland/2026/1217/1603189-aer-lingus-strike/"
             ]
           }
         ]
@@ -9416,9 +9534,34 @@
     "coverage": [
       {
         "region": "Europe",
-        "checkedAt": "2026-12-16",
-        "note": "Evening review: Bosch Vendôme remains on strike; management’s return proposal and preliminary plan affecting up to about 70 jobs are now recorded without treating talks as a settlement. Added the active Transilien L/J/RER A action, the withdrawn Marseille RTM call and the 16 December PCS reconfirmation. ADP’s 17–20 December notices remain in place; no new VW strike call was found.",
+        "checkedAt": "2026-12-17",
+        "note": "Morning review: ADP’s 17–20 December Paris-airport strike notice was lifted after an agreement; Aer Lingus now has confirmed stoppages on 23 and 26 December plus a work-to-rule; the Italo action ended on schedule; and the PCS national civil-service strike is proceeding. France’s national confederations were rechecked. No new VW or automotive-supplier strike call or Bosch settlement was verified.",
         "sources": [
+          {
+            "name": "RTÉ · Aer Lingus adds 26 December strike",
+            "url": "https://www.rte.ie/news/ireland/2026/1217/1603189-aer-lingus-strike/",
+            "published": "2026-12-17"
+          },
+          {
+            "name": "Fórsa · Aer Lingus 23 December strike notice",
+            "url": "https://www.forsa.ie/aer-lingus-cabin-crew-and-office-staff-back-industrial-action/",
+            "published": "2026-12-16"
+          },
+          {
+            "name": "TF1 Info / AFP · ADP notice lifted",
+            "url": "https://www.tf1info.fr/transports/le-preavis-de-greve-a-roissy-et-orly-leve-pour-le-debut-des-vacances-de-noel-2483107.html",
+            "published": "2026-12-16"
+          },
+          {
+            "name": "PCS · national strike proceeding on 17 December",
+            "url": "https://www.pcs.org.uk/news-events/news/pcs-national-strike-17-december",
+            "published": "2026-12-15"
+          },
+          {
+            "name": "RMT · December and January Tube strikes suspended",
+            "url": "https://www.rmt.org.uk/news/tube-strikes-suspended/",
+            "published": "2026-12-15"
+          },
           {
             "name": "CGT social bodies · 15 December strike confirmation",
             "url": "https://orgasociaux.cgt.fr/mediatheque/appel-de-la-commission-executive-fnpos-cgt-des-8-9-decembre-2026-greve-et-manifestation-le-15-decembre/",
@@ -9449,11 +9592,6 @@
             "published": "2026-12-15"
           },
           {
-            "name": "RMT · December and January Tube strikes suspended",
-            "url": "https://www.rmt.org.uk/news/tube-strikes-suspended/",
-            "published": "2026-12-15"
-          },
-          {
             "name": "Portugal CES · CP strike minimum-services ruling",
             "url": "https://ces.pt/decisoes/proc-n-o-arb-41-2026-greve-na-cp-comboios-de-portugal-e-p-e-smaq/",
             "published": "2026-12-14"
@@ -9472,34 +9610,24 @@
             "name": "FNV · Dutch public-transport agreement approved",
             "url": "https://www.fnv.nl/nieuwsbericht/sectornieuws/vervoer/2026/03/liveblog-onderhandelingen-cao-ov-2026",
             "published": "2026-12-11"
-          },
-          {
-            "name": "Sweet FM · Bosch return proposal and preliminary job plan",
-            "url": "https://www.sweetfm.fr/a-vendome-bosch-maintient-le-cap-de-la-vente-avec-70-postes-dans-le-viseur",
-            "published": "2026-12-16"
-          },
-          {
-            "name": "PCS · 17 December national civil-service strike confirmed",
-            "url": "https://www.pcs.org.uk/news-events/news/pcs-national-strike-17-december",
-            "published": "2026-12-15"
-          },
-          {
-            "name": "Transilien · L/J/RER A strike notice",
-            "url": "https://malignel.transilien.com/2026/12/11/informez-vous-avant-de-voyager/",
-            "published": "2026-12-11"
-          },
-          {
-            "name": "Marsactu · RTM strike call withdrawn",
-            "url": "https://marsactu.fr/bref/pas-de-greve-a-la-rtm-les-16-et-17-decembre-prochains/",
-            "published": "2026-12-09"
           }
         ]
       },
       {
         "region": "North America",
-        "checkedAt": "2026-12-16",
-        "note": "Evening review: Teck HVC bargaining narrowed several workplace issues, but pensions and other major terms remain unresolved and the strike continues. Porter’s formal notice remains active for a possible 19:00 ET walkout on 17 December; no tentative agreement or cancellation was found in the available afternoon reporting.",
+        "checkedAt": "2026-12-17",
+        "note": "Morning review: Porter Airlines and its pilots reached a tentative first agreement, averting the 17 December walkout with flights operating normally. Teck Highland Valley Copper remains on strike; recent bargaining progress has not produced a verified settlement. No new automotive, VW-linked, national or major freight action was found.",
         "sources": [
+          {
+            "name": "Reuters · Porter tentative agreement averts strike",
+            "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/canadas-porter-airlines-reaches-tentative-deal-with-pilots-after-strike-notice-2026-12-17/",
+            "published": "2026-12-17"
+          },
+          {
+            "name": "CFJC Today · HVC progress but unresolved pensions and wages",
+            "url": "https://cfjctoday.com/2026/12/16/striking-hvc-workers-teck-make-progress-on-safety-but-not-pensions-wages/",
+            "published": "2026-12-16"
+          },
           {
             "name": "Public Service Alliance of Canada · scheduled strike votes",
             "url": "https://psacunion.ca/2026-strike-vote-tb"
@@ -9563,24 +9691,19 @@
             "name": "CBC · Porter talks report progress while notice remains active",
             "url": "https://www.cbc.ca/news/business/porter-airlines-strike-9.7462351",
             "published": "2026-12-15"
-          },
-          {
-            "name": "Global News · Porter productive talks while notice remains",
-            "url": "https://globalnews.ca/news/12194661/porter-pilots-strike-update-dec-16/",
-            "published": "2026-12-16"
-          },
-          {
-            "name": "Castanet · HVC progress on safety; pensions unresolved",
-            "url": "https://www.castanetkamloops.net/news/Kamloops/641196/Striking-Highland-Valley-Copper-workers-see-progress-on-safety-but-not-pensions",
-            "published": "2026-12-15"
           }
         ]
       },
       {
         "region": "South America",
-        "checkedAt": "2026-12-16",
-        "note": "Evening review: Argentina’s 21 December ATE 24-hour national public-sector strike and CGT four-hour workplace stoppage remain confirmed; the banking union has joined the CGT action. The separate airport plan remains due to resume on 17 December. No cancellation or settlement was verified.",
+        "checkedAt": "2026-12-17",
+        "note": "Morning review: Argentina’s ATE-ANAC airport plan remains scheduled from 17 December after its 48-hour postponement; no fresh confirmation of the first stoppages or cancellation was found at the check. The separate 21 December ATE national strike and CGT four-hour stoppage remain announced. No new VW/supplier action was verified.",
         "sources": [
+          {
+            "name": "Bloomberg Línea · ATE airport action moved to 17 December",
+            "url": "https://www.bloomberglinea.com/latinoamerica/argentina/paro-de-ate-en-24-aeropuertos-argentinos-pasa-al-17-de-diciembre-cuales-son-y-que-vuelos-afecta/",
+            "published": "2026-12-15"
+          },
           {
             "name": "ATE · national airport action plan",
             "url": "https://ate.org.ar/author/pamartino/",
@@ -9650,18 +9773,13 @@
             "name": "TN · ATE postpones airport action to 17 December",
             "url": "https://tn.com.ar/economia/2026/12/15/paro-en-los-aeropuertos-ate-postergo-las-medidas-de-fuerza-por-48-horas-tras-una-intimacion-del-gobierno/",
             "published": "2026-12-15"
-          },
-          {
-            "name": "ATE · formal 21 December national strike notice",
-            "url": "https://ate.org.ar/wp-content/uploads/2026/12/20261221-Paro-Nacional-1.pdf",
-            "published": "2026-12-14"
           }
         ]
       },
       {
         "region": "Asia",
-        "checkedAt": "2026-12-16",
-        "note": "Evening review found no new confirmed nationwide, transport, automotive, VW-linked or supplier strike call beyond the saved records. KORAIL’s 10 December action remains suspended under a tentative agreement; member ratification is still pending.",
+        "checkedAt": "2026-12-17",
+        "note": "Morning review found no new confirmed nationwide, transport, automotive, VW-linked or supplier strike call beyond the saved records. KORAIL’s December action remains suspended under a tentative agreement, and Assam’s 22–23 December commercial-transport shutdown remains announced.",
         "sources": [
           {
             "name": "Aju Press · 2 December KORAIL delay update",
@@ -9742,9 +9860,14 @@
       },
       {
         "region": "Africa",
-        "checkedAt": "2026-12-16",
-        "note": "Evening review: KAWU issued the threatened formal seven-day notice after its KCAA deadline passed, upgrading the Kenya aviation item from risk to a confirmed strike call from 23 December. No other new major national, transport, automotive or supplier action was verified.",
+        "checkedAt": "2026-12-17",
+        "note": "Morning review: Kenya’s KAWU strike notice for KCAA members from 23 December remains active; no cancellation or settlement was verified. No other new major national, transport, automotive or supplier strike call was found.",
         "sources": [
+          {
+            "name": "The Star Kenya · KAWU strike notice for 23 December",
+            "url": "https://www.the-star.co.ke/news/2026-12-16-kenya-airport-workers-issue-fresh-strike-notice",
+            "published": "2026-12-16"
+          },
           {
             "name": "Vanguard · joint labour bulletin and possible national action",
             "url": "https://www.vanguardngr.com/2026/12/n70000-transport-intervention-nlc-gives-fg-friday-deadline-over-workers-entitlements/amp/",
@@ -9814,19 +9937,19 @@
             "name": "The Guardian Nigeria · NAMDA nationwide warning strike",
             "url": "https://guardian.ng/news/lecturers-commence-warning-strike-over-unpaid-allowances-salary-disputes/",
             "published": "2026-12-09"
-          },
-          {
-            "name": "The Star Kenya · KAWU formal strike notice for 23 December",
-            "url": "https://www.the-star.co.ke/news/2026-12-16-kenya-airport-workers-issue-fresh-strike-notice",
-            "published": "2026-12-16"
           }
         ]
       },
       {
         "region": "Australia / Oceania",
-        "checkedAt": "2026-12-16",
-        "note": "Evening review: Centurion’s scheduled 23-hour freight stoppage reached its announced end on 16 December. The bargaining dispute remains unresolved, but no additional dated stoppage or new VW-linked action was verified.",
+        "checkedAt": "2026-12-17",
+        "note": "Morning review found no new dated national, transport, automotive, VW-linked or supplier action after Centurion’s completed 16 December stoppage. The underlying Centurion bargaining dispute remains unresolved, but no additional stoppage date was verified.",
         "sources": [
+          {
+            "name": "Big Rigs · Centurion 23-hour strike ran on 16 December",
+            "url": "https://bigrigs.com.au/2026/12/16/centurion-truckies-told-to-park-up-in-23-hour-strike/",
+            "published": "2026-12-16"
+          },
           {
             "name": "ABC News · Australian Services Union and Virgin Australia",
             "url": "https://www.abc.net.au/news/2026-11-26/virgin-australia-workers-industrial-action/107428072",
@@ -9859,11 +9982,6 @@
           },
           {
             "name": "ABC News · Virgin FAAA stoppages called off",
-            "url": "https://www.abc.net.au/news/2026-12-07/christmas-travel-disruption-looms-qantaslink-pilot-strike/107468886",
-            "published": "2026-12-07"
-          },
-          {
-            "name": "ABC News · QantasLink pilot unions threaten undated protected action",
             "url": "https://www.abc.net.au/news/2026-12-07/christmas-travel-disruption-looms-qantaslink-pilot-strike/107468886",
             "published": "2026-12-07"
           },
@@ -9905,9 +10023,9 @@
         ]
       }
     ],
-    "coverageNote": "Six-region evening review on 16 December: upgraded Kenya aviation from an undated risk to a formal 23 December strike call; recorded progress without settlement at Teck Highland Valley Copper; expanded the Bosch Vendôme return proposal while keeping the strike ongoing; closed Centurion’s scheduled stoppage; and added one active and one withdrawn French transport action.",
-    "refreshStatus": "Full six-region evening review refreshed on 2026-12-16; three events added, three active records updated, one watchlist risk promoted to a dated strike call, and one completed stoppage closed.",
-    "dailyTime": "19:00 Europe/Prague",
+    "coverageNote": "Six-region morning review on 17 December: the ADP strike notice for Paris airports was lifted after an agreement; Porter Airlines and its pilots reached a tentative agreement with flights operating normally; Aer Lingus now has confirmed 12-hour and 14-hour Christmas stoppages plus a work-to-rule; the Italo action ended on schedule; and the UK civil-service strike is proceeding. No new Volkswagen Group or automotive-supplier strike call or settlement was verified.",
+    "refreshStatus": "Full six-region morning review refreshed on 2026-12-17; two announced transport strikes were closed after settlement or scheduled expiry, one national-sector strike was moved to ongoing, and the Aer Lingus ballot risk was converted to a confirmed two-day strike programme.",
+    "dailyTime": "07:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
