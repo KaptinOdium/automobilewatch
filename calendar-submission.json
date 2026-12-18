@@ -10162,8 +10162,13 @@
       {
         "region": "Europe",
         "checkedAt": "2026-12-18",
-        "note": "Midday review: Fórsa withdrew the 23 and 26 December Aer Lingus stoppages and work-to-rule after a WRC framework removed the immediate compulsory-redundancy notices. Added the distinct cancelled easyJet Christmas notice and new 30 December–3 January easyJet call, First York strikes on 18/24 December and Sussex-wide buses on 19 December; extended Transilien line L through 21 December. Italy road freight and France health-sector calls remain current. No new confirmed VW or Bosch strike call or settlement was verified.",
+        "note": "Evening review: Fórsa withdrew the 23 and 26 December Aer Lingus stoppages and work-to-rule after a WRC framework removed the immediate compulsory-redundancy notices. Added the distinct cancelled easyJet Christmas notice and new 30 December–3 January easyJet call, First York strikes on 18/24 December and Sussex-wide buses on 19 December; extended Transilien line L through 21 December. Italy road freight and France health-sector calls remain current. No new confirmed VW or Bosch strike call or settlement was verified.",
         "sources": [
+          {
+            "name": "ITV News · Aer Lingus Christmas action withdrawn",
+            "url": "https://www.itv.com/news/utv/2026-12-18/aer-lingus-staff-call-off-strike-action-over-christmas",
+            "published": "2026-12-18"
+          },
           {
             "name": "The Irish Sun · Aer Lingus action withdrawn after WRC talks",
             "url": "https://www.thesun.ie/news/18076078/aer-lingus-christmas-strikes-postponed-wrc-talks/",
@@ -10233,18 +10238,13 @@
             "name": "UGT · Christmas action cancelled and January call agreed",
             "url": "https://www.fesmcugt.org/sectores/carreteras-urbanos-y-logistica/noticias/actualidad/ugt-resto-sindicatos-acuerdan-convocar-huelga-indefinida-transporte-carretera",
             "published": "2026-12-16"
-          },
-          {
-            "name": "Fórsa · Aer Lingus 23 December strike notice",
-            "url": "https://www.forsa.ie/aer-lingus-cabin-crew-and-office-staff-back-industrial-action/",
-            "published": "2026-12-16"
           }
         ]
       },
       {
         "region": "North America",
         "checkedAt": "2026-12-18",
-        "note": "Morning review found Highland Valley Copper still on strike while the union awaits Teck’s response to its monetary package. Porter’s tentative pilot agreement continues to avert the walkout. No new VW-linked, automotive, national or major freight strike call was verified.",
+        "note": "Evening review: Highland Valley Copper remains on strike; no settlement or comprehensive Teck response was publicly confirmed after the union’s monetary package. Porter’s tentative pilot agreement continues to avert its walkout. No new VW-linked, automotive, national or major freight strike call was verified.",
         "sources": [
           {
             "name": "Castanet · HVC awaits Teck response to monetary package",
@@ -10651,9 +10651,9 @@
         ]
       }
     ],
-    "coverageNote": "Six-region midday review on 18 December: retained the full morning review and added the Aer Lingus settlement/withdrawal, a distinct easyJet New Year strike, current UK bus action and the Transilien extension. No new confirmed VW or supplier strike call was found; ballots, bargaining and work bans remain separated from dated strike calls.",
-    "refreshStatus": "Full six-region midday review refreshed on 2026-12-18; Aer Lingus Christmas action withdrawn, five transport records added and one rail action extended.",
-    "dailyTime": "13:00 Europe/Prague",
+    "coverageNote": "Six-region evening review on 18 December retained the full morning and midday changes. Aer Lingus Christmas action remains withdrawn; the easyJet New Year call, UK bus action, Italy road-freight action and Transilien extension remain current. No new confirmed VW or supplier strike call, major general strike or settlement was found.",
+    "refreshStatus": "Full six-region evening review refreshed on 2026-12-18; no newer material change beyond the staged midday records.",
+    "dailyTime": "19:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -12905,6 +12905,13 @@
       {
         "name": "StrikeWatch · Transilien line L extended to Monday",
         "url": "https://strikewatchlive.com/paris-airports-strike-called-off-line-l-monday/",
+        "published": "2026-12-18",
+        "region": "Europe",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "ITV News · Aer Lingus Christmas action withdrawn",
+        "url": "https://www.itv.com/news/utv/2026-12-18/aer-lingus-staff-call-off-strike-action-over-christmas",
         "published": "2026-12-18",
         "region": "Europe",
         "priority": "Regional / nationwide"
