@@ -6794,7 +6794,7 @@
       {
         "id": "france-transilien-lja-20261213",
         "date": "2026-12-13",
-        "endDate": "2026-12-18",
+        "endDate": "2026-12-21",
         "title": "Paris Transilien L/J and western RER A strike",
         "company": "SNCF Voyageurs Transilien staff · rail unions",
         "site": "Transilien lines L and J; SNCF-operated western RER A branches",
@@ -6804,9 +6804,9 @@
         "relevance": "logistics",
         "scope": "regional rail",
         "state": "ongoing",
-        "status": "Strike reconducted through 18 December; line L remains heavily disrupted",
+        "status": "Line L action extended through Monday 21 December; J and western RER A impacts vary",
         "label": "Ongoing · regional rail",
-        "summary": "Rail staff began a renewable strike on 13 December over workforce transfers linked to rail-market opening. The action initially affected Transilien lines L and J and SNCF-operated western RER A branches. By 16 December, line L was running about one train in two and the western RER A about three in four; the strike is reconducted through Friday 18 December.",
+        "summary": "Industrial action that began on 13 December continues on Transilien line L and related western-network services. A 18 December update says line L action has been extended through Monday 21 December; service levels vary by line and day.",
         "impact": "Confirmed passenger-rail disruption in western Île-de-France. No freight or Volkswagen-specific impact is established.",
         "sources": [
           {
@@ -6823,6 +6823,11 @@
             "name": "Le Monde · strike reconducted through 18 December",
             "url": "https://www.lemonde.fr/economie/article/2026/12/16/greve-tres-suivie-sur-la-ligne-l-du-transilien-premiere-ligne-ferroviaire-ouverte-a-la-concurrence-en-ile-de-france_6822174_3234.html",
             "published": "2026-12-16"
+          },
+          {
+            "name": "StrikeWatch · Line L action extended to Monday",
+            "url": "https://strikewatchlive.com/paris-airports-strike-called-off-line-l-monday/",
+            "published": "2026-12-18"
           }
         ],
         "lastChecked": "2026-12-18",
@@ -6839,6 +6844,14 @@
             "sources": [
               "https://malignel.transilien.com/2026/12/11/informez-vous-avant-de-voyager/",
               "https://www.lemonde.fr/economie/article/2026/12/16/greve-tres-suivie-sur-la-ligne-l-du-transilien-premiere-ligne-ferroviaire-ouverte-a-la-concurrence-en-ile-de-france_6822174_3234.html"
+            ]
+          },
+          {
+            "checked": "2026-12-18",
+            "status": "Line L action extended through Monday 21 December; J and western RER A impacts vary",
+            "summary": "Industrial action that began on 13 December continues on Transilien line L and related western-network services. A 18 December update says line L action has been extended through Monday 21 December; service levels vary by line and day.",
+            "sources": [
+              "https://strikewatchlive.com/paris-airports-strike-called-off-line-l-monday/"
             ]
           }
         ]
@@ -8161,6 +8174,73 @@
         ]
       },
       {
+        "id": "uk-first-york-bus-20261218",
+        "title": "UK: First York bus drivers’ strike (18 December)",
+        "company": "First York · Unite",
+        "site": "York bus network",
+        "country": "United Kingdom",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "local passenger transport",
+        "state": "ongoing",
+        "date": "2026-12-18",
+        "endDate": "2026-12-18",
+        "status": "Driver strike underway; reduced and short-notice services",
+        "label": "Ongoing · local bus strike",
+        "summary": "About 200 First York drivers are called to strike over pay parity. Unite lists 18 and 24 December as strike dates, while First Bus warns of reduced and short-notice service changes.",
+        "impact": "Local passenger-bus disruption in York; no direct freight or Volkswagen exposure verified.",
+        "sources": [
+          {
+            "name": "Unite · First York strike dates",
+            "url": "https://sharepoint.unitetheunion.org/news-events/news/2026/december/first-york-christmas-eve-strike-announced-after-company-dishonesty",
+            "published": "2026-12-15"
+          },
+          {
+            "name": "First Bus · York industrial-action service plan",
+            "url": "https://www.firstbus.co.uk/york/news-and-service-updates/industrial-action-york",
+            "published": "2026-12-18"
+          }
+        ],
+        "lastChecked": "2026-12-18",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed local passenger-transport strike; no automotive exposure verified.",
+          "exposureVerified": false
+        }
+      },
+      {
+        "id": "portugal-easyjet-cancelled-20261219",
+        "title": "Portugal: easyJet cabin-crew Christmas strike withdrawn",
+        "company": "easyJet Portugal · SNPVAC",
+        "site": "Lisbon, Porto and Faro bases",
+        "country": "Portugal",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "national airline",
+        "state": "cancelled",
+        "date": "2026-12-19",
+        "endDate": "2026-12-23",
+        "status": "Five-day Christmas strike withdrawn on 18 November",
+        "label": "Cancelled · 19–23 December",
+        "summary": "SNPVAC withdrew the planned easyJet Portugal cabin-crew strike for 19–23 December after fresh talks. This cancelled notice is retained separately from the new 30 December–3 January call.",
+        "impact": "No strike disruption from the withdrawn 19–23 December notice. A separate New Year strike remains announced.",
+        "sources": [
+          {
+            "name": "Observador · 19–23 December easyJet strike withdrawn",
+            "url": "https://observador.pt/2026/11/18/greve-dos-tripulantes-de-cabine-da-easyjet-prevista-para-dezembro-desconvocada/",
+            "published": "2026-11-18"
+          }
+        ],
+        "lastChecked": "2026-12-18",
+        "screening": {
+          "decision": "internal",
+          "reason": "Cancelled national airline strike retained to prevent stale warnings.",
+          "exposureVerified": false
+        }
+      },
+      {
         "id": "uk-london-underground-20261219",
         "title": "London Underground: RMT Tube-driver strike window",
         "country": "United Kingdom",
@@ -8210,6 +8290,37 @@
             ]
           }
         ]
+      },
+      {
+        "id": "uk-sussex-bus-20261219",
+        "title": "UK: Sussex-wide Go-Ahead bus drivers’ strike",
+        "company": "Brighton & Hove Buses, Metrobus and Spirit of Sussex · Unite",
+        "site": "Sussex bus networks",
+        "country": "United Kingdom",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "regional passenger transport",
+        "state": "announced",
+        "date": "2026-12-19",
+        "endDate": "2026-12-19",
+        "status": "1,300 drivers called to strike on 19 December",
+        "label": "Announced · regional bus strike",
+        "summary": "Unite says 1,300 Go-Ahead bus drivers will strike on 19 December after rejecting a revised pay offer. The action covers Brighton & Hove Buses, Metrobus and Spirit of Sussex.",
+        "impact": "Major regional bus disruption expected across Sussex; no direct VW or freight exposure verified.",
+        "sources": [
+          {
+            "name": "Unite · Sussex-wide 19 December bus strike reconfirmed",
+            "url": "https://sharepoint.unitetheunion.org/news-events/news/2026/december/sussex-wide-bus-strikes-back-on-after-totally-inadequate-offer-overwhelmingly-rejected",
+            "published": "2026-12-09"
+          }
+        ],
+        "lastChecked": "2026-12-18",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed regional passenger-transport strike; no automotive exposure verified.",
+          "exposureVerified": false
+        }
       },
       {
         "id": "uk-transpennine-conductors-20261220",
@@ -8468,13 +8579,13 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "airline",
-        "state": "announced",
+        "state": "cancelled",
         "date": "2026-12-23",
         "endDate": "2026-12-26",
-        "status": "23 and 26 December stoppages remain called while exploratory WRC talks proceed",
-        "label": "Announced · airline strike programme",
-        "summary": "Fórsa’s confirmed stoppages for 05:00–17:00 on 23 December and 05:00–19:00 on 26 December, plus a work-to-rule from 23 December, remain in place. Fórsa and Aer Lingus entered exploratory talks at the Workplace Relations Commission on 17 December. The mediation is recorded separately from strike status: no suspension, withdrawal or settlement has been announced.",
-        "impact": "Major Christmas-period passenger disruption remains possible across the Aer Lingus network. Aer Lingus Regional flights operated by Emerald Airlines are unaffected; Volkswagen-specific freight exposure is not verified.",
+        "status": "23 and 26 December stoppages and work-to-rule withdrawn after WRC agreement",
+        "label": "Cancelled · WRC framework agreed",
+        "summary": "Fórsa withdrew the planned 12-hour stoppage on 23 December, 14-hour stoppage on 26 December and the associated work-to-rule after overnight WRC talks. Aer Lingus withdrew the immediate compulsory-redundancy notices for 34 staff and the parties will use a WRC career-transition and redeployment framework through January.",
+        "impact": "The planned Christmas-period Aer Lingus disruption is averted. The underlying restructuring process continues under WRC supervision, but no strike call remains active.",
         "sources": [
           {
             "name": "RTÉ · Fórsa and Aer Lingus enter exploratory WRC talks; strike notices remain",
@@ -8490,6 +8601,11 @@
             "name": "Fórsa · exploratory WRC talks continue; strike dates remain",
             "url": "https://www.forsa.ie/exploratory-talks-on-aer-lingus-dispute/",
             "published": "2026-12-17"
+          },
+          {
+            "name": "The Irish Sun · Fórsa withdraws Aer Lingus Christmas action after WRC talks",
+            "url": "https://www.thesun.ie/news/18076078/aer-lingus-christmas-strikes-postponed-wrc-talks/",
+            "published": "2026-12-18"
           }
         ],
         "lastChecked": "2026-12-18",
@@ -8514,6 +8630,14 @@
             "summary": "Fórsa’s confirmed stoppages for 05:00–17:00 on 23 December and 05:00–19:00 on 26 December, plus a work-to-rule from 23 December, remain in place. Fórsa and Aer Lingus entered exploratory talks at the Workplace Relations Commission on 17 December. The mediation is recorded separately from strike status: no suspension, withdrawal or settlement has been announced.",
             "sources": [
               "https://www.rte.ie/news/ireland/2026/1217/1603189-aer-lingus-strike/"
+            ]
+          },
+          {
+            "checked": "2026-12-18",
+            "status": "23 and 26 December stoppages and work-to-rule withdrawn after WRC agreement",
+            "summary": "Fórsa withdrew the planned 12-hour stoppage on 23 December, 14-hour stoppage on 26 December and the associated work-to-rule after overnight WRC talks. Aer Lingus withdrew the immediate compulsory-redundancy notices for 34 staff and the parties will use a WRC career-transition and redeployment framework through January.",
+            "sources": [
+              "https://www.thesun.ie/news/18076078/aer-lingus-christmas-strikes-postponed-wrc-talks/"
             ]
           }
         ]
@@ -8629,6 +8753,42 @@
         ]
       },
       {
+        "id": "uk-first-york-bus-20261224",
+        "title": "UK: First York bus drivers’ strike (24 December)",
+        "company": "First York · Unite",
+        "site": "York bus network",
+        "country": "United Kingdom",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "local passenger transport",
+        "state": "announced",
+        "date": "2026-12-24",
+        "endDate": "2026-12-24",
+        "status": "Driver strike called for 24 December",
+        "label": "Announced · local bus strike",
+        "summary": "About 200 First York drivers are called to strike over pay parity. Unite lists 18 and 24 December as strike dates, while First Bus warns of reduced and short-notice service changes.",
+        "impact": "Local passenger-bus disruption in York; no direct freight or Volkswagen exposure verified.",
+        "sources": [
+          {
+            "name": "Unite · First York strike dates",
+            "url": "https://sharepoint.unitetheunion.org/news-events/news/2026/december/first-york-christmas-eve-strike-announced-after-company-dishonesty",
+            "published": "2026-12-15"
+          },
+          {
+            "name": "First Bus · York industrial-action service plan",
+            "url": "https://www.firstbus.co.uk/york/news-and-service-updates/industrial-action-york",
+            "published": "2026-12-18"
+          }
+        ],
+        "lastChecked": "2026-12-18",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed local passenger-transport strike; no automotive exposure verified.",
+          "exposureVerified": false
+        }
+      },
+      {
         "id": "uk-transpennine-conductors-20261224",
         "date": "2026-12-24",
         "endDate": "2026-12-24",
@@ -8699,6 +8859,37 @@
           "exposureVerified": false
         },
         "status": "24-hour conductor strike called for 27 December"
+      },
+      {
+        "id": "portugal-easyjet-20261230",
+        "title": "Portugal: easyJet cabin-crew New Year strike",
+        "company": "easyJet Portugal · SNPVAC",
+        "site": "Lisbon and Porto bases; Portugal network",
+        "country": "Portugal",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "national airline",
+        "state": "announced",
+        "date": "2026-12-30",
+        "endDate": "2027-01-03",
+        "status": "Five-day cabin-crew strike called for 30 December–3 January",
+        "label": "Announced · national airline strike",
+        "summary": "SNPVAC called a new five-day easyJet cabin-crew strike after 88% of members rejected the airline’s latest proposal. The 30 December–3 January window is distinct from the cancelled 19–23 December notice.",
+        "impact": "Up to 188 Porto and 105 Lisbon flights could be affected, subject to minimum services and airline scheduling. No direct VW cargo exposure is verified.",
+        "sources": [
+          {
+            "name": "RTP · easyJet cabin crew call five-day New Year strike",
+            "url": "https://www.rtp.pt/noticias/economia/tripulantes-de-cabine-da-easyjet-convocam-greve-de-cinco-dias_n1784904",
+            "published": "2026-12-11"
+          }
+        ],
+        "lastChecked": "2026-12-18",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed dated national airline strike; no direct automotive exposure verified.",
+          "exposureVerified": false
+        }
       },
       {
         "id": "canada-cn-contract-20261231",
@@ -9971,8 +10162,33 @@
       {
         "region": "Europe",
         "checkedAt": "2026-12-18",
-        "note": "Morning review added the completed DHL/EAT Leipzig cargo-pilot warning strike, four separately dated TransPennine Express conductor strike calls and France’s 18 December national health-sector notice. Italy’s essential-road-freight strike is underway. The 17 December PCS strike ended and its overtime ban is kept distinct. RMT and TfL confirm December/January Tube strikes remain suspended; no new VW or Bosch strike call or settlement was verified.",
+        "note": "Midday review: Fórsa withdrew the 23 and 26 December Aer Lingus stoppages and work-to-rule after a WRC framework removed the immediate compulsory-redundancy notices. Added the distinct cancelled easyJet Christmas notice and new 30 December–3 January easyJet call, First York strikes on 18/24 December and Sussex-wide buses on 19 December; extended Transilien line L through 21 December. Italy road freight and France health-sector calls remain current. No new confirmed VW or Bosch strike call or settlement was verified.",
         "sources": [
+          {
+            "name": "The Irish Sun · Aer Lingus action withdrawn after WRC talks",
+            "url": "https://www.thesun.ie/news/18076078/aer-lingus-christmas-strikes-postponed-wrc-talks/",
+            "published": "2026-12-18"
+          },
+          {
+            "name": "RTP · easyJet New Year strike call",
+            "url": "https://www.rtp.pt/noticias/economia/tripulantes-de-cabine-da-easyjet-convocam-greve-de-cinco-dias_n1784904",
+            "published": "2026-12-11"
+          },
+          {
+            "name": "Unite · Sussex-wide 19 December bus strike",
+            "url": "https://sharepoint.unitetheunion.org/news-events/news/2026/december/sussex-wide-bus-strikes-back-on-after-totally-inadequate-offer-overwhelmingly-rejected",
+            "published": "2026-12-09"
+          },
+          {
+            "name": "First Bus · York industrial-action plan",
+            "url": "https://www.firstbus.co.uk/york/news-and-service-updates/industrial-action-york",
+            "published": "2026-12-18"
+          },
+          {
+            "name": "StrikeWatch · Transilien line L extended to Monday",
+            "url": "https://strikewatchlive.com/paris-airports-strike-called-off-line-l-monday/",
+            "published": "2026-12-18"
+          },
           {
             "name": "Vereinigung Cockpit · EAT/DHL pilot strike call",
             "url": "https://www.vcockpit.de/newsroom/vereinigung-cockpit-ruft-die-piloten-der-dhl-tochter-eat-zum-streik-auf/",
@@ -10022,31 +10238,6 @@
             "name": "Fórsa · Aer Lingus 23 December strike notice",
             "url": "https://www.forsa.ie/aer-lingus-cabin-crew-and-office-staff-back-industrial-action/",
             "published": "2026-12-16"
-          },
-          {
-            "name": "TF1 Info / AFP · ADP notice lifted",
-            "url": "https://www.tf1info.fr/transports/le-preavis-de-greve-a-roissy-et-orly-leve-pour-le-debut-des-vacances-de-noel-2483107.html",
-            "published": "2026-12-16"
-          },
-          {
-            "name": "PCS · national strike proceeding on 17 December",
-            "url": "https://www.pcs.org.uk/news-events/news/pcs-national-strike-17-december",
-            "published": "2026-12-15"
-          },
-          {
-            "name": "RMT · December and January Tube strikes suspended",
-            "url": "https://www.rmt.org.uk/news/tube-strikes-suspended/",
-            "published": "2026-12-15"
-          },
-          {
-            "name": "CGT social bodies · 15 December strike confirmation",
-            "url": "https://orgasociaux.cgt.fr/mediatheque/appel-de-la-commission-executive-fnpos-cgt-des-8-9-decembre-2026-greve-et-manifestation-le-15-decembre/",
-            "published": "2026-12-14"
-          },
-          {
-            "name": "IG Metall · about 4,000 rally during Volkswagen bargaining round",
-            "url": "https://nieder-sachsen-anhalt.igmetall.de/Aktuelles/2026/2026-12-15-rund-4000-menschen-stehen-in-zwickau-gegen-den-kahlschlag-bei-volkswagen-auf",
-            "published": "2026-12-15"
           }
         ]
       },
@@ -10460,9 +10651,9 @@
         ]
       }
     ],
-    "coverageNote": "Six-region morning review on 18 December: added the DHL/EAT cargo-pilot warning strike, four dated TransPennine Express conductor calls and France’s national health-sector notice; moved Italy’s essential-road-freight call to ongoing and the PCS national strike to ended while separating its continuing overtime ban. VW and Bosch remained at bargaining/risk stage with no new confirmed strike call.",
-    "refreshStatus": "Full six-region morning review refreshed on 2026-12-18; six strike records added, current-day and ended states reconciled, and work bans/talks kept distinct from confirmed strike calls.",
-    "dailyTime": "07:00 Europe/Prague",
+    "coverageNote": "Six-region midday review on 18 December: retained the full morning review and added the Aer Lingus settlement/withdrawal, a distinct easyJet New Year strike, current UK bus action and the Transilien extension. No new confirmed VW or supplier strike call was found; ballots, bargaining and work bans remain separated from dated strike calls.",
+    "refreshStatus": "Full six-region midday review refreshed on 2026-12-18; Aer Lingus Christmas action withdrawn, five transport records added and one rail action extended.",
+    "dailyTime": "13:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -12681,6 +12872,41 @@
         "url": "https://bigrigs.com.au/2026/12/16/centurion-truckies-told-to-park-up-in-23-hour-strike/",
         "published": "2026-12-16",
         "region": "Australia / Oceania",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "The Irish Sun · Aer Lingus action withdrawn after WRC talks",
+        "url": "https://www.thesun.ie/news/18076078/aer-lingus-christmas-strikes-postponed-wrc-talks/",
+        "published": "2026-12-18",
+        "region": "Europe",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "RTP · easyJet New Year strike call",
+        "url": "https://www.rtp.pt/noticias/economia/tripulantes-de-cabine-da-easyjet-convocam-greve-de-cinco-dias_n1784904",
+        "published": "2026-12-11",
+        "region": "Europe",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Unite · Sussex-wide 19 December bus strike",
+        "url": "https://sharepoint.unitetheunion.org/news-events/news/2026/december/sussex-wide-bus-strikes-back-on-after-totally-inadequate-offer-overwhelmingly-rejected",
+        "published": "2026-12-09",
+        "region": "Europe",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "First Bus · York industrial-action plan",
+        "url": "https://www.firstbus.co.uk/york/news-and-service-updates/industrial-action-york",
+        "published": "2026-12-18",
+        "region": "Europe",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "StrikeWatch · Transilien line L extended to Monday",
+        "url": "https://strikewatchlive.com/paris-airports-strike-called-off-line-l-monday/",
+        "published": "2026-12-18",
+        "region": "Europe",
         "priority": "Regional / nationwide"
       }
     ]
