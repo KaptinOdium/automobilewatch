@@ -1,9 +1,9 @@
 {
-  "expectedRevision": 64,
+  "expectedRevision": 65,
   "snapshot": {
-    "asOf": "2026-12-18",
-    "rangeStart": "2026-12-18",
-    "rangeEnd": "2027-03-17",
+    "asOf": "2026-12-21",
+    "rangeStart": "2026-12-21",
+    "rangeEnd": "2027-03-20",
     "events": [
       {
         "id": "nigeria-apmt-apapa-dockworkers-20261202",
@@ -95,12 +95,17 @@
         "relevance": "supplier",
         "scope": "named-sites",
         "state": "ongoing",
-        "status": "Strike continues; union presents monetary package and awaits Teck response",
-        "summary": "More than 1,200 workers remain on strike at Highland Valley Copper. After the parties signed off several safety, training and housekeeping issues, USW Local 7619 presented its monetary package covering wages, travel, benefits and Red Seal compensation. Teck requested time to prepare a comprehensive response. Pensions and break arrangements remain disputed; no tentative agreement, ratification vote or return-to-work date has been announced.",
-        "impact": "Reduced-capacity copper production and possible downstream handling effects continue. The narrowing of issues improves the prospect of a deal but does not end the strike or establish Volkswagen-specific supply disruption.",
-        "lastChecked": "2026-12-17",
+        "status": "Strike continues; bargaining stalls over pensions and monetary terms",
+        "summary": "More than 1,200 workers remain on strike at Highland Valley Copper. After progress on safety, training and housekeeping, talks stalled on 17 December over Teck’s monetary offer and proposed pension concessions. Both sides say they are willing to resume, but no new bargaining date, tentative agreement, ratification vote or return-to-work plan is confirmed.",
+        "impact": "Reduced-capacity copper production and possible downstream handling effects continue. The renewed monetary impasse increases duration risk, but no Volkswagen-specific supply interruption is verified.",
+        "lastChecked": "2026-12-21",
         "reviewedAt": "2026-11-11T14:02:00+01:00",
         "sources": [
+          {
+            "name": "Castanet · HVC bargaining stalls over pensions",
+            "url": "https://www.castanetkamloops.net/news/Kamloops/641612/Highland-Valley-Copper-strike-talks-hit-pension-impasse-after-progress-on-safety",
+            "published": "2026-12-18"
+          },
           {
             "name": "Castanet · HVC union presents monetary package; Teck response awaited",
             "url": "https://www.castanetkamloops.net/news/Kamloops/641428/Striking-Highland-Valley-Copper-workers-await-Teck-response-to-monetary-demands",
@@ -254,6 +259,14 @@
             "summary": "More than 1,200 workers remain on strike at Highland Valley Copper. After the parties signed off several safety, training and housekeeping issues, USW Local 7619 presented its monetary package covering wages, travel, benefits and Red Seal compensation. Teck requested time to prepare a comprehensive response. Pensions and break arrangements remain disputed; no tentative agreement, ratification vote or return-to-work date has been announced.",
             "sources": [
               "https://www.castanetkamloops.net/news/Kamloops/641428/Striking-Highland-Valley-Copper-workers-await-Teck-response-to-monetary-demands"
+            ]
+          },
+          {
+            "checked": "2026-12-21",
+            "status": "Strike continues; bargaining stalls over pensions and monetary terms",
+            "summary": "More than 1,200 workers remain on strike at Highland Valley Copper. After progress on safety, training and housekeeping, talks stalled on 17 December over Teck’s monetary offer and proposed pension concessions. Both sides say they are willing to resume, but no new bargaining date, tentative agreement, ratification vote or return-to-work plan is confirmed.",
+            "sources": [
+              "https://www.castanetkamloops.net/news/Kamloops/641612/Highland-Valley-Copper-strike-talks-hit-pension-impasse-after-progress-on-safety"
             ]
           }
         ],
@@ -6678,12 +6691,27 @@
         "scope": "airline",
         "state": "ongoing",
         "date": "2026-12-11",
-        "endDate": null,
-        "status": "Protected work bans continue and widen 19–27 December; no stoppage announced",
-        "label": "Ongoing · expanded work bans, not a stoppage",
-        "summary": "About 250 National Jet Systems pilots operating QantasLink A220 services continue protected work bans that began on 11 December. Additional AIPA and TWU restrictions are scheduled from 19 to 27 December, including refusal of some defect-related and away-from-base reserve duties. The measures remain work bans, not a blanket walkout.",
-        "impact": "Potential roster-driven delays on QantasLink A220 routes; no blanket grounding, confirmed cancellations or international disruption are established.",
+        "endDate": "2026-12-27",
+        "status": "Protected work bans escalated through 27 December; cancellations and delays confirmed",
+        "label": "Ongoing · targeted work bans with operational impact",
+        "summary": "Around 250 National Jet Systems pilots operating QantasLink A220s are taking protected industrial action through 27 December. The measures are targeted work bans—including restrictions on Golden Triangle sectors, defect-related departures and reserve duties—not a blanket walkout. Qantas has moved more than 1,000 passengers, and cancellations and delays are confirmed.",
+        "impact": "Confirmed disruption affects parts of the QantasLink A220 domestic network, including Sydney–Melbourne–Brisbane and regional connections. Other Qantas aircraft types are not covered; no direct VW cargo exposure is verified.",
         "sources": [
+          {
+            "name": "ABC News · QantasLink protected work bans begin with disruption",
+            "url": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+            "published": "2026-12-20"
+          },
+          {
+            "name": "Nine · cancellations and delays during QantasLink action",
+            "url": "https://www.nine.com.au/travel/australia/qantas-strike-airport-delays-sydney-melbourne-brisbane-20261221-p61nvz.html",
+            "published": "2026-12-21"
+          },
+          {
+            "name": "Qantas · A220 industrial-action travel update",
+            "url": "https://www.qantas.com/en-hk/travel-information/updates",
+            "published": "2026-12-18"
+          },
           {
             "name": "Transport Workers’ Union · QantasLink pilot action from 11 December",
             "url": "https://www.twu.com.au/press/all-qantas-group-pilot-unions-to-take-action-as-joyce-era-tactics-at-airline-remain/",
@@ -6705,7 +6733,7 @@
             "published": "2026-12-11"
           }
         ],
-        "lastChecked": "2026-12-18",
+        "lastChecked": "2026-12-21",
         "screening": {
           "decision": "internal",
           "reason": "Dated protected work bans; explicitly not a work stoppage at this stage.",
@@ -6735,6 +6763,15 @@
             "summary": "About 250 National Jet Systems pilots operating QantasLink A220 services continue protected work bans that began on 11 December. Additional AIPA and TWU restrictions are scheduled from 19 to 27 December, including refusal of some defect-related and away-from-base reserve duties. The measures remain work bans, not a blanket walkout.",
             "sources": [
               "https://www.twu.com.au/press/all-qantas-group-pilot-unions-to-take-action-as-joyce-era-tactics-at-airline-remain/"
+            ]
+          },
+          {
+            "checked": "2026-12-21",
+            "status": "Protected work bans escalated through 27 December; cancellations and delays confirmed",
+            "summary": "Around 250 National Jet Systems pilots operating QantasLink A220s are taking protected industrial action through 27 December. The measures are targeted work bans—including restrictions on Golden Triangle sectors, defect-related departures and reserve duties—not a blanket walkout. Qantas has moved more than 1,000 passengers, and cancellations and delays are confirmed.",
+            "sources": [
+              "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+              "https://www.nine.com.au/travel/australia/qantas-strike-airport-delays-sydney-melbourne-brisbane-20261221-p61nvz.html"
             ]
           }
         ]
@@ -6804,7 +6841,7 @@
         "relevance": "logistics",
         "scope": "regional rail",
         "state": "ongoing",
-        "status": "Line L action extended through Monday 21 December; J and western RER A impacts vary",
+        "status": "Line L action continues through Monday 21 December; end-state not yet verified",
         "label": "Ongoing · regional rail",
         "summary": "Industrial action that began on 13 December continues on Transilien line L and related western-network services. A 18 December update says line L action has been extended through Monday 21 December; service levels vary by line and day.",
         "impact": "Confirmed passenger-rail disruption in western Île-de-France. No freight or Volkswagen-specific impact is established.",
@@ -6830,7 +6867,7 @@
             "published": "2026-12-18"
           }
         ],
-        "lastChecked": "2026-12-18",
+        "lastChecked": "2026-12-21",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed active regional rail strike with significant passenger disruption.",
@@ -7570,7 +7607,7 @@
         "relevance": "logistics",
         "scope": "national-sector",
         "state": "announced",
-        "status": "17–31 December airport action reconfirmed after 48-hour postponement",
+        "status": "Airport action plan continues through 31 December; 21 December overlaps national action",
         "label": "Announced · nationwide airport action",
         "summary": "ATE-ANAC reconfirmed its nationwide action at 24 airports from 17 through 31 December after answering the government’s minimum-service objections. The programme includes partial operational stoppages, full administrative and training stoppages, strict ground-operation checks and workplace assemblies. The union says at least 75% of flights and essential services will be protected; this is not a blanket airport shutdown.",
         "impact": "Up to 25% of scheduled operations could face delays or changes at the 24 listed airports, subject to the union’s still-developing flight schedule. Public, medical, emergency, humanitarian and single-daily-frequency flights remain exempt.",
@@ -7606,7 +7643,7 @@
             "published": "2026-12-15"
           }
         ],
-        "lastChecked": "2026-12-17",
+        "lastChecked": "2026-12-21",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed nationwide aviation-sector industrial-action plan.",
@@ -8033,11 +8070,11 @@
         "category": "strike",
         "relevance": "nationwide",
         "scope": "national-sector",
-        "state": "ongoing",
+        "state": "ended",
         "date": "2026-12-18",
         "endDate": "2026-12-18",
-        "status": "National sector strike notice in effect on 18 December",
-        "label": "Ongoing call · national health and social care",
+        "status": "2026-12-18 strike window ended",
+        "label": "Ended · scheduled window elapsed",
         "summary": "The CGT health and social-care federation filed a national strike notice for 18 December. The record captures the confirmed national-sector call; participation and service effects were not yet quantified at the morning check.",
         "impact": "Potential disruption in French health and social-care services. No direct automotive or Volkswagen production impact is inferred.",
         "sources": [
@@ -8047,12 +8084,22 @@
             "published": "2026-12-10"
           }
         ],
-        "lastChecked": "2026-12-18",
+        "lastChecked": "2026-12-21",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed national-sector strike notice; participation not yet quantified.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-21",
+            "status": "2026-12-18 strike window ended",
+            "summary": "The confirmed dated strike window has elapsed. No cancellation or extension was verified.",
+            "sources": [
+              "https://cgt-sante-action-sociale.fr/wp-content/uploads/2026/12/18-12-au-24-12-2026.pdf"
+            ]
+          }
+        ]
       },
       {
         "id": "italy-usb-haulage-20261218",
@@ -8060,10 +8107,10 @@
         "country": "Italy",
         "company": "USB Autisti Riuniti",
         "date": "2026-12-18",
-        "state": "ongoing",
-        "status": "24-hour essential-road-freight stoppage underway on 18 December",
-        "label": "Ongoing · 24-hour nationwide essential road freight",
-        "lastChecked": "2026-12-18",
+        "state": "ended",
+        "status": "2026-12-18 strike window ended",
+        "label": "Ended · scheduled window elapsed",
+        "lastChecked": "2026-12-21",
         "region": "Europe",
         "relevance": "logistics",
         "category": "strike",
@@ -8114,6 +8161,15 @@
             "status": "24-hour essential-road-freight stoppage underway on 18 December",
             "summary": "USB Autisti Riuniti’s 24-hour national stoppage for road-freight activities classed as essential public services is underway from 00:00 to 24:00 on 18 December. Mandatory minimum services apply. A related ban on lawfully ordered overtime runs from 15 to 19 December.",
             "sources": [
+              "https://www.confetra.com/wp-content/uploads/circ277-2026.pdf"
+            ]
+          },
+          {
+            "checked": "2026-12-21",
+            "status": "2026-12-18 strike window ended",
+            "summary": "The confirmed dated strike window has elapsed. No cancellation or extension was verified.",
+            "sources": [
+              "https://www.usb.it/leggi-notizia/autotrasporto-offensiva-totale-di-usb-autisti-riuniti-dal-2-dicembre-esposti-a-inl-inps-inail-procura-e-corte-dei-conti-e-nuovo-ricorso-a-strasburgo-contro-il-lavoro-notturno-a-093-euro-e-lo-scippo-delle-pensioni-1135.html",
               "https://www.confetra.com/wp-content/uploads/circ277-2026.pdf"
             ]
           }
@@ -8183,11 +8239,11 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "local passenger transport",
-        "state": "ongoing",
+        "state": "ended",
         "date": "2026-12-18",
         "endDate": "2026-12-18",
-        "status": "Driver strike underway; reduced and short-notice services",
-        "label": "Ongoing · local bus strike",
+        "status": "2026-12-18 strike window ended",
+        "label": "Ended · scheduled window elapsed",
         "summary": "About 200 First York drivers are called to strike over pay parity. Unite lists 18 and 24 December as strike dates, while First Bus warns of reduced and short-notice service changes.",
         "impact": "Local passenger-bus disruption in York; no direct freight or Volkswagen exposure verified.",
         "sources": [
@@ -8202,12 +8258,23 @@
             "published": "2026-12-18"
           }
         ],
-        "lastChecked": "2026-12-18",
+        "lastChecked": "2026-12-21",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed local passenger-transport strike; no automotive exposure verified.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-21",
+            "status": "2026-12-18 strike window ended",
+            "summary": "The confirmed dated strike window has elapsed. No cancellation or extension was verified.",
+            "sources": [
+              "https://sharepoint.unitetheunion.org/news-events/news/2026/december/first-york-christmas-eve-strike-announced-after-company-dishonesty",
+              "https://www.firstbus.co.uk/york/news-and-service-updates/industrial-action-york"
+            ]
+          }
+        ]
       },
       {
         "id": "portugal-easyjet-cancelled-20261219",
@@ -8301,11 +8368,11 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "regional passenger transport",
-        "state": "announced",
+        "state": "ended",
         "date": "2026-12-19",
         "endDate": "2026-12-19",
-        "status": "1,300 drivers called to strike on 19 December",
-        "label": "Announced · regional bus strike",
+        "status": "2026-12-19 strike window ended",
+        "label": "Ended · scheduled window elapsed",
         "summary": "Unite says 1,300 Go-Ahead bus drivers will strike on 19 December after rejecting a revised pay offer. The action covers Brighton & Hove Buses, Metrobus and Spirit of Sussex.",
         "impact": "Major regional bus disruption expected across Sussex; no direct VW or freight exposure verified.",
         "sources": [
@@ -8315,12 +8382,22 @@
             "published": "2026-12-09"
           }
         ],
-        "lastChecked": "2026-12-18",
+        "lastChecked": "2026-12-21",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed regional passenger-transport strike; no automotive exposure verified.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-21",
+            "status": "2026-12-19 strike window ended",
+            "summary": "The confirmed dated strike window has elapsed. No cancellation or extension was verified.",
+            "sources": [
+              "https://sharepoint.unitetheunion.org/news-events/news/2026/december/sussex-wide-bus-strikes-back-on-after-totally-inadequate-offer-overwhelmingly-rejected"
+            ]
+          }
+        ]
       },
       {
         "id": "uk-transpennine-conductors-20261220",
@@ -8334,11 +8411,16 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "passenger rail",
-        "state": "announced",
-        "label": "Announced · 24-hour conductor strike",
-        "summary": "RMT conductors are called to a 24-hour strike after productivity talks failed to produce acceptable guarantees or proposals. This is one of four separately dated strike days; the records do not imply continuous action between them.",
+        "state": "ended",
+        "label": "Ended · scheduled window elapsed",
+        "summary": "RMT conductors carried out the 24-hour strike on 20 December and TransPennine Express operated a significantly reduced timetable. Separate calls for 24, 27 and 31 December remain announced.",
         "impact": "Potential cancellations and reduced service across TransPennine Express routes; exact timetable impact remains to be confirmed.",
         "sources": [
+          {
+            "name": "TransPennine Express · 20 December strike timetable and remaining dates",
+            "url": "https://retailhub.tpexpress.co.uk/travel-updates/strike-action",
+            "published": "2026-12-18"
+          },
           {
             "name": "RMT · TransPennine Express conductor strike dates",
             "url": "https://www.rmt.org.uk/news/rmt-conductors-on-tpe-to-take-strike-action/",
@@ -8350,13 +8432,24 @@
             "published": "2026-12-16"
           }
         ],
-        "lastChecked": "2026-12-18",
+        "lastChecked": "2026-12-21",
         "screening": {
           "decision": "internal",
           "reason": "Dated passenger-rail sector strike; no direct VW exposure verified.",
           "exposureVerified": false
         },
-        "status": "24-hour conductor strike called for 20 December"
+        "status": "20 December conductor strike completed; reduced timetable operated",
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-21",
+            "status": "2026-12-20 strike window ended",
+            "summary": "The confirmed dated strike window has elapsed. No cancellation or extension was verified.",
+            "sources": [
+              "https://www.rmt.org.uk/news/rmt-conductors-on-tpe-to-take-strike-action/",
+              "https://www.rmt.org.uk/news/archive/?p=1"
+            ]
+          }
+        ]
       },
       {
         "id": "argentina-ate-public-sector-20261221",
@@ -8370,24 +8463,39 @@
         "category": "strike",
         "relevance": "nationwide",
         "scope": "national-sector",
-        "state": "announced",
-        "status": "24-hour nationwide public-sector strike called for 21 December",
-        "label": "Announced · full-day national public-sector strike",
-        "summary": "ATE formally called a 24-hour nationwide public-sector strike with mobilisation for 21 December, separate from the CGT’s four-hour stoppage. The call covers national, provincial and municipal administration, decentralized bodies and state-owned or mixed enterprises. The union says only minimum hospital coverage and urgent pediatric, elder-care, medical and state flights will be maintained.",
+        "state": "ongoing",
+        "status": "24-hour nationwide public-sector strike underway on 21 December",
+        "label": "Ongoing · full-day national public-sector strike",
+        "summary": "ATE’s separate 24-hour nationwide public-sector strike is underway on 21 December, covering national, provincial and municipal administration and overlapping with the CGT’s later four-hour stoppage. Aviation-authority staff say only medical and state flights are guaranteed; actual participation and service effects are still developing.",
         "impact": "Expected disruption includes migration, customs and port health controls, road and air-traffic administration, waste collection and other public services. Volkswagen-specific participation or direct automotive production impact is not verified.",
         "sources": [
           {
             "name": "ATE · official 24-hour national public-sector strike call",
             "url": "https://ate.org.ar/261215-paro-nacional/",
             "published": "2026-12-15"
+          },
+          {
+            "name": "Bloomberg Línea · ATE and CGT action scope on 21 December",
+            "url": "https://bloomberglinea-bloomberglinea-prod.web.arc-cdn.net/latinoamerica/argentina/paro-de-la-cgt-del-21-de-diciembre-a-que-hora-empieza-y-que-pasa-con-colectivos-vuelos-bancos-y-basura/",
+            "published": "2026-12-17"
           }
         ],
-        "lastChecked": "2026-12-15",
+        "lastChecked": "2026-12-21",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated 24-hour national-sector strike; kept separate from the CGT four-hour nationwide call.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-21",
+            "status": "24-hour nationwide public-sector strike underway on 21 December",
+            "summary": "ATE’s separate 24-hour nationwide public-sector strike is underway on 21 December, covering national, provincial and municipal administration and overlapping with the CGT’s later four-hour stoppage. Aviation-authority staff say only medical and state flights are guaranteed; actual participation and service effects are still developing.",
+            "sources": [
+              "https://ate.org.ar/261215-paro-nacional/"
+            ]
+          }
+        ]
       },
       {
         "id": "argentina-cgt-national-stoppage-20261221",
@@ -8402,11 +8510,16 @@
         "relevance": "nationwide",
         "scope": "nationwide",
         "state": "announced",
-        "status": "CATT, aviation and freight unions join four-hour national stoppage; buses remain outside",
+        "status": "Four-hour nationwide stoppage remains called for 10:00–14:00 local time",
         "label": "Announced · nationwide four-hour stoppage",
-        "summary": "The CGT continues to call nationwide workplace stoppages and assemblies from 10:00 to 14:00 on 21 December. CATT has confirmed participation, with individual transport unions setting their operating method; aviation unions, port-related unions and Camioneros are among confirmed participants. UTA and more than 30 other unions say they will not join, so city buses are expected to run. ATE separately calls a full 24-hour national public-sector strike.",
+        "summary": "The CGT’s four-hour nationwide workplace stoppage remains called for 10:00–14:00 local time on 21 December. CATT, aviation, freight, banking and other unions plan to participate, while UTA buses remain outside the call. This remains separate from ATE’s 24-hour public-sector strike; the morning check precedes the CGT window.",
         "impact": "The action now has confirmed aviation, freight, port and banking participation, increasing nationwide logistics and administrative disruption. Bus services are expected to operate, rail participation remains unresolved, and Volkswagen-specific production effects are not established.",
         "sources": [
+          {
+            "name": "Bloomberg Línea · 21 December CGT and transport scope",
+            "url": "https://bloomberglinea-bloomberglinea-prod.web.arc-cdn.net/latinoamerica/argentina/paro-de-la-cgt-del-21-de-diciembre-a-que-hora-empieza-y-que-pasa-con-colectivos-vuelos-bancos-y-basura/",
+            "published": "2026-12-17"
+          },
           {
             "name": "Infobae · CATT, aviation and freight participation in 21 December action",
             "url": "https://www.infobae.com/politica/2026/12/17/paro-de-la-cgt-el-lunes-habra-colectivos-pero-los-vuelos-administracion-publica-y-recoleccion-de-basura-estaran-afectados/",
@@ -8443,7 +8556,7 @@
             "published": "2026-12-15"
           }
         ],
-        "lastChecked": "2026-12-17",
+        "lastChecked": "2026-12-21",
         "screening": {
           "decision": "internal",
           "reason": "Dated nationwide cessation of work.",
@@ -8477,6 +8590,37 @@
             ]
           }
         ]
+      },
+      {
+        "id": "france-health-social-care-20261221",
+        "title": "France: national health and social-care strike notice",
+        "company": "Health and social-care sector · CGT Santé Action Sociale",
+        "site": "National health and social-care sector",
+        "country": "France",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "nationwide",
+        "scope": "national-sector",
+        "state": "announced",
+        "date": "2026-12-21",
+        "endDate": "2026-12-21",
+        "status": "National sector strike notice filed for 21 December",
+        "label": "Announced · national health and social care",
+        "summary": "The CGT health and social-care federation filed a national strike notice for 21 December covering medical and non-medical personnel in relevant establishments. The record captures the confirmed national-sector call; participation and service effects were not yet quantified at the morning check.",
+        "impact": "Potential disruption in French health and social-care services. No direct automotive or Volkswagen production impact is inferred.",
+        "sources": [
+          {
+            "name": "CGT Santé Action Sociale · national strike notice for 21 December",
+            "url": "https://cgt-sante-action-sociale.fr/wp-content/uploads/2026/12/18-12-au-24-12-2026.pdf",
+            "published": "2026-12-10"
+          }
+        ],
+        "lastChecked": "2026-12-21",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed national-sector strike notice; participation not yet quantified.",
+          "exposureVerified": false
+        }
       },
       {
         "id": "greece-seafarers-cancelled-20261221",
@@ -8543,8 +8687,8 @@
         "category": "strike",
         "relevance": "logistics",
         "region": "Asia",
-        "status": "Conditional 48-hour strike call",
-        "label": "Announced",
+        "status": "48-hour statewide commercial-transport shutdown remains called for 22–23 December",
+        "label": "Announced · statewide commercial transport",
         "summary": "The All Assam Motor Transport Association announced a conditional 48-hour statewide chakka bandh for 22–23 December if the state government does not resolve disputes over vehicle-location tracking devices, speed limiters, installation costs, fitness certification and related enforcement within seven days. This replaces the earlier unconfirmed warning of resumption from 14 December.",
         "impact": "Potential statewide disruption to commercial passenger and freight transport in Assam. No Volkswagen-specific exposure or production impact has been verified.",
         "sources": [
@@ -8557,10 +8701,15 @@
             "name": "Indian Opinion · 22–23 December Assam transport call",
             "url": "https://indianopinion.org/assam-transport-association-threatens-48-hour-bandh-from-22-december/",
             "published": "2026-12-14"
+          },
+          {
+            "name": "Times of India · Assam commercial vehicles to stay off roads 22–23 December",
+            "url": "https://timesofindia.indiatimes.com/city/guwahati/commercial-vehicles-to-stay-off-roads-on-dec-22-23-in-assam/articleshow/136801741.cms",
+            "published": "2026-12-17"
           }
         ],
         "state": "announced",
-        "lastChecked": "2026-12-14",
+        "lastChecked": "2026-12-21",
         "scope": "subnational",
         "screening": {
           "decision": "monitor",
@@ -8650,10 +8799,15 @@
         "region": "Africa",
         "relevance": "logistics",
         "scope": "national aviation sector",
-        "state": "announced",
-        "status": "Formal seven-day strike notice issued for action from 23 December",
-        "summary": "KAWU issued a formal seven-day strike notice on 16 December after its 15 December bargaining deadline passed. Members at the Kenya Civil Aviation Authority are due to down tools from 23 December unless outstanding collective agreements and disputed human-resources instruments are resolved.",
+        "state": "postponed",
+        "status": "23 December strike suspended until 8 January after KCAA–KAWU agreement",
+        "summary": "KAWU suspended the planned KCAA strike that had been due from 23 December. A 19 December agreement gives KCAA until 8 January 2027 to secure approvals for three outstanding collective agreements, reverse disputed human-resources instruments and continue talks. The notice is suspended, not treated as permanently settled.",
         "sources": [
+          {
+            "name": "Daily Nation · Kenya aviation strike suspended until 8 January",
+            "url": "https://nation.africa/kenya/news/aviation-workers-suspend-strike-after-reaching-deal-on-cba--11255516",
+            "published": "2026-12-19"
+          },
           {
             "name": "The Star Kenya · KAWU sets 15 December notice deadline",
             "url": "https://www.the-star.co.ke/news/2026-12-11-kawu-threatens-fresh-strike-as-talks-with-kcaa-stall",
@@ -8670,7 +8824,7 @@
             "published": "2026-12-17"
           }
         ],
-        "lastChecked": "2026-12-18",
+        "lastChecked": "2026-12-21",
         "screening": {
           "decision": "internal",
           "reason": "Formal dated aviation-sector strike notice, upgraded from an earlier undated risk.",
@@ -8679,8 +8833,8 @@
         "date": "2026-12-23",
         "endDate": null,
         "category": "strike",
-        "label": "Announced · aviation-sector strike notice",
-        "impact": "Potential disruption to Kenyan airport operations and aviation services during the Christmas travel period. Participation levels and any effect on individual flights or air cargo remain unconfirmed.",
+        "label": "Postponed · agreement under implementation",
+        "impact": "Christmas-period aviation disruption from this call is averted. Renewed action remains possible after 8 January if the agreed steps are not implemented.",
         "evidenceHistory": [
           {
             "checked": "2026-12-14",
@@ -8696,6 +8850,14 @@
             "summary": "KAWU issued the threatened seven-day notice after the deadline passed; action is due from 23 December unless the dispute is resolved.",
             "sources": [
               "https://www.the-star.co.ke/news/2026-12-16-kenya-airport-workers-issue-fresh-strike-notice"
+            ]
+          },
+          {
+            "checked": "2026-12-21",
+            "status": "23 December strike suspended until 8 January after KCAA–KAWU agreement",
+            "summary": "KAWU suspended the planned KCAA strike that had been due from 23 December. A 19 December agreement gives KCAA until 8 January 2027 to secure approvals for three outstanding collective agreements, reverse disputed human-resources instruments and continue talks. The notice is suspended, not treated as permanently settled.",
+            "sources": [
+              "https://nation.africa/kenya/news/aviation-workers-suspend-strike-after-reaching-deal-on-cba--11255516"
             ]
           }
         ]
@@ -9786,10 +9948,15 @@
         "relevance": "vw",
         "scope": "company collective bargaining",
         "state": "risk",
-        "status": "No strike call; talks continue as the no-strike obligation ends 31 December",
-        "summary": "The 15 December Zwickau meeting is the second bargaining round before the peace obligation ends on 31 December. IG Metall demands binding product and site commitments and warns that warning strikes are possible from January if Volkswagen does not change course. Current reporting now lists 7 January in Hannover as the next scheduled round. This remains negotiation risk, not a dated strike call.",
+        "status": "No strike call yet; bargaining committee meets 21 December before truce ends",
+        "summary": "Volkswagen and IG Metall remain without agreement after the 15 December round. The IG Metall bargaining committee is due to meet at noon on 21 December to decide its recommendation, while the no-strike obligation ends on 31 December and negotiations resume on 7 January. At the morning check, no dated warning strike has been called; this remains negotiation risk.",
         "impact": "Potential Volkswagen labour risk from January; no dated action or production interruption is confirmed.",
         "sources": [
+          {
+            "name": "IG Metall · VW bargaining committee meets 21 December",
+            "url": "https://www.igmetall.de/en/tarif/tarifrunden/tarifrunde-volkswagen-2026",
+            "published": "2026-12-15"
+          },
           {
             "name": "Reuters · IG Metall says VW deal this year is unrealistic and proposes 7 January talks",
             "url": "https://www.streetinsider.com/Reuters/Volkswagen%2Bdeal%2Bunrealistic%2Bthis%2Byear%2C%2Bunion%2Bsays%2C%2Bas%2Bstrikes%2Bnear/27437991.html",
@@ -9816,7 +9983,7 @@
             "published": "2026-12-14"
           }
         ],
-        "lastChecked": "2026-12-14",
+        "lastChecked": "2026-12-21",
         "screening": {
           "decision": "watch",
           "reason": "Talks and an expiring no-strike obligation do not establish a dated stoppage.",
@@ -9829,6 +9996,14 @@
             "summary": "IG Metall reiterated that no agreement is expected before year-end, confirmed the 15 December Zwickau round and proposed 7 January for a third round. No strike has been called.",
             "sources": [
               "https://zwickau.igmetall.de/aktuelles/2026/20261207einigungvw-haustarifrunde2026nochnichtrealistisch"
+            ]
+          },
+          {
+            "checked": "2026-12-21",
+            "status": "No strike call yet; bargaining committee meets 21 December before truce ends",
+            "summary": "Volkswagen and IG Metall remain without agreement after the 15 December round. The IG Metall bargaining committee is due to meet at noon on 21 December to decide its recommendation, while the no-strike obligation ends on 31 December and negotiations resume on 7 January. At the morning check, no dated warning strike has been called; this remains negotiation risk.",
+            "sources": [
+              "https://www.igmetall.de/en/tarif/tarifrunden/tarifrunde-volkswagen-2026"
             ]
           }
         ]
@@ -10161,9 +10336,24 @@
     "coverage": [
       {
         "region": "Europe",
-        "checkedAt": "2026-12-18",
-        "note": "Evening review: Fórsa withdrew the 23 and 26 December Aer Lingus stoppages and work-to-rule after a WRC framework removed the immediate compulsory-redundancy notices. Added the distinct cancelled easyJet Christmas notice and new 30 December–3 January easyJet call, First York strikes on 18/24 December and Sussex-wide buses on 19 December; extended Transilien line L through 21 December. Italy road freight and France health-sector calls remain current. No new confirmed VW or Bosch strike call or settlement was verified.",
+        "checkedAt": "2026-12-21",
+        "note": "Morning review: no new dated Volkswagen warning strike is confirmed; IG Metall’s bargaining committee meets today while the truce runs through 31 December. Added France’s 21 December national health-sector notice, closed the 18–20 December actions whose windows elapsed, and kept Transilien line L open through today. Bosch Vendôme remains ongoing with no verified weekend settlement.",
         "sources": [
+          {
+            "name": "IG Metall · VW committee meets 21 December",
+            "url": "https://www.igmetall.de/en/tarif/tarifrunden/tarifrunde-volkswagen-2026",
+            "published": "2026-12-15"
+          },
+          {
+            "name": "CGT Santé Action Sociale · 21 December national notice",
+            "url": "https://cgt-sante-action-sociale.fr/wp-content/uploads/2026/12/18-12-au-24-12-2026.pdf",
+            "published": "2026-12-10"
+          },
+          {
+            "name": "TransPennine Express · completed 20 December action and remaining dates",
+            "url": "https://retailhub.tpexpress.co.uk/travel-updates/strike-action",
+            "published": "2026-12-18"
+          },
           {
             "name": "ITV News · Aer Lingus Christmas action withdrawn",
             "url": "https://www.itv.com/news/utv/2026-12-18/aer-lingus-staff-call-off-strike-action-over-christmas",
@@ -10210,11 +10400,6 @@
             "published": "2026-12-17"
           },
           {
-            "name": "CGT Santé Action Sociale · 18 December national notice",
-            "url": "https://cgt-sante-action-sociale.fr/wp-content/uploads/2026/12/18-12-au-24-12-2026.pdf",
-            "published": "2026-12-10"
-          },
-          {
             "name": "RMT · Tube strikes suspended",
             "url": "https://www.rmt.org.uk/news/tube-strikes-suspended/",
             "published": "2026-12-15"
@@ -10228,24 +10413,19 @@
             "name": "RTÉ · Aer Lingus WRC talks; strike programme remains",
             "url": "https://www.rte.ie/news/ireland/2026/1217/1603189-aer-lingus-strike/",
             "published": "2026-12-17"
-          },
-          {
-            "name": "CCOO · indefinite national road-transport call from 15 January",
-            "url": "https://carreteraylogistica.fsc.ccoo.es/noticia%3A775090--Convocada_huelga_indefinida_a_partir_del_15_de_enero_en_el_transporte_por_carretera%26opc_id%3D218ee8a46f3413595f9f3c0f800635c3",
-            "published": "2026-12-16"
-          },
-          {
-            "name": "UGT · Christmas action cancelled and January call agreed",
-            "url": "https://www.fesmcugt.org/sectores/carreteras-urbanos-y-logistica/noticias/actualidad/ugt-resto-sindicatos-acuerdan-convocar-huelga-indefinida-transporte-carretera",
-            "published": "2026-12-16"
           }
         ]
       },
       {
         "region": "North America",
-        "checkedAt": "2026-12-18",
-        "note": "Evening review: Highland Valley Copper remains on strike; no settlement or comprehensive Teck response was publicly confirmed after the union’s monetary package. Porter’s tentative pilot agreement continues to avert its walkout. No new VW-linked, automotive, national or major freight strike call was verified.",
+        "checkedAt": "2026-12-21",
+        "note": "Morning review: Highland Valley Copper bargaining has stalled again over pensions and monetary terms after earlier operational progress; both sides remain willing to resume but no date or settlement is confirmed. Porter remains settled. No new US, Canadian or Mexican national transport or automotive strike call was verified.",
         "sources": [
+          {
+            "name": "Castanet · HVC talks stall over pensions",
+            "url": "https://www.castanetkamloops.net/news/Kamloops/641612/Highland-Valley-Copper-strike-talks-hit-pension-impasse-after-progress-on-safety",
+            "published": "2026-12-18"
+          },
           {
             "name": "Castanet · HVC awaits Teck response to monetary package",
             "url": "https://www.castanetkamloops.net/news/Kamloops/641428/Striking-Highland-Valley-Copper-workers-await-Teck-response-to-monetary-demands",
@@ -10314,19 +10494,19 @@
             "name": "PAX News · Porter talks continue without strike notice",
             "url": "https://www.paxnews.com/news/airline/porter-pilots-no-strike-notice-yet-talks-continue-whats-next",
             "published": "2026-12-12"
-          },
-          {
-            "name": "Castanet · HVC workers win contracting-out arbitration",
-            "url": "https://www.castanetkamloops.net/news/Kamloops/640958/Striking-Highland-Valley-Copper-workers-win-arbitration-over-contracted-work",
-            "published": "2026-12-14"
           }
         ]
       },
       {
         "region": "South America",
-        "checkedAt": "2026-12-18",
-        "note": "Morning review found no verified change to Argentina’s 21 December CGT stoppage or ATE-ANAC airport programme, and no new VW-linked or supplier call. Bolivia’s new heavy-transport threat remained unconfirmed as action and is not promoted to a strike event.",
+        "checkedAt": "2026-12-21",
+        "note": "Morning review: ATE’s separate 24-hour Argentine public-sector strike is underway; the CGT’s four-hour nationwide stoppage remains scheduled for 10:00–14:00 local time with aviation, freight and banking participation but normal UTA buses. The airport action plan continues through 31 December. No new VW-linked call was verified.",
         "sources": [
+          {
+            "name": "Bloomberg Línea · Argentina 21 December action scope",
+            "url": "https://bloomberglinea-bloomberglinea-prod.web.arc-cdn.net/latinoamerica/argentina/paro-de-la-cgt-del-21-de-diciembre-a-que-hora-empieza-y-que-pasa-con-colectivos-vuelos-bancos-y-basura/",
+            "published": "2026-12-17"
+          },
           {
             "name": "Infobae · Argentina transport participation for 21 December",
             "url": "https://www.infobae.com/politica/2026/12/17/paro-de-la-cgt-el-lunes-habra-colectivos-pero-los-vuelos-administracion-publica-y-recoleccion-de-basura-estaran-afectados/",
@@ -10396,19 +10576,19 @@
             "name": "Ciudad Prensa · drivers lift indefinite stoppage after agreement",
             "url": "https://ciudadprensa.com/nacional/choferes-levantan-paro-indefinido-tras-llegar-a-un-acuerdo-con-el-gobierno/",
             "published": "2026-12-08"
-          },
-          {
-            "name": "Infobae · transport-union participation remains uneven",
-            "url": "https://www.infobae.com/politica/2026/12/06/la-proxima-protesta-de-la-cgt-agita-el-debate-entre-los-gremios-del-transporte-mientras-otros-sectores-anticipan-medidas-mas-amplias/",
-            "published": "2026-12-06"
           }
         ]
       },
       {
         "region": "Asia",
-        "checkedAt": "2026-12-18",
-        "note": "Morning review found no new confirmed nationwide, transport, automotive, VW-linked or supplier strike call. KORAIL remains suspended and Assam’s 22–23 December commercial-transport shutdown remains announced.",
+        "checkedAt": "2026-12-21",
+        "note": "Morning review: Assam’s statewide commercial-transport shutdown remains called for 22–23 December. KORAIL remains suspended and no new confirmed automotive, VW-linked or nationwide strike call was found elsewhere in the region.",
         "sources": [
+          {
+            "name": "Times of India · Assam shutdown remains called",
+            "url": "https://timesofindia.indiatimes.com/city/guwahati/commercial-vehicles-to-stay-off-roads-on-dec-22-23-in-assam/articleshow/136801741.cms",
+            "published": "2026-12-17"
+          },
           {
             "name": "Asomiya Pratidin · Assam 22–23 December shutdown",
             "url": "https://www.asomiyapratidin.in/homepage/aamta-pressmeet-breaking-12909013",
@@ -10478,19 +10658,19 @@
             "name": "NorthEast Now · Assam strike suspension and resumption warning",
             "url": "https://nenow.in/north-east-news/assam/assam-transport-association-withdraws-statewide-strike-gives-government-until-december-11-to-meet-demands.html",
             "published": "2026-11-27"
-          },
-          {
-            "name": "Asomiya Pratidin · AAMTA announces 22–23 December shutdown",
-            "url": "https://www.asomiyapratidin.in/homepage/aamta-pressmeet-breaking-12909013",
-            "published": "2026-12-14"
           }
         ]
       },
       {
         "region": "Africa",
-        "checkedAt": "2026-12-18",
-        "note": "Morning review reconfirmed Kenya’s formal KAWU/KCAA notice for action from 23 December; urgent talks are underway but no cancellation or settlement was verified. No other new major national, transport, automotive or supplier call was found.",
+        "checkedAt": "2026-12-21",
+        "note": "Morning review: Kenya’s KAWU/KCAA aviation strike due from 23 December was suspended until 8 January after an implementation agreement. No new major national, transport, automotive or supplier strike call was verified elsewhere in Africa.",
         "sources": [
+          {
+            "name": "Daily Nation · Kenya aviation strike suspended until 8 January",
+            "url": "https://nation.africa/kenya/news/aviation-workers-suspend-strike-after-reaching-deal-on-cba--11255516",
+            "published": "2026-12-19"
+          },
           {
             "name": "Reuters · Kenya aviation strike threat from 23 December",
             "url": "https://www.reuters.com/business/world-at-work/kenya-aviation-workers-threaten-strike-december-23-2026-12-17/",
@@ -10560,19 +10740,24 @@
             "name": "TAAG · pilots’ strike suspended after understanding",
             "url": "https://flytaag.com/en/Taag/Press-releases",
             "published": "2026-12-14"
-          },
-          {
-            "name": "Rádio Nacional de Angola · pilot strike suspension",
-            "url": "https://rna.ao/rna.ao/2026/12/14/pilotos-da-taag-suspendem-greve-e-companhia-garante-normalidade-dos-voos-durante-a-quadra-festiva/",
-            "published": "2026-12-14"
           }
         ]
       },
       {
         "region": "Australia / Oceania",
-        "checkedAt": "2026-12-18",
-        "note": "Morning review kept Centurion’s 16 December nationwide freight stoppage as ended and updated QantasLink A220 protected work bans, which widen from 19–27 December but remain work bans rather than a strike stoppage. No new automotive or VW-linked call was verified.",
+        "checkedAt": "2026-12-21",
+        "note": "Morning review: QantasLink A220 protected work bans escalated through 27 December and are now causing confirmed cancellations, delays and passenger rebooking. The measures remain targeted work bans rather than a blanket walkout. No new automotive or VW-linked call was verified.",
         "sources": [
+          {
+            "name": "ABC News · QantasLink protected work bans and disruption",
+            "url": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+            "published": "2026-12-20"
+          },
+          {
+            "name": "Qantas · A220 industrial-action travel update",
+            "url": "https://www.qantas.com/en-hk/travel-information/updates",
+            "published": "2026-12-18"
+          },
           {
             "name": "Big Rigs · Centurion 23-hour stoppage completed",
             "url": "https://bigrigs.com.au/2026/12/16/centurion-truckies-told-to-park-up-in-23-hour-strike/",
@@ -10637,23 +10822,13 @@
             "name": "ABC News · QantasLink work bans without stoppages",
             "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372",
             "published": "2026-12-11"
-          },
-          {
-            "name": "TWU · Centurion 23-hour strike notice",
-            "url": "https://www.twu.com.au/wp-content/uploads/2026/12/Centurion-23-hr-strike.pdf",
-            "published": "2026-12-11"
-          },
-          {
-            "name": "TWU · Centurion drivers strike for 23 hours",
-            "url": "https://www.twu.com.au/media/",
-            "published": "2026-12-16"
           }
         ]
       }
     ],
-    "coverageNote": "Six-region evening review on 18 December retained the full morning and midday changes. Aer Lingus Christmas action remains withdrawn; the easyJet New Year call, UK bus action, Italy road-freight action and Transilien extension remain current. No new confirmed VW or supplier strike call, major general strike or settlement was found.",
-    "refreshStatus": "Full six-region evening review refreshed on 2026-12-18; no newer material change beyond the staged midday records.",
-    "dailyTime": "19:00 Europe/Prague",
+    "coverageNote": "Six-region morning review on 21 December: recorded the renewed Highland Valley Copper monetary impasse, Kenya aviation suspension, QantasLink work-ban impacts, today’s separate Argentine national actions, tomorrow’s Assam shutdown and completed weekend transport actions. VW bargaining remains a risk/milestone with no dated strike call before today’s committee meeting.",
+    "refreshStatus": "Full six-region morning review refreshed on 2026-12-21; one supplier-linked strike materially updated, one aviation strike postponed, one national-sector call added and six weekend/current actions reconciled.",
+    "dailyTime": "07:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -12914,6 +13089,55 @@
         "url": "https://www.itv.com/news/utv/2026-12-18/aer-lingus-staff-call-off-strike-action-over-christmas",
         "published": "2026-12-18",
         "region": "Europe",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "TransPennine Express · completed 20 December action and remaining dates",
+        "url": "https://retailhub.tpexpress.co.uk/travel-updates/strike-action",
+        "published": "2026-12-18",
+        "region": "Europe",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Castanet · HVC talks stall over pensions",
+        "url": "https://www.castanetkamloops.net/news/Kamloops/641612/Highland-Valley-Copper-strike-talks-hit-pension-impasse-after-progress-on-safety",
+        "published": "2026-12-18",
+        "region": "North America",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Bloomberg Línea · Argentina 21 December action scope",
+        "url": "https://bloomberglinea-bloomberglinea-prod.web.arc-cdn.net/latinoamerica/argentina/paro-de-la-cgt-del-21-de-diciembre-a-que-hora-empieza-y-que-pasa-con-colectivos-vuelos-bancos-y-basura/",
+        "published": "2026-12-17",
+        "region": "South America",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Times of India · Assam shutdown remains called",
+        "url": "https://timesofindia.indiatimes.com/city/guwahati/commercial-vehicles-to-stay-off-roads-on-dec-22-23-in-assam/articleshow/136801741.cms",
+        "published": "2026-12-17",
+        "region": "Asia",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Daily Nation · Kenya aviation strike suspended until 8 January",
+        "url": "https://nation.africa/kenya/news/aviation-workers-suspend-strike-after-reaching-deal-on-cba--11255516",
+        "published": "2026-12-19",
+        "region": "Africa",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "ABC News · QantasLink protected work bans and disruption",
+        "url": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+        "published": "2026-12-20",
+        "region": "Australia / Oceania",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Qantas · A220 industrial-action travel update",
+        "url": "https://www.qantas.com/en-hk/travel-information/updates",
+        "published": "2026-12-18",
+        "region": "Australia / Oceania",
         "priority": "Regional / nationwide"
       }
     ]
