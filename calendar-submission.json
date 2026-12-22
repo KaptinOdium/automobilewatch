@@ -1,9 +1,9 @@
 {
   "expectedRevision": 65,
   "snapshot": {
-    "asOf": "2026-12-21",
-    "rangeStart": "2026-12-21",
-    "rangeEnd": "2027-03-20",
+    "asOf": "2026-12-22",
+    "rangeStart": "2026-12-22",
+    "rangeEnd": "2027-03-21",
     "events": [
       {
         "id": "nigeria-apmt-apapa-dockworkers-20261202",
@@ -142,12 +142,17 @@
         "relevance": "supplier",
         "scope": "named-sites",
         "state": "ongoing",
-        "status": "Strike continues; bargaining stalls over pensions and monetary terms",
-        "summary": "More than 1,200 workers remain on strike at Highland Valley Copper. After progress on safety, training and housekeeping, talks stalled on 17 December over Teck’s monetary offer and proposed pension concessions. Both sides say they are willing to resume, but no new bargaining date, tentative agreement, ratification vote or return-to-work plan is confirmed.",
-        "impact": "Reduced-capacity copper production and possible downstream handling effects continue. The renewed monetary impasse increases duration risk, but no Volkswagen-specific supply interruption is verified.",
-        "lastChecked": "2026-12-21",
+        "status": "Strike continues; union prepares renewed legal and public pressure",
+        "summary": "More than 1,200 workers remain on strike at Highland Valley Copper. With no new bargaining date after talks stalled over pensions and monetary terms, USW Local 7619 says it is reviving labour-board complaints and other pressure measures. Both sides say they remain willing to bargain through the holidays, but no tentative agreement, ratification vote or return-to-work plan is confirmed.",
+        "impact": "Reduced-capacity copper production and possible downstream handling effects continue. Renewed legal and public pressure increases duration risk, but no Volkswagen-specific supply interruption is verified.",
+        "lastChecked": "2026-12-22",
         "reviewedAt": "2026-11-11T14:02:00+01:00",
         "sources": [
+          {
+            "name": "Castanet · HVC union plans renewed pressure after talks stall",
+            "url": "https://www.castanetkamloops.net/edition/news-story-641837-48-.htm",
+            "published": "2026-12-21"
+          },
           {
             "name": "Castanet · HVC bargaining stalls over pensions",
             "url": "https://www.castanetkamloops.net/news/Kamloops/641612/Highland-Valley-Copper-strike-talks-hit-pension-impasse-after-progress-on-safety",
@@ -214,11 +219,6 @@
             "name": "CFJC Today · HVC talks pause after fruitful week and resume 14 December",
             "url": "https://cfjctoday.com/2026/12/11/contract-talks-between-usw-7619-teck-resources-to-continue-monday-after-fruitful-week/",
             "published": "2026-12-11"
-          },
-          {
-            "name": "Castanet · HVC workers win contracting-out arbitration",
-            "url": "https://www.castanetkamloops.net/news/Kamloops/640958/Striking-Highland-Valley-Copper-workers-win-arbitration-over-contracted-work",
-            "published": "2026-12-14"
           }
         ],
         "screening": {
@@ -309,6 +309,14 @@
             "summary": "More than 1,200 workers remain on strike at Highland Valley Copper. After progress on safety, training and housekeeping, talks stalled on 17 December over Teck’s monetary offer and proposed pension concessions. Both sides say they are willing to resume, but no new bargaining date, tentative agreement, ratification vote or return-to-work plan is confirmed.",
             "sources": [
               "https://www.castanetkamloops.net/news/Kamloops/641612/Highland-Valley-Copper-strike-talks-hit-pension-impasse-after-progress-on-safety"
+            ]
+          },
+          {
+            "checked": "2026-12-22",
+            "status": "Strike enters ninth week; union prepares renewed pressure",
+            "summary": "More than 1,200 workers remain on strike at Highland Valley Copper. With no new bargaining date after talks stalled over pensions and monetary terms, USW Local 7619 says it is reviving labour-board complaints and other pressure measures. Both sides say they remain willing to bargain through the holidays, but no tentative agreement, ratification vote or return-to-work plan is confirmed.",
+            "sources": [
+              "https://www.castanetkamloops.net/edition/news-story-641837-48-.htm"
             ]
           }
         ],
@@ -6780,7 +6788,7 @@
             "published": "2026-12-11"
           }
         ],
-        "lastChecked": "2026-12-21",
+        "lastChecked": "2026-12-22",
         "screening": {
           "decision": "internal",
           "reason": "Dated protected work bans; explicitly not a work stoppage at this stage.",
@@ -6828,6 +6836,15 @@
             "sources": [
               "https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762",
               "https://www.qantas.com/en-hk/travel-information/updates"
+            ]
+          },
+          {
+            "checked": "2026-12-22",
+            "status": "Protected action continues through 27 December; no newer cancellation total verified",
+            "summary": "The protected QantasLink A220 action remains in effect through 27 December. The latest verified operational count remains at least 36 scheduled cancellations on 21 December; contingency flights reduced net disruption, but no settlement or call-off was found in the morning review.",
+            "sources": [
+              "https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762",
+              "https://www.qantas.com/en-au/travel-information/updates"
             ]
           }
         ]
@@ -7662,12 +7679,22 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "national-sector",
-        "state": "announced",
-        "status": "Airport action plan continues through 31 December; 21 December overlaps national action",
-        "label": "Announced · nationwide airport action",
-        "summary": "ATE-ANAC reconfirmed its nationwide action at 24 airports from 17 through 31 December after answering the government’s minimum-service objections. The programme includes partial operational stoppages, full administrative and training stoppages, strict ground-operation checks and workplace assemblies. The union says at least 75% of flights and essential services will be protected; this is not a blanket airport shutdown.",
-        "impact": "Up to 25% of scheduled operations could face delays or changes at the 24 listed airports, subject to the union’s still-developing flight schedule. Public, medical, emergency, humanitarian and single-daily-frequency flights remain exempt.",
+        "state": "postponed",
+        "status": "Remaining 22–31 December airport action suspended under mandatory conciliation",
+        "label": "Postponed · airport action",
+        "summary": "ATE-ANAC suspended the remaining airport action planned for 22–31 December after the government imposed 15 days of mandatory conciliation from midnight on 22 December. The union says it will comply and attend a 4 January hearing. Earlier action in the programme is preserved in history; the remaining Christmas and New Year schedule is not proceeding during conciliation.",
+        "impact": "The immediate holiday-period risk to the named airport schedule is suspended. The dispute remains open, but no replacement strike date has been announced.",
         "sources": [
+          {
+            "name": "Diario Río Negro · mandatory conciliation suspends airport action",
+            "url": "https://www.rionegro.com.ar/gremios/vuelos-en-las-fiestas-el-gobierno-dicto-la-conciliacion-obligatoria-y-suspendio-el-paro-de-ate-4844526/",
+            "published": "2026-12-21"
+          },
+          {
+            "name": "Mensajero · ATE-ANAC suspends 22–31 December action",
+            "url": "https://mensajero.com.ar/transporte/ate-anac-suspendio-el-paro-en-aeropuertos-para-las-fiestas_a6b298e6b33ccd8048bb491f5",
+            "published": "2026-12-21"
+          },
           {
             "name": "Redacción Chubut · ATE-ANAC reconfirms 17–31 December airport action",
             "url": "https://redaccionchubut.com/2026/12/17/ate-informara-vuelos-afectados-paro-24-aeropuertos/",
@@ -7699,7 +7726,7 @@
             "published": "2026-12-15"
           }
         ],
-        "lastChecked": "2026-12-21",
+        "lastChecked": "2026-12-22",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed nationwide aviation-sector industrial-action plan.",
@@ -7736,6 +7763,15 @@
             "summary": "ATE-ANAC reconfirmed its nationwide action at 24 airports from 17 through 31 December after answering the government’s minimum-service objections. The programme includes partial operational stoppages, full administrative and training stoppages, strict ground-operation checks and workplace assemblies. The union says at least 75% of flights and essential services will be protected; this is not a blanket airport shutdown.",
             "sources": [
               "https://redaccionchubut.com/2026/12/17/ate-informara-vuelos-afectados-paro-24-aeropuertos/"
+            ]
+          },
+          {
+            "checked": "2026-12-22",
+            "status": "Remaining 22–31 December programme suspended by mandatory conciliation",
+            "summary": "ATE-ANAC suspended the remaining airport action planned for 22–31 December after the government imposed 15 days of mandatory conciliation from midnight on 22 December. The union says it will comply and attend a 4 January hearing. Earlier action in the programme is preserved in history; the remaining Christmas and New Year schedule is not proceeding during conciliation.",
+            "sources": [
+              "https://mensajero.com.ar/transporte/ate-anac-suspendio-el-paro-en-aeropuertos-para-las-fiestas_a6b298e6b33ccd8048bb491f5",
+              "https://www.rionegro.com.ar/gremios/vuelos-en-las-fiestas-el-gobierno-dicto-la-conciliacion-obligatoria-y-suspendio-el-paro-de-ate-4844526/"
             ]
           }
         ]
@@ -8540,12 +8576,17 @@
         "category": "strike",
         "relevance": "nationwide",
         "scope": "national-sector",
-        "state": "ongoing",
-        "status": "24-hour nationwide public-sector strike underway on 21 December",
-        "label": "Ongoing · full-day national public-sector strike",
-        "summary": "ATE’s separate 24-hour nationwide public-sector strike is underway on 21 December, covering national, provincial and municipal administration and overlapping with the CGT’s later four-hour stoppage. Aviation-authority staff say only medical and state flights are guaranteed; actual participation and service effects are still developing.",
-        "impact": "Expected disruption includes migration, customs and port health controls, road and air-traffic administration, waste collection and other public services. Volkswagen-specific participation or direct automotive production impact is not verified.",
+        "state": "ended",
+        "status": "24-hour nationwide public-sector strike occurred and ended",
+        "label": "Ended · nationwide public sector",
+        "summary": "ATE’s separate 24-hour nationwide public-sector strike took place on 21 December and has ended. It covered national, provincial and municipal administration, included airport-access protests and aviation-authority participation, and overlapped with the CGT’s four-hour stoppage. No continuing 24-hour strike is inferred.",
+        "impact": "Public administration and airport access were affected during the day. The separate ATE-ANAC airport programme scheduled after 21 December was subsequently suspended under mandatory conciliation.",
         "sources": [
+          {
+            "name": "El País · Argentina CGT and ATE actions occurred",
+            "url": "https://elpais.com/argentina/2026-12-21/varios-sindicatos-protestan-contra-el-modelo-de-milei-que-admite-que-ha-sido-un-ano-dificil.html",
+            "published": "2026-12-21"
+          },
           {
             "name": "ATE · official 24-hour national public-sector strike call",
             "url": "https://ate.org.ar/261215-paro-nacional/",
@@ -8557,7 +8598,7 @@
             "published": "2026-12-17"
           }
         ],
-        "lastChecked": "2026-12-21",
+        "lastChecked": "2026-12-22",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated 24-hour national-sector strike; kept separate from the CGT four-hour nationwide call.",
@@ -8570,6 +8611,14 @@
             "summary": "ATE’s separate 24-hour nationwide public-sector strike is underway on 21 December, covering national, provincial and municipal administration and overlapping with the CGT’s later four-hour stoppage. Aviation-authority staff say only medical and state flights are guaranteed; actual participation and service effects are still developing.",
             "sources": [
               "https://ate.org.ar/261215-paro-nacional/"
+            ]
+          },
+          {
+            "checked": "2026-12-22",
+            "status": "24-hour nationwide public-sector strike occurred and ended",
+            "summary": "ATE’s separate 24-hour nationwide public-sector strike took place on 21 December and has ended. It covered national, provincial and municipal administration, included airport-access protests and aviation-authority participation, and overlapped with the CGT’s four-hour stoppage. No continuing 24-hour strike is inferred.",
+            "sources": [
+              "https://elpais.com/argentina/2026-12-21/varios-sindicatos-protestan-contra-el-modelo-de-milei-que-admite-que-ha-sido-un-ano-dificil.html"
             ]
           }
         ]
@@ -8587,11 +8636,16 @@
         "relevance": "nationwide",
         "scope": "nationwide",
         "state": "ended",
-        "status": "Four-hour nationwide stoppage occurred and ended",
+        "status": "Four-hour nationwide stoppage occurred and ended; no new date announced",
         "label": "Ended · nationwide four-hour stoppage",
-        "summary": "The CGT’s four-hour nationwide workplace stoppage ran from 10:00 to 14:00 local time on 21 December, with aviation, freight, banking, industrial and other participating unions. UTA buses remained outside the call, and coverage was uneven by sector. The action is separate from ATE’s 24-hour public-sector strike, which continued through the day.",
+        "summary": "The CGT’s four-hour nationwide workplace stoppage ran from 10:00 to 14:00 local time on 21 December and ended. Participation was uneven: aviation, banking, industry, health and some metro services were affected, while UTA buses and the main rail unions did not join. CGT leaders warned that further action was possible but announced no new strike date.",
         "impact": "The action disrupted aviation, banking, freight and parts of industry during the four-hour window, while buses continued operating. No Volkswagen-specific production loss has been verified.",
         "sources": [
+          {
+            "name": "elDiarioAR · CGT stoppage ended; uneven participation",
+            "url": "https://www.eldiarioar.com/politica/termino-paro-cgt-central-obrera-advirtio-profundizar-medidas-fuerza_1_13752246.html",
+            "published": "2026-12-21"
+          },
           {
             "name": "TN · CGT four-hour stoppage underway nationwide",
             "url": "https://tn.com.ar/politica/2026/12/21/la-cgt-realiza-un-paro-de-cuatro-horas-bajo-la-presion-de-los-gremios-que-reclaman-medidas-mas-duras/",
@@ -8638,7 +8692,7 @@
             "published": "2026-12-15"
           }
         ],
-        "lastChecked": "2026-12-21",
+        "lastChecked": "2026-12-22",
         "screening": {
           "decision": "internal",
           "reason": "Dated nationwide cessation of work.",
@@ -8677,6 +8731,14 @@
             "summary": "The CGT’s four-hour nationwide workplace stoppage ran from 10:00 to 14:00 local time on 21 December, with aviation, freight, banking, industrial and other participating unions. UTA buses remained outside the call, and coverage was uneven by sector. The action is separate from ATE’s 24-hour public-sector strike, which continued through the day.",
             "sources": [
               "https://tn.com.ar/politica/2026/12/21/la-cgt-realiza-un-paro-de-cuatro-horas-bajo-la-presion-de-los-gremios-que-reclaman-medidas-mas-duras/"
+            ]
+          },
+          {
+            "checked": "2026-12-22",
+            "status": "Action ended with uneven participation; no new date announced",
+            "summary": "The CGT’s four-hour nationwide workplace stoppage ran from 10:00 to 14:00 local time on 21 December and ended. Participation was uneven: aviation, banking, industry, health and some metro services were affected, while UTA buses and the main rail unions did not join. CGT leaders warned that further action was possible but announced no new strike date.",
+            "sources": [
+              "https://www.eldiarioar.com/politica/termino-paro-cgt-central-obrera-advirtio-profundizar-medidas-fuerza_1_13752246.html"
             ]
           }
         ]
@@ -8834,11 +8896,16 @@
         "category": "strike",
         "relevance": "logistics",
         "region": "Asia",
-        "status": "48-hour statewide commercial-transport shutdown remains called for 22–23 December",
-        "label": "Announced · statewide commercial transport",
-        "summary": "The All Assam Motor Transport Association announced a conditional 48-hour statewide chakka bandh for 22–23 December if the state government does not resolve disputes over vehicle-location tracking devices, speed limiters, installation costs, fitness certification and related enforcement within seven days. This replaces the earlier unconfirmed warning of resumption from 14 December.",
-        "impact": "Potential statewide disruption to commercial passenger and freight transport in Assam. No Volkswagen-specific exposure or production impact has been verified.",
+        "status": "22–23 December shutdown suspended after written government commitment",
+        "label": "Postponed · statewide transport",
+        "summary": "AAMTA suspended the planned 48-hour statewide commercial-transport shutdown before its 22 December start after Assam transport officials gave a written commitment to address the remaining demands by 10 January. Commercial vehicles are expected to operate on 22–23 December. The 10 January commitment is a review deadline, not a replacement strike date.",
+        "impact": "The immediate passenger and freight disruption was averted. The dispute remains unresolved pending implementation by 10 January; no Volkswagen-specific exposure is identified.",
         "sources": [
+          {
+            "name": "Pratidin Time · Assam 22–23 December strike suspended",
+            "url": "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/assam-transport-strike-suspended-government-assurance-12934387",
+            "published": "2026-12-21"
+          },
           {
             "name": "Asomiya Pratidin · AAMTA announces conditional 48-hour shutdown from 22 December",
             "url": "https://www.asomiyapratidin.in/homepage/aamta-pressmeet-breaking-12909013",
@@ -8855,15 +8922,112 @@
             "published": "2026-12-17"
           }
         ],
-        "state": "announced",
-        "lastChecked": "2026-12-21",
+        "state": "postponed",
+        "lastChecked": "2026-12-22",
         "scope": "subnational",
         "screening": {
           "decision": "monitor",
           "reason": "A dated statewide commercial-transport strike call is confirmed; cancellation or settlement remains possible.",
           "exposureVerified": false
         },
-        "evidenceHistory": []
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-22",
+            "status": "22–23 December shutdown suspended before start",
+            "summary": "AAMTA suspended the planned 48-hour statewide commercial-transport shutdown before its 22 December start after Assam transport officials gave a written commitment to address the remaining demands by 10 January. Commercial vehicles are expected to operate on 22–23 December. The 10 January commitment is a review deadline, not a replacement strike date.",
+            "sources": [
+              "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/assam-transport-strike-suspended-government-assurance-12934387"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "senegal-and-gueusseum-health-strike-20261222",
+        "date": "2026-12-22",
+        "endDate": "2026-12-24",
+        "title": "Senegal: And Gueusseum 72-hour national health strike",
+        "company": "ASAS And Gueusseum",
+        "site": "Health and social-care facilities nationwide",
+        "country": "Senegal",
+        "region": "Africa",
+        "category": "strike",
+        "relevance": "nationwide",
+        "scope": "national-sector",
+        "state": "ongoing",
+        "status": "72-hour national health strike scheduled for 22–24 December",
+        "label": "Ongoing · national health sector",
+        "summary": "ASAS And Gueusseum called a 72-hour total strike across Senegal’s health and social-care sector for 22–24 December, alongside data withholding and programme boycotts. This is a separate union programme that overlaps with F2S’s confirmed 23–24 December call; the overlapping dates are not treated as additive disruption.",
+        "impact": "Nationwide health and social-care disruption is possible subject to emergency coverage. No automotive or Volkswagen exposure is identified.",
+        "sources": [
+          {
+            "name": "Madar · And Gueusseum announces 72-hour national health strike",
+            "url": "https://eng.madar.mr/senegal/senegal-and-gueusseum-72-hour-health-strike-minister-ibrahima-sy-persona-non-grata-20261220",
+            "published": "2026-12-20"
+          },
+          {
+            "name": "Seneweb · And Gueusseum 22–24 December strike programme",
+            "url": "https://seneweb.com/en/news/Sante/brassards-noirs-greve-et-retention-de-donnees-le-nouveau-bras-de-fer-dand-gueusseum-avec-le-ministere-de-la-sante_n_999006928.html",
+            "published": "2026-12-20"
+          }
+        ],
+        "lastChecked": "2026-12-22",
+        "screening": {
+          "decision": "internal",
+          "reason": "Dated nationwide sector strike call by a distinct union alliance.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-22",
+            "status": "72-hour national health strike begins 22 December",
+            "summary": "ASAS And Gueusseum announced a total national health-sector strike for 22–24 December, overlapping a separate F2S call on 23–24 December.",
+            "sources": [
+              "https://eng.madar.mr/senegal/senegal-and-gueusseum-72-hour-health-strike-minister-ibrahima-sy-persona-non-grata-20261220",
+              "https://seneweb.com/en/news/Sante/brassards-noirs-greve-et-retention-de-donnees-le-nouveau-bras-de-fer-dand-gueusseum-avec-le-ministere-de-la-sante_n_999006928.html"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "us-sutter-health-20261222",
+        "date": "2026-12-22",
+        "endDate": "2026-12-23",
+        "title": "Northern California: Sutter nurses and health workers’ one-day strike",
+        "company": "Sutter Health / CNA-CHEU",
+        "site": "15 Northern California facilities",
+        "country": "United States",
+        "region": "North America",
+        "category": "strike",
+        "relevance": "industry",
+        "scope": "multi-site",
+        "state": "announced",
+        "status": "One-day strike called from 07:00 on 22 December to 06:59 on 23 December",
+        "label": "Announced · multi-site health sector",
+        "summary": "More than 10,000 nurses and health workers represented by CNA and CHEU are called to a one-day strike at 15 Sutter Health facilities from 07:00 on 22 December to 06:59 on 23 December local time. The dispute concerns staffing, meal and rest breaks, and limits on shift cancellations.",
+        "impact": "Regional hospital operations may be affected subject to continuity arrangements. No automotive, logistics or Volkswagen exposure is identified.",
+        "sources": [
+          {
+            "name": "National Nurses United · 15-facility Sutter strike call",
+            "url": "https://www.nationalnursesunited.org/press/norcal-sutter-nurses-and-health-care-workers-to-hold-one-day-strike-on-dec-22",
+            "published": "2026-12-15"
+          }
+        ],
+        "lastChecked": "2026-12-22",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed dated multi-site sector strike call.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-22",
+            "status": "One-day strike called at 15 facilities",
+            "summary": "CNA and CHEU called members at 15 Northern California Sutter facilities to strike for 24 hours from 07:00 on 22 December.",
+            "sources": [
+              "https://www.nationalnursesunited.org/press/norcal-sutter-nurses-and-health-care-workers-to-hold-one-day-strike-on-dec-22"
+            ]
+          }
+        ]
       },
       {
         "id": "australia-armaguard-20261223",
@@ -8878,11 +9042,16 @@
         "relevance": "logistics",
         "scope": "national-sector",
         "state": "announced",
-        "status": "Strike called for 23 December unless back pay is received by 22 December",
+        "status": "Conditional 23 December strike remains announced; payment confirmation pending",
         "label": "Announced · conditional national transport strike",
-        "summary": "Armaguard cash-in-transit workers are reported to have called nationwide strike action for 23 December over unpaid back pay. The action is conditional: the union says it will be halted if workers receive the owed entitlements by 22 December. This is separate from the completed four-hour national stoppage on 4 December.",
+        "summary": "Armaguard cash-in-transit workers have notified a nationwide 24-hour stoppage for 23 December plus an overtime ban, but the union says the protected action will be withdrawn once the promised 4.3% pay rise and back pay reach workers’ accounts. An interim funding deal exists; the morning review found no confirmation that payment had arrived or that the notice had been withdrawn.",
         "impact": "A stoppage could interrupt cash deliveries to banks and retailers immediately before Christmas. It is not automotive freight, and no Volkswagen exposure is identified.",
         "sources": [
+          {
+            "name": "AFR · Armaguard 24-hour stoppage remains conditional on back-pay receipt",
+            "url": "https://www.afr.com/work-and-careers/workplace/pre-christmas-strike-threat-could-add-to-cyberattack-cash-woes-20261218-p61nh1",
+            "published": "2026-12-18"
+          },
           {
             "name": "News.com.au · Armaguard strike threatened for 23 December",
             "url": "https://www.news.com.au/finance/work/christmas-cash-deliveries-at-risk-as-armaguard-workers-threaten-strike-over-back-pay/news-story/43f6fb9e1475db7adcb8b18b327510e9",
@@ -8894,7 +9063,7 @@
             "published": "2026-12-01"
           }
         ],
-        "lastChecked": "2026-12-21",
+        "lastChecked": "2026-12-22",
         "screening": {
           "decision": "internal",
           "reason": "Dated conditional nationwide logistics-sector strike call.",
@@ -8908,6 +9077,15 @@
             "sources": [
               "https://www.news.com.au/finance/work/christmas-cash-deliveries-at-risk-as-armaguard-workers-threaten-strike-over-back-pay/news-story/43f6fb9e1475db7adcb8b18b327510e9",
               "https://www.twu.com.au/press/nationwide-cash-transport-strikes-on-friday-as-workers-caught-in-crossfire-of-banks-vs-armaguard-war/"
+            ]
+          },
+          {
+            "checked": "2026-12-22",
+            "status": "Conditional strike remains announced; no withdrawal confirmation found",
+            "summary": "Armaguard cash-in-transit workers have notified a nationwide 24-hour stoppage for 23 December plus an overtime ban, but the union says the protected action will be withdrawn once the promised 4.3% pay rise and back pay reach workers’ accounts. An interim funding deal exists; the morning review found no confirmation that payment had arrived or that the notice had been withdrawn.",
+            "sources": [
+              "https://www.afr.com/work-and-careers/workplace/pre-christmas-strike-threat-could-add-to-cyberattack-cash-woes-20261218-p61nh1",
+              "https://www.news.com.au/finance/work/christmas-cash-deliveries-at-risk-as-armaguard-workers-threaten-strike-over-back-pay/news-story/43f6fb9e1475db7adcb8b18b327510e9"
             ]
           }
         ]
@@ -9071,7 +9249,7 @@
         "state": "announced",
         "status": "Nationwide 48-hour strike called for 23–24 December",
         "label": "Announced · national health sector",
-        "summary": "F2S called a nationwide 48-hour strike across health and social-care facilities for 23–24 December. Its wider programme began with a national vaccination-activity boycott on 21 December and includes continued information withholding; later rallies and any future notice remain separate milestones rather than additional confirmed strike days.",
+        "summary": "F2S’s nationwide 48-hour strike across health and social-care facilities remains called for 23–24 December. Its wider programme began with a vaccination-activity boycott on 21 December. A separate ASAS And Gueusseum action covers 22–24 December; the overlapping dates are tracked separately and are not summed as independent nationwide shutdowns.",
         "impact": "National health and social-care services may be disrupted, subject to emergency coverage. No automotive or Volkswagen exposure is identified.",
         "sources": [
           {
@@ -9085,7 +9263,7 @@
             "published": "2026-12-16"
           }
         ],
-        "lastChecked": "2026-12-21",
+        "lastChecked": "2026-12-22",
         "screening": {
           "decision": "internal",
           "reason": "Dated nationwide sector strike call.",
@@ -9096,6 +9274,15 @@
             "checked": "2026-12-21",
             "status": "Nationwide 48-hour health and social-care strike called",
             "summary": "F2S announced a national strike for 23–24 December following a vaccination-activity boycott beginning 21 December.",
+            "sources": [
+              "https://actusen.sn/sante-la-f2s-decline-son-nouveau-plan-daction-pour-la-satisfaction-de-ses-revendications/",
+              "https://www.pressafrik.com/Sante-et-action-sociale-la-F2S-lance-un-calendrier-de-mobilisation-des-le-21-decembre-avec-un-boycott-vaccinal-et-une_a316205.amp.html"
+            ]
+          },
+          {
+            "checked": "2026-12-22",
+            "status": "23–24 December call remains announced; overlaps distinct ASAS programme",
+            "summary": "F2S’s nationwide 48-hour strike across health and social-care facilities remains called for 23–24 December. Its wider programme began with a vaccination-activity boycott on 21 December. A separate ASAS And Gueusseum action covers 22–24 December; the overlapping dates are tracked separately and are not summed as independent nationwide shutdowns.",
             "sources": [
               "https://actusen.sn/sante-la-f2s-decline-son-nouveau-plan-daction-pour-la-satisfaction-de-ses-revendications/",
               "https://www.pressafrik.com/Sante-et-action-sociale-la-F2S-lance-un-calendrier-de-mobilisation-des-le-21-decembre-avec-un-boycott-vaccinal-et-une_a316205.amp.html"
@@ -10617,17 +10804,17 @@
     "coverage": [
       {
         "region": "Europe",
-        "checkedAt": "2026-12-21",
-        "note": "Evening review: IG Metall’s Volkswagen bargaining committee unanimously cleared warning strikes from early January, but dates and sites remain unannounced; the decision is recorded as a milestone and undated risk. Portugal’s CP programme is ongoing with confirmed Lisbon cancellations. France’s 21 December health-sector notice window elapsed; no new France-wide interprofessional call was verified.",
+        "checkedAt": "2026-12-22",
+        "note": "Morning review: IG Metall’s Volkswagen warning-strike decision remains an undated January risk with no site or action date announced. Portugal rail action continues; no new France-wide interprofessional call or material European automotive settlement was verified.",
         "sources": [
-          {
-            "name": "IG Metall BBS · VW committee unanimously clears warning strikes",
-            "url": "https://berlin-brandenburg-sachsen.igmetall.de/aktuell/meldungen",
-            "published": "2026-12-21"
-          },
           {
             "name": "Reuters · VW committee recommends January warning strikes",
             "url": "https://www.reuters.com/business/world-at-work/ig-metalls-bargaining-committee-paves-way-strikes-volkswagen-2026-12-21/",
+            "published": "2026-12-21"
+          },
+          {
+            "name": "IG Metall BBS · VW committee unanimously clears warning strikes",
+            "url": "https://berlin-brandenburg-sachsen.igmetall.de/aktuell/meldungen",
             "published": "2026-12-21"
           },
           {
@@ -10699,9 +10886,19 @@
       },
       {
         "region": "North America",
-        "checkedAt": "2026-12-21",
-        "note": "Evening review: Highland Valley Copper remains on strike with talks stalled over pensions and monetary terms. Trigon’s Prince Rupert terminal dispute ended after a six-year agreement was ratified and workers returned from 20 December. No new US, Canadian or Mexican nationwide automotive strike call was verified.",
+        "checkedAt": "2026-12-22",
+        "note": "Morning review: Highland Valley Copper remains on strike into its ninth week and the union is reviving pressure measures; no bargaining date or settlement is confirmed. A one-day Sutter Health strike is called at 15 Northern California facilities. No new North American VW-specific action was verified.",
         "sources": [
+          {
+            "name": "Castanet · HVC union plans renewed pressure after talks stall",
+            "url": "https://www.castanetkamloops.net/edition/news-story-641837-48-.htm",
+            "published": "2026-12-21"
+          },
+          {
+            "name": "National Nurses United · 15-facility Sutter strike call",
+            "url": "https://www.nationalnursesunited.org/press/norcal-sutter-nurses-and-health-care-workers-to-hold-one-day-strike-on-dec-22",
+            "published": "2026-12-15"
+          },
           {
             "name": "Trigon · six-year agreement ends terminal labour dispute",
             "url": "https://www.trigonbc.com/trigon-pacific-terminals-reaches-new-agreement-with-ilwu-local-523a/",
@@ -10765,24 +10962,34 @@
             "name": "ALPA · Porter pilots authorize strike if talks fail",
             "url": "https://www.alpa.org/press-room/2026/12/porter-pilots-vote-to-authorize-strike",
             "published": "2026-12-04"
-          },
-          {
-            "name": "Castanet · HVC bargaining reports progress and possible weekend extension",
-            "url": "https://www.castanetkamloops.net/news/Kamloops/640733/Highland-Valley-Copper-union-reports-progress-after-resumption-of-contract-talks",
-            "published": "2026-12-10"
-          },
-          {
-            "name": "CFJC Today · HVC bargaining resumes 14 December",
-            "url": "https://cfjctoday.com/2026/12/11/contract-talks-between-usw-7619-teck-resources-to-continue-monday-after-fruitful-week/",
-            "published": "2026-12-11"
           }
         ]
       },
       {
         "region": "South America",
-        "checkedAt": "2026-12-21",
-        "note": "Evening review: the CGT four-hour Argentine nationwide stoppage occurred and ended on 21 December, while ATE’s separate 24-hour public-sector strike continued through the day. The airport action plan remains open through 31 December. No new VW-linked South American strike call was verified.",
+        "checkedAt": "2026-12-22",
+        "note": "Morning review: Argentina’s CGT four-hour and ATE 24-hour national actions ended on 21 December. Mandatory conciliation suspended the remaining ATE-ANAC airport programme for 22–31 December, with a hearing set for 4 January. No new VW-linked South American call was verified.",
         "sources": [
+          {
+            "name": "Mensajero · ATE-ANAC suspends 22–31 December action",
+            "url": "https://mensajero.com.ar/transporte/ate-anac-suspendio-el-paro-en-aeropuertos-para-las-fiestas_a6b298e6b33ccd8048bb491f5",
+            "published": "2026-12-21"
+          },
+          {
+            "name": "Diario Río Negro · mandatory conciliation suspends airport action",
+            "url": "https://www.rionegro.com.ar/gremios/vuelos-en-las-fiestas-el-gobierno-dicto-la-conciliacion-obligatoria-y-suspendio-el-paro-de-ate-4844526/",
+            "published": "2026-12-21"
+          },
+          {
+            "name": "elDiarioAR · CGT stoppage ended; uneven participation",
+            "url": "https://www.eldiarioar.com/politica/termino-paro-cgt-central-obrera-advirtio-profundizar-medidas-fuerza_1_13752246.html",
+            "published": "2026-12-21"
+          },
+          {
+            "name": "El País · Argentina CGT and ATE actions occurred",
+            "url": "https://elpais.com/argentina/2026-12-21/varios-sindicatos-protestan-contra-el-modelo-de-milei-que-admite-que-ha-sido-un-ano-dificil.html",
+            "published": "2026-12-21"
+          },
           {
             "name": "TN · CGT four-hour stoppage underway nationwide",
             "url": "https://tn.com.ar/politica/2026/12/21/la-cgt-realiza-un-paro-de-cuatro-horas-bajo-la-presion-de-los-gremios-que-reclaman-medidas-mas-duras/",
@@ -10837,34 +11044,19 @@
             "name": "La Patria · talks accepted while strike continues",
             "url": "https://lapatria.bo/enfoque-nacional/gestion/choferes-aceptan-dialogar-viernes-mantienen-paro/",
             "published": "2026-12-03"
-          },
-          {
-            "name": "Unitel · Bolivia action weakens but remains active",
-            "url": "https://unitel.bo/noticias/economia/el-paro-del-transporte-se-debilita-en-las-ciudades-de-la-paz-y-el-alto-pero-no-hay-viajes-hacia-otros-departamentos-OD25267768",
-            "published": "2026-12-04"
-          },
-          {
-            "name": "TN · CGT fixes four-hour nationwide stoppage for 21 December",
-            "url": "https://tn.com.ar/politica/2026/12/03/empezo-la-reunion-de-la-cgt-para-definir-la-fecha-y-la-modalidad-del-paro-contra-el-gobierno-de-javier-milei/",
-            "published": "2026-12-03"
-          },
-          {
-            "name": "RTVU / ABC · Bolivia strike enters second week with three roadblocks",
-            "url": "https://rtvu.uto.edu.bo/2026/12/07/transporte-inicia-su-segunda-semana-de-paro-con-tres-puntos-de-bloqueo-en-santa-cruz/",
-            "published": "2026-12-07"
-          },
-          {
-            "name": "Ciudad Prensa · national drivers suspend protests after government agreement",
-            "url": "https://ciudadprensa.com/nacional/transportistas-llegan-a-un-acuerdo-con-el-gobierno-y-suspenden-sus-protestas/",
-            "published": "2026-12-08"
           }
         ]
       },
       {
         "region": "Asia",
-        "checkedAt": "2026-12-21",
-        "note": "Evening review: Assam’s statewide commercial-transport shutdown remains called for 22–23 December, with no verified cancellation or settlement. KORAIL remains suspended after its tentative agreement, and no new confirmed automotive or Volkswagen-linked call was found elsewhere in Asia.",
+        "checkedAt": "2026-12-22",
+        "note": "Morning review: Assam’s planned 22–23 December statewide commercial-transport shutdown was suspended before it began after a written government commitment through 10 January. No new confirmed Asian automotive or Volkswagen-linked strike call was verified.",
         "sources": [
+          {
+            "name": "Pratidin Time · Assam 22–23 December strike suspended",
+            "url": "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/assam-transport-strike-suspended-government-assurance-12934387",
+            "published": "2026-12-21"
+          },
           {
             "name": "Times of India · Assam shutdown remains called",
             "url": "https://timesofindia.indiatimes.com/city/guwahati/commercial-vehicles-to-stay-off-roads-on-dec-22-23-in-assam/articleshow/136801741.cms",
@@ -10934,19 +11126,24 @@
             "name": "MoneyToday · union suspends walkout and planned rallies after tentative agreement",
             "url": "https://www.mt.co.kr/amp/estate/2026/12/10/2026120923584218511",
             "published": "2026-12-09"
-          },
-          {
-            "name": "NorthEast Now · Assam strike suspension and resumption warning",
-            "url": "https://nenow.in/north-east-news/assam/assam-transport-association-withdraws-statewide-strike-gives-government-until-december-11-to-meet-demands.html",
-            "published": "2026-11-27"
           }
         ]
       },
       {
         "region": "Africa",
-        "checkedAt": "2026-12-21",
-        "note": "Evening review: Senegal’s F2S called a nationwide health and social-care strike for 23–24 December after a vaccination boycott began on 21 December. Kenya’s KAWU/KCAA aviation strike remains suspended until 8 January. No new African automotive or Volkswagen-linked call was verified.",
+        "checkedAt": "2026-12-22",
+        "note": "Morning review: ASAS And Gueusseum’s separate 72-hour Senegal health strike covers 22–24 December and overlaps F2S’s 23–24 December call; the two are not double-counted. Kenya’s aviation strike remains suspended until 8 January. No new African automotive or VW-linked call was verified.",
         "sources": [
+          {
+            "name": "Madar · And Gueusseum announces 72-hour national health strike",
+            "url": "https://eng.madar.mr/senegal/senegal-and-gueusseum-72-hour-health-strike-minister-ibrahima-sy-persona-non-grata-20261220",
+            "published": "2026-12-20"
+          },
+          {
+            "name": "Seneweb · And Gueusseum 22–24 December strike programme",
+            "url": "https://seneweb.com/en/news/Sante/brassards-noirs-greve-et-retention-de-donnees-le-nouveau-bras-de-fer-dand-gueusseum-avec-le-ministere-de-la-sante_n_999006928.html",
+            "published": "2026-12-20"
+          },
           {
             "name": "Actusen · F2S announces nationwide 48-hour health strike",
             "url": "https://actusen.sn/sante-la-f2s-decline-son-nouveau-plan-daction-pour-la-satisfaction-de-ses-revendications/",
@@ -11011,24 +11208,24 @@
             "name": "The Star Kenya · KAWU notice deadline",
             "url": "https://www.the-star.co.ke/news/2026-12-11-kawu-threatens-fresh-strike-as-talks-with-kcaa-stall",
             "published": "2026-12-11"
-          },
-          {
-            "name": "FrontPage Africa · Liberia nationwide transport shutdown",
-            "url": "https://frontpageafricaonline.com/liberia-faces-nationwide-transport-shutdown-as-union-protests-police-checkpoints-ticketing-practices/",
-            "published": "2026-12-14"
-          },
-          {
-            "name": "The People News · Liberia 06:00–18:00 transport withdrawal",
-            "url": "https://thepeoplenewsonline.com/fifth-protest-in-less-than-2yr-the-same-anger-commercial-drivers-set-to-strike-again/",
-            "published": "2026-12-14"
           }
         ]
       },
       {
         "region": "Australia / Oceania",
-        "checkedAt": "2026-12-21",
-        "note": "Evening review: QantasLink A220 protected action continues through 27 December, with at least 36 flights cancelled by Monday morning. A conditional nationwide Armaguard cash-transport strike is called for 23 December unless owed back pay is received by 22 December. No new automotive or Volkswagen-linked call was verified.",
+        "checkedAt": "2026-12-22",
+        "note": "Morning review: QantasLink A220 protected action continues through 27 December. Armaguard’s 23 December cash-transport stoppage remains conditional on receipt of promised back pay; no withdrawal confirmation was found. No new automotive or Volkswagen-linked call was verified.",
         "sources": [
+          {
+            "name": "AFR · Armaguard 24-hour stoppage remains conditional on back-pay receipt",
+            "url": "https://www.afr.com/work-and-careers/workplace/pre-christmas-strike-threat-could-add-to-cyberattack-cash-woes-20261218-p61nh1",
+            "published": "2026-12-18"
+          },
+          {
+            "name": "Qantas · A220 industrial-action travel update",
+            "url": "https://www.qantas.com/en-au/travel-information/updates",
+            "published": "2026-12-18"
+          },
           {
             "name": "ABC News · at least 36 QantasLink flights cancelled",
             "url": "https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762",
@@ -11093,23 +11290,13 @@
             "name": "Transport Workers’ Union · QantasLink pilot action from 11 December",
             "url": "https://www.twu.com.au/press/all-qantas-group-pilot-unions-to-take-action-as-joyce-era-tactics-at-airline-remain/",
             "published": "2026-12-08"
-          },
-          {
-            "name": "Transport Workers’ Union · Border Express NSW strike notice",
-            "url": "https://www.twu.com.au/wp-content/uploads/2026/12/BEX-NSW-Strike.pdf",
-            "published": "2026-12-07"
-          },
-          {
-            "name": "Kalkine · QantasLink A220 work bans begin",
-            "url": "https://kalkine.com.au/news/travel/qantas-airways-asxqan-how-will-a220-pilot-work-bans-affect-qantaslink",
-            "published": "2026-12-11"
           }
         ]
       }
     ],
-    "coverageNote": "Full six-region evening review completed on 21 December 2026 with separate national, transport/logistics and automotive/VW-supplier passes. Verification dates were advanced only for reviewed records; incomplete older records retain their prior dates.",
-    "refreshStatus": "Evening review refreshed 21 December: VW committee clears January warning strikes without dates; Argentina CGT action ended; QantasLink cancellations confirmed; Trigon settled; Senegal and Armaguard calls added.",
-    "dailyTime": "19:00 Europe/Prague",
+    "coverageNote": "Full six-region morning review completed on 22 December 2026 with separate national, transport/logistics and automotive/VW-supplier passes. Prior dates remain unchanged where fresh verification was incomplete.",
+    "refreshStatus": "Morning review refreshed 22 December: Assam and ATE-ANAC actions suspended; Argentina’s 21 December strikes ended; HVC pressure escalates; Senegal and Sutter calls added; Armaguard remains conditional.",
+    "dailyTime": "07:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -13496,6 +13683,76 @@
         "url": "https://ca.finance.yahoo.com/news/trigon-reaches-deal-striking-workers-032430870.html",
         "published": "2026-12-19",
         "region": "North America",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Pratidin Time · Assam 22–23 December strike suspended",
+        "url": "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/assam-transport-strike-suspended-government-assurance-12934387",
+        "published": "2026-12-21",
+        "region": "Asia",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Mensajero · ATE-ANAC suspends 22–31 December action",
+        "url": "https://mensajero.com.ar/transporte/ate-anac-suspendio-el-paro-en-aeropuertos-para-las-fiestas_a6b298e6b33ccd8048bb491f5",
+        "published": "2026-12-21",
+        "region": "South America",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Diario Río Negro · mandatory conciliation suspends airport action",
+        "url": "https://www.rionegro.com.ar/gremios/vuelos-en-las-fiestas-el-gobierno-dicto-la-conciliacion-obligatoria-y-suspendio-el-paro-de-ate-4844526/",
+        "published": "2026-12-21",
+        "region": "South America",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "El País · Argentina CGT and ATE actions occurred",
+        "url": "https://elpais.com/argentina/2026-12-21/varios-sindicatos-protestan-contra-el-modelo-de-milei-que-admite-que-ha-sido-un-ano-dificil.html",
+        "published": "2026-12-21",
+        "region": "South America",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "elDiarioAR · CGT stoppage ended; uneven participation",
+        "url": "https://www.eldiarioar.com/politica/termino-paro-cgt-central-obrera-advirtio-profundizar-medidas-fuerza_1_13752246.html",
+        "published": "2026-12-21",
+        "region": "South America",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Castanet · HVC union plans renewed pressure after talks stall",
+        "url": "https://www.castanetkamloops.net/edition/news-story-641837-48-.htm",
+        "published": "2026-12-21",
+        "region": "North America",
+        "priority": "VW / supplier"
+      },
+      {
+        "name": "AFR · Armaguard 24-hour stoppage remains conditional on back-pay receipt",
+        "url": "https://www.afr.com/work-and-careers/workplace/pre-christmas-strike-threat-could-add-to-cyberattack-cash-woes-20261218-p61nh1",
+        "published": "2026-12-18",
+        "region": "Australia / Oceania",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "National Nurses United · 15-facility Sutter strike call",
+        "url": "https://www.nationalnursesunited.org/press/norcal-sutter-nurses-and-health-care-workers-to-hold-one-day-strike-on-dec-22",
+        "published": "2026-12-15",
+        "region": "North America",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Madar · And Gueusseum announces 72-hour national health strike",
+        "url": "https://eng.madar.mr/senegal/senegal-and-gueusseum-72-hour-health-strike-minister-ibrahima-sy-persona-non-grata-20261220",
+        "published": "2026-12-20",
+        "region": "Africa",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Seneweb · And Gueusseum 22–24 December strike programme",
+        "url": "https://seneweb.com/en/news/Sante/brassards-noirs-greve-et-retention-de-donnees-le-nouveau-bras-de-fer-dand-gueusseum-avec-le-ministere-de-la-sante_n_999006928.html",
+        "published": "2026-12-20",
+        "region": "Africa",
         "priority": "Regional / nationwide"
       }
     ]
