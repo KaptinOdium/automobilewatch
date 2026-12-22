@@ -1,5 +1,5 @@
 {
-  "expectedRevision": 65,
+  "expectedRevision": 66,
   "snapshot": {
     "asOf": "2026-12-22",
     "rangeStart": "2026-12-22",
@@ -6742,11 +6742,16 @@
         "state": "ongoing",
         "date": "2026-12-11",
         "endDate": "2026-12-27",
-        "status": "Protected work bans continue through 27 December; at least 36 flights cancelled",
+        "status": "Protected work bans continue through 27 December; about 20 net cancellations on 22 December",
         "label": "Ongoing · targeted work bans with operational impact",
-        "summary": "Around 250 National Jet Systems pilots operating QantasLink A220s are taking protected industrial action through 27 December. The protected measures include targeted work bans and sector restrictions rather than a continuous blanket walkout. At least 36 flights through Sydney, Melbourne and Brisbane were cancelled by Monday morning, with further delays, schedule changes and rebooking possible.",
-        "impact": "Confirmed cancellations now affect major-city A220 routes and holiday passenger flows. Other Qantas aircraft types are not covered; no automotive freight exposure is established.",
+        "summary": "Around 250 National Jet Systems pilots operating QantasLink A220s continue protected industrial action through 27 December. Qantas added 22 services, including larger aircraft, and reported that this limited 22 December disruption to about 20 net cancellations out of more than 660 scheduled domestic services.",
+        "impact": "Confirmed cancellations continue on A220 routes, although added mainline and Jetstar capacity reduced net disruption. Other Qantas aircraft types are not covered; no automotive freight exposure is established.",
         "sources": [
+          {
+            "name": "PS News · QantasLink action limited to about 20 net cancellations on 22 December",
+            "url": "https://psnews.com.au/national-jet-systems-a220-pilots-dispute-starting-to-affect-qantaslink-services/190693/",
+            "published": "2026-12-22"
+          },
           {
             "name": "ABC News · at least 36 QantasLink flights cancelled",
             "url": "https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762",
@@ -6845,6 +6850,14 @@
             "sources": [
               "https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762",
               "https://www.qantas.com/en-au/travel-information/updates"
+            ]
+          },
+          {
+            "checked": "2026-12-22",
+            "status": "Protected action continues; about 20 net cancellations on 22 December",
+            "summary": "Qantas added 22 replacement services and larger aircraft, limiting 22 December disruption to about 20 net cancellations while the protected A220 pilot action continues through 27 December.",
+            "sources": [
+              "https://psnews.com.au/national-jet-systems-a220-pilots-dispute-starting-to-affect-qantaslink-services/190693/"
             ]
           }
         ]
@@ -8839,6 +8852,49 @@
         ]
       },
       {
+        "id": "us-kaiser-nurses-ai-strike-20261221",
+        "date": "2026-12-21",
+        "endDate": "2026-12-23",
+        "title": "California: Kaiser nurses’ two-day strike over AI safeguards",
+        "company": "Kaiser Permanente / California Nurses Association-NNU",
+        "site": "More than 22 California facilities",
+        "country": "United States",
+        "region": "North America",
+        "category": "strike",
+        "relevance": "industry",
+        "scope": "multi-site",
+        "state": "ongoing",
+        "status": "Two-day strike ongoing until 07:00 local time on 23 December",
+        "label": "Ongoing · multi-site health sector",
+        "summary": "About 25,000 registered nurses and nurse practitioners at more than 22 Kaiser Permanente facilities in Northern and Central California and Los Angeles began a two-day strike at 07:00 on 21 December. CNA/NNU says the dispute concerns contract safeguards for clinical judgment, staffing, worker and patient data, and use of artificial intelligence.",
+        "impact": "Large multi-site California health-sector action. No automotive, freight or Volkswagen exposure is identified.",
+        "sources": [
+          {
+            "name": "National Nurses United · Kaiser two-day AI-safeguards strike",
+            "url": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-to-strike-dec-21-and-dec-22-over-unsafe-ai",
+            "published": "2026-12-18"
+          }
+        ],
+        "lastChecked": "2026-12-22",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed dated multi-site sector strike; separate from the preceding ballot and talks.",
+          "exposureVerified": false
+        },
+        "startAt": "2026-12-21T15:00:00Z",
+        "endAt": "2026-12-23T15:00:00Z",
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-22",
+            "status": "Two-day strike ongoing at more than 22 Kaiser facilities",
+            "summary": "CNA/NNU confirms approximately 25,000 RNs and NPs began a two-day strike on 21 December, scheduled to end at 07:00 local time on 23 December.",
+            "sources": [
+              "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-to-strike-dec-21-and-dec-22-over-unsafe-ai"
+            ]
+          }
+        ]
+      },
+      {
         "id": "vw-igmetall-warning-strike-decision-20261221",
         "date": "2026-12-21",
         "endDate": "2026-12-21",
@@ -8881,6 +8937,55 @@
             "sources": [
               "https://berlin-brandenburg-sachsen.igmetall.de/aktuell/meldungen",
               "https://www.reuters.com/business/world-at-work/ig-metalls-bargaining-committee-paves-way-strikes-volkswagen-2026-12-21/"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "greece-piraeus-container-20261222",
+        "date": "2026-12-22",
+        "endDate": "2026-12-23",
+        "title": "Piraeus container terminal: 24-hour warning strike at piers II and III",
+        "company": "ENEDEP / COSCO-PCT / DPort",
+        "site": "Piraeus Container Terminal piers II and III",
+        "country": "Greece",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "port terminal",
+        "state": "ongoing",
+        "status": "24-hour warning strike proceeding from 06:30 on 22 December",
+        "label": "Ongoing · container-port warning strike",
+        "summary": "ENEDEP dockworkers began a 24-hour warning strike at COSCO-operated container piers II and III at Piraeus at 06:30 local time on 22 December. The union is seeking pay increases, full-time contracts, hazardous-occupation coverage, staffing and safety measures. Reporting confirms the action was proceeding despite an employer court challenge.",
+        "impact": "Direct container-handling exposure at Piraeus piers II and III; passenger shipping and pier I are outside the confirmed scope. Automotive cargo exposure is possible but no Volkswagen or supplier shipment loss is verified.",
+        "sources": [
+          {
+            "name": "WFTU / ENEDEP · 22 December Piraeus warning strike",
+            "url": "https://www.wftucentral.org/enedep-dockworkers-union-on-tuesday-december-22-we-strike/",
+            "published": "2026-12-21"
+          },
+          {
+            "name": "EfSyn · Piraeus piers II–III strike proceeding",
+            "url": "https://www.efsyn.gr/oikonomia/1535499/kanonika-i-24ori-apergia-ton-limenergaton/",
+            "published": "2026-12-22"
+          }
+        ],
+        "lastChecked": "2026-12-22",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed dated strike at a major container terminal; exposure must be checked shipment by shipment.",
+          "exposureVerified": false
+        },
+        "startAt": "2026-12-22T04:30:00Z",
+        "endAt": "2026-12-23T04:30:00Z",
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-22",
+            "status": "24-hour strike proceeding at piers II and III",
+            "summary": "Greek reporting confirms ENEDEP members began the 24-hour warning strike at 06:30 and that the action was proceeding despite the employers’ court application.",
+            "sources": [
+              "https://www.wftucentral.org/enedep-dockworkers-union-on-tuesday-december-22-we-strike/",
+              "https://www.efsyn.gr/oikonomia/1535499/kanonika-i-24ori-apergia-ton-limenergaton/"
             ]
           }
         ]
@@ -8989,6 +9094,55 @@
         ]
       },
       {
+        "id": "spain-border-control-posts-cancelled-20261222",
+        "date": "2026-12-22",
+        "endDate": "2026-12-23",
+        "title": "Spain ports and airports: border-control-post strike withdrawn",
+        "company": "FSC-CCOO / Ministry of Territorial Policy",
+        "site": "Official border-control posts at Spanish ports and airports",
+        "country": "Spain",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "nationwide ports and airports",
+        "state": "cancelled",
+        "status": "22–23 December nationwide strike withdrawn after safety agreement",
+        "label": "Cancelled · nationwide border inspection",
+        "summary": "FSC-CCOO withdrew its planned 22–23 December strike at official border-control posts across Spanish ports and airports after reaching written commitments on fumigation-gas measurements, risk assessments, health surveillance and a harmonised safe-work procedure.",
+        "impact": "The planned nationwide inspection stoppage will not occur. Agreed gas-testing procedures may still affect individual cargo inspections, but no strike disruption is expected on 22–23 December.",
+        "sources": [
+          {
+            "name": "FSC-CCOO · border-control-post strike withdrawn after agreement",
+            "url": "https://fsc.ccoo.es/noticia%3A775313--FSC_CCOO_desconvoca_la_huelga_en_los_Puestos_de_Control_Fronterizo_tras_lograr_compromisos_para_proteger_a_su_personal%26opc_id%3D6a5018a39e084efa266aa087e2cc86d0",
+            "published": "2026-12-17"
+          }
+        ],
+        "lastChecked": "2026-12-22",
+        "screening": {
+          "decision": "close",
+          "reason": "Called strike formally withdrawn after written agreement.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-09",
+            "status": "Nationwide strike called for 22–23 December",
+            "summary": "CCOO registered a two-day strike at official border-control posts after seven workers were exposed to fumigation gas at Algeciras.",
+            "sources": [
+              "https://fsc.ccoo.es/Noticias/"
+            ]
+          },
+          {
+            "checked": "2026-12-22",
+            "status": "Strike withdrawn after agreement",
+            "summary": "CCOO confirms it withdrew the 22–23 December call after the administration accepted written safety commitments with implementation deadlines.",
+            "sources": [
+              "https://fsc.ccoo.es/noticia%3A775313--FSC_CCOO_desconvoca_la_huelga_en_los_Puestos_de_Control_Fronterizo_tras_lograr_compromisos_para_proteger_a_su_personal%26opc_id%3D6a5018a39e084efa266aa087e2cc86d0"
+            ]
+          }
+        ]
+      },
+      {
         "id": "us-sutter-health-20261222",
         "date": "2026-12-22",
         "endDate": "2026-12-23",
@@ -9000,9 +9154,9 @@
         "category": "strike",
         "relevance": "industry",
         "scope": "multi-site",
-        "state": "announced",
-        "status": "One-day strike called from 07:00 on 22 December to 06:59 on 23 December",
-        "label": "Announced · multi-site health sector",
+        "state": "ongoing",
+        "status": "One-day strike underway until 06:59 local time on 23 December",
+        "label": "Ongoing · multi-site health sector",
         "summary": "More than 10,000 nurses and health workers represented by CNA and CHEU are called to a one-day strike at 15 Sutter Health facilities from 07:00 on 22 December to 06:59 on 23 December local time. The dispute concerns staffing, meal and rest breaks, and limits on shift cancellations.",
         "impact": "Regional hospital operations may be affected subject to continuity arrangements. No automotive, logistics or Volkswagen exposure is identified.",
         "sources": [
@@ -9023,6 +9177,14 @@
             "checked": "2026-12-22",
             "status": "One-day strike called at 15 facilities",
             "summary": "CNA and CHEU called members at 15 Northern California Sutter facilities to strike for 24 hours from 07:00 on 22 December.",
+            "sources": [
+              "https://www.nationalnursesunited.org/press/norcal-sutter-nurses-and-health-care-workers-to-hold-one-day-strike-on-dec-22"
+            ]
+          },
+          {
+            "checked": "2026-12-22",
+            "status": "One-day strike underway at 15 facilities",
+            "summary": "The confirmed 24-hour strike window began at 07:00 on 22 December and remains scheduled through 06:59 on 23 December.",
             "sources": [
               "https://www.nationalnursesunited.org/press/norcal-sutter-nurses-and-health-care-workers-to-hold-one-day-strike-on-dec-22"
             ]
@@ -10805,8 +10967,23 @@
       {
         "region": "Europe",
         "checkedAt": "2026-12-22",
-        "note": "Morning review: IG Metall’s Volkswagen warning-strike decision remains an undated January risk with no site or action date announced. Portugal rail action continues; no new France-wide interprofessional call or material European automotive settlement was verified.",
+        "note": "Evening review: a 24-hour ENEDEP warning strike is proceeding at Piraeus container piers II and III. Spain’s 22–23 December nationwide border-control-post strike was withdrawn after a safety agreement. Volkswagen’s January warning-strike risk remains an undated committee recommendation with no action date or site list.",
         "sources": [
+          {
+            "name": "FSC-CCOO · border-control-post strike withdrawn after agreement",
+            "url": "https://fsc.ccoo.es/noticia%3A775313--FSC_CCOO_desconvoca_la_huelga_en_los_Puestos_de_Control_Fronterizo_tras_lograr_compromisos_para_proteger_a_su_personal%26opc_id%3D6a5018a39e084efa266aa087e2cc86d0",
+            "published": "2026-12-17"
+          },
+          {
+            "name": "WFTU / ENEDEP · 22 December Piraeus warning strike",
+            "url": "https://www.wftucentral.org/enedep-dockworkers-union-on-tuesday-december-22-we-strike/",
+            "published": "2026-12-21"
+          },
+          {
+            "name": "EfSyn · Piraeus piers II–III strike proceeding",
+            "url": "https://www.efsyn.gr/oikonomia/1535499/kanonika-i-24ori-apergia-ton-limenergaton/",
+            "published": "2026-12-22"
+          },
           {
             "name": "Reuters · VW committee recommends January warning strikes",
             "url": "https://www.reuters.com/business/world-at-work/ig-metalls-bargaining-committee-paves-way-strikes-volkswagen-2026-12-21/",
@@ -10887,8 +11064,13 @@
       {
         "region": "North America",
         "checkedAt": "2026-12-22",
-        "note": "Morning review: Highland Valley Copper remains on strike into its ninth week and the union is reviving pressure measures; no bargaining date or settlement is confirmed. A one-day Sutter Health strike is called at 15 Northern California facilities. No new North American VW-specific action was verified.",
+        "note": "Evening review: about 25,000 Kaiser nurses and nurse practitioners are in a two-day strike at more than 22 California facilities, while the separate Sutter one-day strike is underway at 15 Northern California facilities. HVC’s Chilean supplier-relevant dispute is tracked under South America; no new North American automotive strike settlement was verified.",
         "sources": [
+          {
+            "name": "National Nurses United · Kaiser two-day AI-safeguards strike",
+            "url": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-to-strike-dec-21-and-dec-22-over-unsafe-ai",
+            "published": "2026-12-18"
+          },
           {
             "name": "Castanet · HVC union plans renewed pressure after talks stall",
             "url": "https://www.castanetkamloops.net/edition/news-story-641837-48-.htm",
@@ -10968,7 +11150,7 @@
       {
         "region": "South America",
         "checkedAt": "2026-12-22",
-        "note": "Morning review: Argentina’s CGT four-hour and ATE 24-hour national actions ended on 21 December. Mandatory conciliation suspended the remaining ATE-ANAC airport programme for 22–31 December, with a hearing set for 4 January. No new VW-linked South American call was verified.",
+        "note": "Evening national, transport/logistics and automotive-supplier passes found no newer confirmed status change beyond the records already verified on 22 December. Existing verification dates were preserved where individual actions were not rechecked.",
         "sources": [
           {
             "name": "Mensajero · ATE-ANAC suspends 22–31 December action",
@@ -11050,7 +11232,7 @@
       {
         "region": "Asia",
         "checkedAt": "2026-12-22",
-        "note": "Morning review: Assam’s planned 22–23 December statewide commercial-transport shutdown was suspended before it began after a written government commitment through 10 January. No new confirmed Asian automotive or Volkswagen-linked strike call was verified.",
+        "note": "Evening national, transport/logistics and automotive-supplier passes found no newer confirmed status change beyond the records already verified on 22 December. Existing verification dates were preserved where individual actions were not rechecked.",
         "sources": [
           {
             "name": "Pratidin Time · Assam 22–23 December strike suspended",
@@ -11132,7 +11314,7 @@
       {
         "region": "Africa",
         "checkedAt": "2026-12-22",
-        "note": "Morning review: ASAS And Gueusseum’s separate 72-hour Senegal health strike covers 22–24 December and overlaps F2S’s 23–24 December call; the two are not double-counted. Kenya’s aviation strike remains suspended until 8 January. No new African automotive or VW-linked call was verified.",
+        "note": "Evening national, transport/logistics and automotive-supplier passes found no newer confirmed status change beyond the records already verified on 22 December. Existing verification dates were preserved where individual actions were not rechecked.",
         "sources": [
           {
             "name": "Madar · And Gueusseum announces 72-hour national health strike",
@@ -11214,8 +11396,18 @@
       {
         "region": "Australia / Oceania",
         "checkedAt": "2026-12-22",
-        "note": "Morning review: QantasLink A220 protected action continues through 27 December. Armaguard’s 23 December cash-transport stoppage remains conditional on receipt of promised back pay; no withdrawal confirmation was found. No new automotive or Volkswagen-linked call was verified.",
+        "note": "Evening review: QantasLink A220 protected action continues through 27 December; added services limited 22 December disruption to about 20 net cancellations. Armaguard’s threatened action remains conditional and no settlement or confirmed commencement was found.",
         "sources": [
+          {
+            "name": "Qantas · planned A220 industrial-action travel update",
+            "url": "https://www.qantas.com/en-jp/travel-information/updates",
+            "published": "2026-12-18"
+          },
+          {
+            "name": "PS News · QantasLink action limited to about 20 net cancellations on 22 December",
+            "url": "https://psnews.com.au/national-jet-systems-a220-pilots-dispute-starting-to-affect-qantaslink-services/190693/",
+            "published": "2026-12-22"
+          },
           {
             "name": "AFR · Armaguard 24-hour stoppage remains conditional on back-pay receipt",
             "url": "https://www.afr.com/work-and-careers/workplace/pre-christmas-strike-threat-could-add-to-cyberattack-cash-woes-20261218-p61nh1",
@@ -11294,9 +11486,9 @@
         ]
       }
     ],
-    "coverageNote": "Full six-region morning review completed on 22 December 2026 with separate national, transport/logistics and automotive/VW-supplier passes. Prior dates remain unchanged where fresh verification was incomplete.",
-    "refreshStatus": "Morning review refreshed 22 December: Assam and ATE-ANAC actions suspended; Argentina’s 21 December strikes ended; HVC pressure escalates; Senegal and Sutter calls added; Armaguard remains conditional.",
-    "dailyTime": "07:00 Europe/Prague",
+    "coverageNote": "Full six-region evening review completed on 22 December 2026 with separate national, transport/logistics and automotive/VW-supplier passes. New confirmed records cover Piraeus container operations, Kaiser’s California strike and the withdrawn Spanish border-inspection strike; prior dates remain unchanged where fresh verification was incomplete.",
+    "refreshStatus": "Evening review refreshed 22 December: Piraeus piers II–III strike underway; Kaiser and Sutter actions ongoing; Spanish border-inspection strike withdrawn; QantasLink disruption updated; VW January warning-strike recommendation remains undated.",
+    "dailyTime": "19:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -13754,6 +13946,41 @@
         "published": "2026-12-20",
         "region": "Africa",
         "priority": "Regional / nationwide"
+      },
+      {
+        "name": "National Nurses United · Kaiser two-day AI-safeguards strike",
+        "url": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-to-strike-dec-21-and-dec-22-over-unsafe-ai",
+        "published": "2026-12-18",
+        "region": "North America",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "WFTU / ENEDEP · 22 December Piraeus warning strike",
+        "url": "https://www.wftucentral.org/enedep-dockworkers-union-on-tuesday-december-22-we-strike/",
+        "published": "2026-12-21",
+        "region": "Europe",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "EfSyn · Piraeus piers II–III strike proceeding",
+        "url": "https://www.efsyn.gr/oikonomia/1535499/kanonika-i-24ori-apergia-ton-limenergaton/",
+        "published": "2026-12-22",
+        "region": "Europe",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "FSC-CCOO · border-control-post strike withdrawn after agreement",
+        "url": "https://fsc.ccoo.es/noticia%3A775313--FSC_CCOO_desconvoca_la_huelga_en_los_Puestos_de_Control_Fronterizo_tras_lograr_compromisos_para_proteger_a_su_personal%26opc_id%3D6a5018a39e084efa266aa087e2cc86d0",
+        "published": "2026-12-17",
+        "region": "Europe",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "PS News · QantasLink action limited to about 20 net cancellations on 22 December",
+        "url": "https://psnews.com.au/national-jet-systems-a220-pilots-dispute-starting-to-affect-qantaslink-services/190693/",
+        "published": "2026-12-22",
+        "region": "Australia / Oceania",
+        "priority": "Transport / logistics"
       }
     ]
   }
