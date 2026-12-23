@@ -1,9 +1,9 @@
 {
-  "expectedRevision": 66,
+  "expectedRevision": 67,
   "snapshot": {
-    "asOf": "2026-12-22",
-    "rangeStart": "2026-12-22",
-    "rangeEnd": "2027-03-21",
+    "asOf": "2026-12-23",
+    "rangeStart": "2026-12-23",
+    "rangeEnd": "2027-03-22",
     "events": [
       {
         "id": "nigeria-apmt-apapa-dockworkers-20261202",
@@ -6748,6 +6748,11 @@
         "impact": "Confirmed cancellations continue on A220 routes, although added mainline and Jetstar capacity reduced net disruption. Other Qantas aircraft types are not covered; no automotive freight exposure is established.",
         "sources": [
           {
+            "name": "Qantas · planned A220 industrial-action travel update",
+            "url": "https://www.qantas.com/en-au/travel-information/updates",
+            "published": "2026-12-18"
+          },
+          {
             "name": "PS News · QantasLink action limited to about 20 net cancellations on 22 December",
             "url": "https://psnews.com.au/national-jet-systems-a220-pilots-dispute-starting-to-affect-qantaslink-services/190693/",
             "published": "2026-12-22"
@@ -6793,7 +6798,7 @@
             "published": "2026-12-11"
           }
         ],
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "screening": {
           "decision": "internal",
           "reason": "Dated protected work bans; explicitly not a work stoppage at this stage.",
@@ -6858,6 +6863,14 @@
             "summary": "Qantas added 22 replacement services and larger aircraft, limiting 22 December disruption to about 20 net cancellations while the protected A220 pilot action continues through 27 December.",
             "sources": [
               "https://psnews.com.au/national-jet-systems-a220-pilots-dispute-starting-to-affect-qantaslink-services/190693/"
+            ]
+          },
+          {
+            "checked": "2026-12-23",
+            "status": "Protected A220 action continues through 27 December",
+            "summary": "Qantas continues to list the National Jet Systems A220 industrial action through 27 December. No settlement or withdrawal was verified in the morning review.",
+            "sources": [
+              "https://www.qantas.com/en-au/travel-information/updates"
             ]
           }
         ]
@@ -8578,6 +8591,53 @@
         ]
       },
       {
+        "id": "angola-luanda-rail-20261221",
+        "date": "2026-12-21",
+        "endDate": "2026-12-24",
+        "title": "Angola: Luanda railway workers’ first-phase strike",
+        "company": "Caminho de Ferro de Luanda / SIFA",
+        "site": "Viana–Bungo suburban rail corridor",
+        "country": "Angola",
+        "region": "Africa",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "regional rail",
+        "state": "ongoing",
+        "status": "First strike phase ongoing through 24 December; four daily minimum-service trains",
+        "label": "Ongoing · regional passenger rail",
+        "summary": "Workers at Caminho de Ferro de Luanda began the first phase of an intermittent strike on 21 December after wage negotiations failed to produce a suspension agreement. The 21–24 December phase reduces the Viana–Bungo service to four trains daily—two morning and two afternoon services—while talks continue.",
+        "impact": "Confirmed disruption to passenger rail in the Luanda corridor. The reviewed sources do not establish freight, automotive or Volkswagen exposure.",
+        "sources": [
+          {
+            "name": "Angola Government Information Centre · CFL reduced to four daily services",
+            "url": "https://ciam.gov.ao/ao/noticia/5747",
+            "published": "2026-12-22"
+          },
+          {
+            "name": "O País · Luanda railway strike continues",
+            "url": "https://opais.ao/sociedade/mantem-se-o-braco-de-ferro-entre-o-sifa-e-a-direccao-do-cfl-e-greve-prossegue/",
+            "published": "2026-12-22"
+          }
+        ],
+        "lastChecked": "2026-12-23",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed dated transport-sector strike with minimum services; no automotive exposure verified.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-23",
+            "status": "First phase ongoing with four daily services",
+            "summary": "Government and local reporting confirm the 21–24 December strike phase is operating with four minimum-service trains per day on the Viana–Bungo corridor.",
+            "sources": [
+              "https://ciam.gov.ao/ao/noticia/5747",
+              "https://opais.ao/sociedade/mantem-se-o-braco-de-ferro-entre-o-sifa-e-a-direccao-do-cfl-e-greve-prossegue/"
+            ]
+          }
+        ]
+      },
+      {
         "id": "argentina-ate-public-sector-20261221",
         "date": "2026-12-21",
         "endDate": "2026-12-21",
@@ -8907,7 +8967,7 @@
         "relevance": "vw",
         "scope": "company-wide",
         "state": "milestone",
-        "status": "Unanimous warning-strike recommendation; dates and scale not yet announced",
+        "status": "Warning-strike recommendation remains; dates and scale not yet announced",
         "label": "Milestone · January warning strikes cleared",
         "summary": "IG Metall’s Volkswagen bargaining committee voted unanimously on 21 December to initiate warning strikes from early January after the peace obligation expires on 31 December. The union says it will announce timing and scale in the new year. No plant, date, duration or production stoppage is yet confirmed, so this is recorded as a decision milestone rather than a strike call.",
         "impact": "The decision materially raises disruption risk across Volkswagen’s German in-house tariff area. Actual production or supplier effects cannot be assigned until site-specific action is called.",
@@ -8923,7 +8983,7 @@
             "published": "2026-12-21"
           }
         ],
-        "lastChecked": "2026-12-21",
+        "lastChecked": "2026-12-23",
         "screening": {
           "decision": "internal",
           "reason": "Dated Volkswagen bargaining decision with material strike-risk implications; no dated stoppage yet.",
@@ -8936,6 +8996,14 @@
             "summary": "IG Metall’s Volkswagen bargaining committee voted unanimously to initiate warning strikes from early January. Timing and scale will be announced after the new year; no specific stoppage date or plant is confirmed.",
             "sources": [
               "https://berlin-brandenburg-sachsen.igmetall.de/aktuell/meldungen",
+              "https://www.reuters.com/business/world-at-work/ig-metalls-bargaining-committee-paves-way-strikes-volkswagen-2026-12-21/"
+            ]
+          },
+          {
+            "checked": "2026-12-23",
+            "status": "Recommendation unchanged; no strike dates announced",
+            "summary": "The no-strike clause expires after 31 December, but IG Metall has not yet announced action dates, sites or scale. Talks are scheduled to resume on 7 January.",
+            "sources": [
               "https://www.reuters.com/business/world-at-work/ig-metalls-bargaining-committee-paves-way-strikes-volkswagen-2026-12-21/"
             ]
           }
@@ -8953,12 +9021,17 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "port terminal",
-        "state": "ongoing",
-        "status": "24-hour warning strike proceeding from 06:30 on 22 December",
-        "label": "Ongoing · container-port warning strike",
+        "state": "ended",
+        "status": "Scheduled 24-hour warning-strike window completed; no extension verified",
+        "label": "Ended · container-port warning strike",
         "summary": "ENEDEP dockworkers began a 24-hour warning strike at COSCO-operated container piers II and III at Piraeus at 06:30 local time on 22 December. The union is seeking pay increases, full-time contracts, hazardous-occupation coverage, staffing and safety measures. Reporting confirms the action was proceeding despite an employer court challenge.",
         "impact": "Direct container-handling exposure at Piraeus piers II and III; passenger shipping and pier I are outside the confirmed scope. Automotive cargo exposure is possible but no Volkswagen or supplier shipment loss is verified.",
         "sources": [
+          {
+            "name": "PAME · Piraeus piers II–III 24-hour strike",
+            "url": "https://pamehellas.gr/dockworkers-on-strike-at-piers-ii-and-iii-of-the-port-of-piraeus-videos-and-photos",
+            "published": "2026-12-22"
+          },
           {
             "name": "WFTU / ENEDEP · 22 December Piraeus warning strike",
             "url": "https://www.wftucentral.org/enedep-dockworkers-union-on-tuesday-december-22-we-strike/",
@@ -8970,7 +9043,7 @@
             "published": "2026-12-22"
           }
         ],
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated strike at a major container terminal; exposure must be checked shipment by shipment.",
@@ -8986,6 +9059,14 @@
             "sources": [
               "https://www.wftucentral.org/enedep-dockworkers-union-on-tuesday-december-22-we-strike/",
               "https://www.efsyn.gr/oikonomia/1535499/kanonika-i-24ori-apergia-ton-limenergaton/"
+            ]
+          },
+          {
+            "checked": "2026-12-23",
+            "status": "Scheduled 24-hour strike window completed",
+            "summary": "The confirmed 24-hour action at Piraeus piers II and III ran from 06:30 local time on 22 December. Its scheduled window has elapsed and no extension was verified in the morning review.",
+            "sources": [
+              "https://pamehellas.gr/dockworkers-on-strike-at-piers-ii-and-iii-of-the-port-of-piraeus-videos-and-photos"
             ]
           }
         ]
@@ -10966,9 +11047,14 @@
     "coverage": [
       {
         "region": "Europe",
-        "checkedAt": "2026-12-22",
-        "note": "Evening review: a 24-hour ENEDEP warning strike is proceeding at Piraeus container piers II and III. Spain’s 22–23 December nationwide border-control-post strike was withdrawn after a safety agreement. Volkswagen’s January warning-strike risk remains an undated committee recommendation with no action date or site list.",
+        "checkedAt": "2026-12-23",
+        "note": "Morning review: Piraeus’ scheduled 24-hour strike at container piers II and III has ended with no extension verified. Portugal’s CP programme continues, while Spain’s 23–24 December road-transport action remains cancelled. Volkswagen’s committee recommendation is unchanged: no warning-strike dates, sites or scale have been announced.",
         "sources": [
+          {
+            "name": "PAME · Piraeus piers II–III 24-hour strike",
+            "url": "https://pamehellas.gr/dockworkers-on-strike-at-piers-ii-and-iii-of-the-port-of-piraeus-videos-and-photos",
+            "published": "2026-12-22"
+          },
           {
             "name": "FSC-CCOO · border-control-post strike withdrawn after agreement",
             "url": "https://fsc.ccoo.es/noticia%3A775313--FSC_CCOO_desconvoca_la_huelga_en_los_Puestos_de_Control_Fronterizo_tras_lograr_compromisos_para_proteger_a_su_personal%26opc_id%3D6a5018a39e084efa266aa087e2cc86d0",
@@ -11038,18 +11124,13 @@
             "name": "Unite · Sussex-wide 19 December bus strike",
             "url": "https://sharepoint.unitetheunion.org/news-events/news/2026/december/sussex-wide-bus-strikes-back-on-after-totally-inadequate-offer-overwhelmingly-rejected",
             "published": "2026-12-09"
-          },
-          {
-            "name": "First Bus · York industrial-action plan",
-            "url": "https://www.firstbus.co.uk/york/news-and-service-updates/industrial-action-york",
-            "published": "2026-12-18"
           }
         ]
       },
       {
         "region": "North America",
-        "checkedAt": "2026-12-22",
-        "note": "Evening review: about 25,000 Kaiser nurses and nurse practitioners are in a two-day strike at more than 22 California facilities, while the separate Sutter one-day strike is underway at 15 Northern California facilities. HVC’s Chilean supplier-relevant dispute is tracked under South America; no new North American automotive strike settlement was verified.",
+        "checkedAt": "2026-12-23",
+        "note": "Morning review: the Kaiser and Sutter California health-sector strikes remain within their announced windows until 23 December local time. No new automotive, VW-supplier, nationwide general, port or rail strike status change was verified.",
         "sources": [
           {
             "name": "National Nurses United · Kaiser two-day AI-safeguards strike",
@@ -11129,8 +11210,8 @@
       },
       {
         "region": "South America",
-        "checkedAt": "2026-12-22",
-        "note": "Evening national, transport/logistics and automotive-supplier passes found no newer confirmed status change beyond the records already verified on 22 December. Existing verification dates were preserved where individual actions were not rechecked.",
+        "checkedAt": "2026-12-23",
+        "note": "Morning national, transport/logistics and automotive-supplier passes found no new confirmed action or status change. Prior verification dates were preserved for records not individually rechecked.",
         "sources": [
           {
             "name": "Mensajero · ATE-ANAC suspends 22–31 December action",
@@ -11211,8 +11292,8 @@
       },
       {
         "region": "Asia",
-        "checkedAt": "2026-12-22",
-        "note": "Evening national, transport/logistics and automotive-supplier passes found no newer confirmed status change beyond the records already verified on 22 December. Existing verification dates were preserved where individual actions were not rechecked.",
+        "checkedAt": "2026-12-23",
+        "note": "Morning review: Assam’s 22–23 December commercial-transport shutdown remains postponed after the written government commitment; the Korean rail strike remains averted by tentative agreement. No new automotive or VW-supplier action was verified.",
         "sources": [
           {
             "name": "Pratidin Time · Assam 22–23 December strike suspended",
@@ -11293,9 +11374,19 @@
       },
       {
         "region": "Africa",
-        "checkedAt": "2026-12-22",
-        "note": "Evening national, transport/logistics and automotive-supplier passes found no newer confirmed status change beyond the records already verified on 22 December. Existing verification dates were preserved where individual actions were not rechecked.",
+        "checkedAt": "2026-12-23",
+        "note": "Morning review: Luanda railway workers are in the first phase of an intermittent strike through 24 December, with only four daily Viana–Bungo services. Senegal’s dated health-sector actions remain within their announced windows; Kenya’s 23 December aviation strike remains suspended until 8 January.",
         "sources": [
+          {
+            "name": "O País · Luanda railway strike continues",
+            "url": "https://opais.ao/sociedade/mantem-se-o-braco-de-ferro-entre-o-sifa-e-a-direccao-do-cfl-e-greve-prossegue/",
+            "published": "2026-12-22"
+          },
+          {
+            "name": "Angola Government Information Centre · CFL reduced to four daily services",
+            "url": "https://ciam.gov.ao/ao/noticia/5747",
+            "published": "2026-12-22"
+          },
           {
             "name": "Madar · And Gueusseum announces 72-hour national health strike",
             "url": "https://eng.madar.mr/senegal/senegal-and-gueusseum-72-hour-health-strike-minister-ibrahima-sy-persona-non-grata-20261220",
@@ -11360,23 +11451,13 @@
             "name": "Vanguard · Nigeria payments begin and month-end ultimatum",
             "url": "https://www.vanguardngr.com/2026/12/labour-issues-fresh-ultimatum-to-fg-govs-over-pending-entitlements/",
             "published": "2026-12-14"
-          },
-          {
-            "name": "AGP · Cameroon corridor strike ended",
-            "url": "https://agpgabon.ga/cameroun-les-transporteurs-des-corridors-douala-ndjamena-et-douala-bangui-mettent-fin-a-leur-greve/",
-            "published": "2026-12-12"
-          },
-          {
-            "name": "The Star Kenya · KAWU notice deadline",
-            "url": "https://www.the-star.co.ke/news/2026-12-11-kawu-threatens-fresh-strike-as-talks-with-kcaa-stall",
-            "published": "2026-12-11"
           }
         ]
       },
       {
         "region": "Australia / Oceania",
-        "checkedAt": "2026-12-22",
-        "note": "Evening review: QantasLink A220 protected action continues through 27 December; added services limited 22 December disruption to about 20 net cancellations. Armaguard’s threatened action remains conditional and no settlement or confirmed commencement was found.",
+        "checkedAt": "2026-12-23",
+        "note": "Morning review: QantasLink A220 protected action continues through 27 December. Armaguard’s 23 December strike remained conditional on receipt of pay and backpay; no reliable confirmation of commencement or withdrawal was available, so its prior verification date and conditional status were preserved.",
         "sources": [
           {
             "name": "Qantas · planned A220 industrial-action travel update",
@@ -11456,9 +11537,9 @@
         ]
       }
     ],
-    "coverageNote": "Full six-region evening review completed on 22 December 2026 with separate national, transport/logistics and automotive/VW-supplier passes. New confirmed records cover Piraeus container operations, Kaiser’s California strike and the withdrawn Spanish border-inspection strike; prior dates remain unchanged where fresh verification was incomplete.",
-    "refreshStatus": "Evening review refreshed 22 December: Piraeus piers II–III strike underway; Kaiser and Sutter actions ongoing; Spanish border-inspection strike withdrawn; QantasLink disruption updated; VW January warning-strike recommendation remains undated.",
-    "dailyTime": "19:00 Europe/Prague",
+    "coverageNote": "Full six-region morning review completed on 23 December 2026 with separate national, transport/logistics and automotive/VW-supplier passes. Individual verification dates were preserved where the latest status could not be confirmed.",
+    "refreshStatus": "Morning review refreshed 23 December: Luanda rail strike added; Piraeus 24-hour action marked ended; QantasLink action and the undated Volkswagen warning-strike recommendation rechecked; Armaguard remains conditional pending confirmation.",
+    "dailyTime": "07:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -13950,6 +14031,27 @@
         "url": "https://psnews.com.au/national-jet-systems-a220-pilots-dispute-starting-to-affect-qantaslink-services/190693/",
         "published": "2026-12-22",
         "region": "Australia / Oceania",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Angola Government Information Centre · CFL reduced to four daily services",
+        "url": "https://ciam.gov.ao/ao/noticia/5747",
+        "published": "2026-12-22",
+        "region": "Africa",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "O País · Luanda railway strike continues",
+        "url": "https://opais.ao/sociedade/mantem-se-o-braco-de-ferro-entre-o-sifa-e-a-direccao-do-cfl-e-greve-prossegue/",
+        "published": "2026-12-22",
+        "region": "Africa",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "PAME · Piraeus piers II–III 24-hour strike",
+        "url": "https://pamehellas.gr/dockworkers-on-strike-at-piers-ii-and-iii-of-the-port-of-piraeus-videos-and-photos",
+        "published": "2026-12-22",
+        "region": "Europe",
         "priority": "Transport / logistics"
       }
     ]
