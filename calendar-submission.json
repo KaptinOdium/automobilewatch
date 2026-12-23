@@ -6742,11 +6742,16 @@
         "state": "ongoing",
         "date": "2026-12-11",
         "endDate": "2026-12-27",
-        "status": "Protected work bans continue through 27 December; about 20 net cancellations on 22 December",
+        "status": "Protected work bans continue through 27 December; about 20 net cancellations on 23 December",
         "label": "Ongoing · targeted work bans with operational impact",
-        "summary": "Around 250 National Jet Systems pilots operating QantasLink A220s continue protected industrial action through 27 December. Qantas added 22 services, including larger aircraft, and reported that this limited 22 December disruption to about 20 net cancellations out of more than 660 scheduled domestic services.",
+        "summary": "Around 250 National Jet Systems pilots operating QantasLink A220s continue protected industrial action through 27 December. About 30 flights were cancelled on 23 December, while Qantas said added capacity limited the net shortfall to roughly 20 services for the day.",
         "impact": "Confirmed cancellations continue on A220 routes, although added mainline and Jetstar capacity reduced net disruption. Other Qantas aircraft types are not covered; no automotive freight exposure is established.",
         "sources": [
+          {
+            "name": "NewsWire via news.com.au · QantasLink cancellations on 23 December",
+            "url": "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d",
+            "published": "2026-12-23"
+          },
           {
             "name": "Qantas · planned A220 industrial-action travel update",
             "url": "https://www.qantas.com/en-au/travel-information/updates",
@@ -6871,6 +6876,14 @@
             "summary": "Qantas continues to list the National Jet Systems A220 industrial action through 27 December. No settlement or withdrawal was verified in the morning review.",
             "sources": [
               "https://www.qantas.com/en-au/travel-information/updates"
+            ]
+          },
+          {
+            "checked": "2026-12-23",
+            "status": "Action continues; about 20 net cancellations on 23 December",
+            "summary": "NewsWire reported about 30 cancellations, with Qantas saying contingency capacity limited the net daily shortfall to about 20 services. Unions said the protected action remains scheduled through 27 December.",
+            "sources": [
+              "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d"
             ]
           }
         ]
@@ -8912,6 +8925,55 @@
         ]
       },
       {
+        "id": "spain-barcelona-airport-security-20261221",
+        "date": "2026-12-21",
+        "endDate": "2027-01-07",
+        "title": "Barcelona-El Prat security-screening strike programme withdrawn",
+        "company": "I-SEC España / CSIF",
+        "site": "Barcelona-El Prat Airport security checkpoints",
+        "country": "Spain",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "airport",
+        "state": "cancelled",
+        "status": "Remaining 23, 24 and 31 December strike dates withdrawn after mediated agreement",
+        "label": "Cancelled · airport security screening",
+        "summary": "I-SEC España and CSIF reached a mediated agreement late on 22 December covering scheduling, rotations, holidays and review of disciplinary sanctions. The security-screening stoppages planned for 23, 24 and 31 December were withdrawn; the remaining January programme is suspended subject to implementation of the agreement.",
+        "impact": "No further strike disruption is expected at Barcelona-El Prat on the withdrawn December dates. The agreement includes a review mechanism through 30 December.",
+        "sources": [
+          {
+            "name": "Europa Press · Barcelona airport security strike withdrawn",
+            "url": "https://www.europapress.es/catalunya/noticia-desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes-20261223073109.html",
+            "published": "2026-12-23"
+          }
+        ],
+        "lastChecked": "2026-12-23",
+        "screening": {
+          "decision": "close",
+          "reason": "Remaining dated airport-security strike programme withdrawn after agreement.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-21",
+            "status": "Security-screening strike programme active",
+            "summary": "I-SEC security screeners had resumed action with further dates scheduled across the Christmas and New Year period.",
+            "sources": [
+              "https://www.lavanguardia.com/local/baix-llobregat/20261222/11715284/trabajadores-filtros-seguridad-prat-desconvocan-huelga-cerrar-acuerdo-i-sec.html"
+            ]
+          },
+          {
+            "checked": "2026-12-23",
+            "status": "Remaining strike dates withdrawn after agreement",
+            "summary": "I-SEC and CSIF reached a mediated agreement and withdrew the 23, 24 and 31 December stoppages; January dates are suspended subject to implementation.",
+            "sources": [
+              "https://www.europapress.es/catalunya/noticia-desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes-20261223073109.html"
+            ]
+          }
+        ]
+      },
+      {
         "id": "us-kaiser-nurses-ai-strike-20261221",
         "date": "2026-12-21",
         "endDate": "2026-12-23",
@@ -9005,6 +9067,60 @@
             "summary": "The no-strike clause expires after 31 December, but IG Metall has not yet announced action dates, sites or scale. Talks are scheduled to resume on 7 January.",
             "sources": [
               "https://www.reuters.com/business/world-at-work/ig-metalls-bargaining-committee-paves-way-strikes-volkswagen-2026-12-21/"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chile-san-antonio-sti-20261222",
+        "date": "2026-12-22",
+        "endDate": "2026-12-22",
+        "title": "Chile: San Antonio STI port strike ended after same-day agreement",
+        "company": "San Antonio Terminal Internacional / Sindicato Empresa STI Muellaje",
+        "site": "San Antonio Terminal Internacional",
+        "country": "Chile",
+        "region": "South America",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "container terminal",
+        "state": "ended",
+        "status": "22 December strike ended after agreement; terminal operations resumed from third shift",
+        "label": "Ended · container-terminal strike",
+        "summary": "Eighty-five workers at San Antonio Terminal Internacional began a legal strike on 22 December after mandatory mediation failed. Barricades and the strike suspended terminal gate entry and caused intermittent operations. The company and union reached an agreement later the same day, and STI said normal operations would resume from the third shift.",
+        "impact": "Confirmed short-duration disruption to gate access and cargo handling at STI. The reviewed sources do not identify Volkswagen or supplier cargo losses.",
+        "sources": [
+          {
+            "name": "BioBioChile · San Antonio STI strike ended after agreement",
+            "url": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/22/tras-menos-de-1-dia-sindicato-logra-acuerdo-y-depone-huelga-de-85-operarios-en-puerto-de-san-antonio.shtml",
+            "published": "2026-12-22"
+          },
+          {
+            "name": "PuraNoticia · San Antonio STI gate suspended during strike",
+            "url": "https://puranoticia.pnt.cl/region-valparaiso/barricadas-en-acceso-al-puerto-de-san-antonio-obligan-a-suspender",
+            "published": "2026-12-22"
+          }
+        ],
+        "lastChecked": "2026-12-23",
+        "screening": {
+          "decision": "close",
+          "reason": "Confirmed port strike with operational impact ended after a same-day agreement.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-22",
+            "status": "Strike began and terminal gate entry was suspended",
+            "summary": "The STI Muellaje union began a legal strike after mediation failed; barricades and the action suspended gate operations.",
+            "sources": [
+              "https://puranoticia.pnt.cl/region-valparaiso/barricadas-en-acceso-al-puerto-de-san-antonio-obligan-a-suspender"
+            ]
+          },
+          {
+            "checked": "2026-12-23",
+            "status": "Strike ended after same-day agreement",
+            "summary": "The 85-worker strike ended after the company and union reached agreement; STI said normal operations would resume from the third shift on 22 December.",
+            "sources": [
+              "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/22/tras-menos-de-1-dia-sindicato-logra-acuerdo-y-depone-huelga-de-85-operarios-en-puerto-de-san-antonio.shtml"
             ]
           }
         ]
@@ -11048,8 +11164,13 @@
       {
         "region": "Europe",
         "checkedAt": "2026-12-23",
-        "note": "Morning review: Piraeus’ scheduled 24-hour strike at container piers II and III has ended with no extension verified. Portugal’s CP programme continues, while Spain’s 23–24 December road-transport action remains cancelled. Volkswagen’s committee recommendation is unchanged: no warning-strike dates, sites or scale have been announced.",
+        "note": "Midday review: Barcelona-El Prat’s remaining December security-screening strikes were withdrawn after a mediated agreement. Piraeus’ 24-hour action is ended, Portugal’s CP programme continues, and Spain’s road-transport Christmas strike remains cancelled. No new Volkswagen warning-strike date, site list or scale was announced.",
         "sources": [
+          {
+            "name": "Europa Press · Barcelona airport security strike withdrawn",
+            "url": "https://www.europapress.es/catalunya/noticia-desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes-20261223073109.html",
+            "published": "2026-12-23"
+          },
           {
             "name": "PAME · Piraeus piers II–III 24-hour strike",
             "url": "https://pamehellas.gr/dockworkers-on-strike-at-piers-ii-and-iii-of-the-port-of-piraeus-videos-and-photos",
@@ -11119,18 +11240,13 @@
             "name": "RTP · easyJet New Year strike call",
             "url": "https://www.rtp.pt/noticias/economia/tripulantes-de-cabine-da-easyjet-convocam-greve-de-cinco-dias_n1784904",
             "published": "2026-12-11"
-          },
-          {
-            "name": "Unite · Sussex-wide 19 December bus strike",
-            "url": "https://sharepoint.unitetheunion.org/news-events/news/2026/december/sussex-wide-bus-strikes-back-on-after-totally-inadequate-offer-overwhelmingly-rejected",
-            "published": "2026-12-09"
           }
         ]
       },
       {
         "region": "North America",
         "checkedAt": "2026-12-23",
-        "note": "Morning review: the Kaiser and Sutter California health-sector strikes remain within their announced windows until 23 December local time. No new automotive, VW-supplier, nationwide general, port or rail strike status change was verified.",
+        "note": "Midday national, transport/logistics and automotive-supplier passes found no new confirmed action or settlement. Kaiser and Sutter remain within their announced California strike windows until 23 December local time.",
         "sources": [
           {
             "name": "National Nurses United · Kaiser two-day AI-safeguards strike",
@@ -11211,8 +11327,18 @@
       {
         "region": "South America",
         "checkedAt": "2026-12-23",
-        "note": "Morning national, transport/logistics and automotive-supplier passes found no new confirmed action or status change. Prior verification dates were preserved for records not individually rechecked.",
+        "note": "Midday review: an 85-worker strike at San Antonio Terminal Internacional disrupted gate and cargo operations on 22 December but ended the same day after an agreement; normal operations resumed from the third shift. No Volkswagen cargo loss was identified.",
         "sources": [
+          {
+            "name": "PuraNoticia · San Antonio STI gate suspended during strike",
+            "url": "https://puranoticia.pnt.cl/region-valparaiso/barricadas-en-acceso-al-puerto-de-san-antonio-obligan-a-suspender",
+            "published": "2026-12-22"
+          },
+          {
+            "name": "BioBioChile · San Antonio STI strike ended after agreement",
+            "url": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/22/tras-menos-de-1-dia-sindicato-logra-acuerdo-y-depone-huelga-de-85-operarios-en-puerto-de-san-antonio.shtml",
+            "published": "2026-12-22"
+          },
           {
             "name": "Mensajero · ATE-ANAC suspends 22–31 December action",
             "url": "https://mensajero.com.ar/transporte/ate-anac-suspendio-el-paro-en-aeropuertos-para-las-fiestas_a6b298e6b33ccd8048bb491f5",
@@ -11277,23 +11403,13 @@
             "name": "Noticias Argentinas · ATE-ANAC action begins at Salta",
             "url": "https://noticiasargentinas.com/politica/ate-anac-llevara-adelante-medidas-de-fuerza-en-aeropuertos-de-todo-el-pais_a6b0f345f030b36cd43a9ae7d",
             "published": "2026-12-01"
-          },
-          {
-            "name": "Bolivian Hydrocarbons Ministry · national stoppage began 30 November",
-            "url": "https://www.mhe.gob.bo/2026/12/02/gobierno-afirma-que-el-paro-autoflagela-al-transporte-e-insta-a-los-dirigentes-al-dialogo/",
-            "published": "2026-12-02"
-          },
-          {
-            "name": "La Patria · talks accepted while strike continues",
-            "url": "https://lapatria.bo/enfoque-nacional/gestion/choferes-aceptan-dialogar-viernes-mantienen-paro/",
-            "published": "2026-12-03"
           }
         ]
       },
       {
         "region": "Asia",
         "checkedAt": "2026-12-23",
-        "note": "Morning review: Assam’s 22–23 December commercial-transport shutdown remains postponed after the written government commitment; the Korean rail strike remains averted by tentative agreement. No new automotive or VW-supplier action was verified.",
+        "note": "Midday review found no new confirmed national, transport/logistics or automotive-supplier status change. Assam’s shutdown remains postponed and Korea’s rail strike remains averted.",
         "sources": [
           {
             "name": "Pratidin Time · Assam 22–23 December strike suspended",
@@ -11375,7 +11491,7 @@
       {
         "region": "Africa",
         "checkedAt": "2026-12-23",
-        "note": "Morning review: Luanda railway workers are in the first phase of an intermittent strike through 24 December, with only four daily Viana–Bungo services. Senegal’s dated health-sector actions remain within their announced windows; Kenya’s 23 December aviation strike remains suspended until 8 January.",
+        "note": "Midday review: the Luanda railway strike continues through 24 December with four daily minimum-service trains; Senegal’s health actions remain within their announced windows and Kenya’s aviation strike remains suspended until 8 January.",
         "sources": [
           {
             "name": "O País · Luanda railway strike continues",
@@ -11457,8 +11573,13 @@
       {
         "region": "Australia / Oceania",
         "checkedAt": "2026-12-23",
-        "note": "Morning review: QantasLink A220 protected action continues through 27 December. Armaguard’s 23 December strike remained conditional on receipt of pay and backpay; no reliable confirmation of commencement or withdrawal was available, so its prior verification date and conditional status were preserved.",
+        "note": "Midday review: QantasLink A220 protected action continues through 27 December, with about 20 net cancellations on 23 December after contingency capacity. Armaguard’s action remains conditional because no reliable commencement or withdrawal confirmation was found.",
         "sources": [
+          {
+            "name": "NewsWire via news.com.au · QantasLink cancellations on 23 December",
+            "url": "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d",
+            "published": "2026-12-23"
+          },
           {
             "name": "Qantas · planned A220 industrial-action travel update",
             "url": "https://www.qantas.com/en-jp/travel-information/updates",
@@ -11528,18 +11649,13 @@
             "name": "TWU · Armaguard strike reconfirmed for 4 December",
             "url": "https://www.twu.com.au/press/nationwide-cash-transport-strike-tomorrow-as-banks-vs-armaguard-standoff-drags-on/",
             "published": "2026-12-03"
-          },
-          {
-            "name": "CompareEftpos · Armaguard national stoppage went ahead",
-            "url": "https://compareeftpos.com.au/news/payments-news-of-the-day-4-dec-2026/",
-            "published": "2026-12-04"
           }
         ]
       }
     ],
-    "coverageNote": "Full six-region morning review completed on 23 December 2026 with separate national, transport/logistics and automotive/VW-supplier passes. Individual verification dates were preserved where the latest status could not be confirmed.",
-    "refreshStatus": "Morning review refreshed 23 December: Luanda rail strike added; Piraeus 24-hour action marked ended; QantasLink action and the undated Volkswagen warning-strike recommendation rechecked; Armaguard remains conditional pending confirmation.",
-    "dailyTime": "07:00 Europe/Prague",
+    "coverageNote": "Full six-region midday review completed on 23 December 2026 with separate national, transport/logistics and automotive/VW-supplier passes. Individual verification dates were preserved where the latest status could not be confirmed.",
+    "refreshStatus": "Midday review refreshed 23 December: San Antonio STI strike ended after same-day agreement; Barcelona airport security programme withdrawn; QantasLink disruption updated; Luanda rail strike remains ongoing; Volkswagen recommendation remains undated.",
+    "dailyTime": "13:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -14052,6 +14168,34 @@
         "url": "https://pamehellas.gr/dockworkers-on-strike-at-piers-ii-and-iii-of-the-port-of-piraeus-videos-and-photos",
         "published": "2026-12-22",
         "region": "Europe",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "PuraNoticia · San Antonio STI gate suspended during strike",
+        "url": "https://puranoticia.pnt.cl/region-valparaiso/barricadas-en-acceso-al-puerto-de-san-antonio-obligan-a-suspender",
+        "published": "2026-12-22",
+        "region": "South America",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "BioBioChile · San Antonio STI strike ended after agreement",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/22/tras-menos-de-1-dia-sindicato-logra-acuerdo-y-depone-huelga-de-85-operarios-en-puerto-de-san-antonio.shtml",
+        "published": "2026-12-22",
+        "region": "South America",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Europa Press · Barcelona airport security strike withdrawn",
+        "url": "https://www.europapress.es/catalunya/noticia-desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes-20261223073109.html",
+        "published": "2026-12-23",
+        "region": "Europe",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "NewsWire via news.com.au · QantasLink cancellations on 23 December",
+        "url": "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d",
+        "published": "2026-12-23",
+        "region": "Australia / Oceania",
         "priority": "Transport / logistics"
       }
     ]
