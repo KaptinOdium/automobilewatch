@@ -1,5 +1,5 @@
 {
-  "expectedRevision": 67,
+  "expectedRevision": 68,
   "snapshot": {
     "asOf": "2026-12-23",
     "rangeStart": "2026-12-23",
@@ -8985,19 +8985,24 @@
         "category": "strike",
         "relevance": "industry",
         "scope": "multi-site",
-        "state": "ongoing",
-        "status": "Two-day strike ongoing until 07:00 local time on 23 December",
-        "label": "Ongoing · multi-site health sector",
-        "summary": "About 25,000 registered nurses and nurse practitioners at more than 22 Kaiser Permanente facilities in Northern and Central California and Los Angeles began a two-day strike at 07:00 on 21 December. CNA/NNU says the dispute concerns contract safeguards for clinical judgment, staffing, worker and patient data, and use of artificial intelligence.",
-        "impact": "Large multi-site California health-sector action. No automotive, freight or Volkswagen exposure is identified.",
+        "state": "ended",
+        "status": "Two-day strike completed at 07:00 local time on 23 December",
+        "label": "Ended · multi-site health sector",
+        "summary": "Approximately 25,000 registered nurses and nurse practitioners at more than 22 Kaiser Permanente facilities completed their two-day strike at 07:00 local time on 23 December. The dispute concerned contract safeguards for clinical judgment, staffing, data and use of artificial intelligence; no settlement was reported with the end of the action.",
+        "impact": "The scheduled strike window ended. Kaiser described an orderly return-to-work process; no automotive, freight or Volkswagen exposure was identified.",
         "sources": [
+          {
+            "name": "Kaiser Permanente · orderly return after CNA strike",
+            "url": "https://about.kaiserpermanente.org/who-we-are/labor-relations/cna-bargaining/cna-bargaining-northern-california/an-orderly-return-to-work-not-a-lockout",
+            "published": "2026-12-22"
+          },
           {
             "name": "National Nurses United · Kaiser two-day AI-safeguards strike",
             "url": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-to-strike-dec-21-and-dec-22-over-unsafe-ai",
             "published": "2026-12-18"
           }
         ],
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated multi-site sector strike; separate from the preceding ballot and talks.",
@@ -9012,6 +9017,14 @@
             "summary": "CNA/NNU confirms approximately 25,000 RNs and NPs began a two-day strike on 21 December, scheduled to end at 07:00 local time on 23 December.",
             "sources": [
               "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-to-strike-dec-21-and-dec-22-over-unsafe-ai"
+            ]
+          },
+          {
+            "checked": "2026-12-23",
+            "status": "Two-day strike window completed",
+            "summary": "The announced 48-hour action ended at 07:00 local time on 23 December. Kaiser published return-to-work arrangements; no extension or new strike date was verified.",
+            "sources": [
+              "https://about.kaiserpermanente.org/who-we-are/labor-relations/cna-bargaining/cna-bargaining-northern-california/an-orderly-return-to-work-not-a-lockout"
             ]
           }
         ]
@@ -9351,11 +9364,11 @@
         "category": "strike",
         "relevance": "industry",
         "scope": "multi-site",
-        "state": "ongoing",
-        "status": "One-day strike underway until 06:59 local time on 23 December",
-        "label": "Ongoing · multi-site health sector",
-        "summary": "More than 10,000 nurses and health workers represented by CNA and CHEU are called to a one-day strike at 15 Sutter Health facilities from 07:00 on 22 December to 06:59 on 23 December local time. The dispute concerns staffing, meal and rest breaks, and limits on shift cancellations.",
-        "impact": "Regional hospital operations may be affected subject to continuity arrangements. No automotive, logistics or Volkswagen exposure is identified.",
+        "state": "ended",
+        "status": "One-day strike completed; separate employer lockout may continue through 23 December",
+        "label": "Ended · multi-site health sector",
+        "summary": "More than 10,000 nurses and health workers completed their scheduled one-day strike at 15 Sutter Health facilities at 06:59 local time on 23 December. CNA/CHEU had reported that Sutter planned a separate additional-day lockout; that employer action is not classified as a continuing strike.",
+        "impact": "The strike window ended, although staffing disruption may continue during the reported employer lockout. No automotive, logistics or Volkswagen exposure was identified.",
         "sources": [
           {
             "name": "National Nurses United · 15-facility Sutter strike call",
@@ -9363,7 +9376,7 @@
             "published": "2026-12-15"
           }
         ],
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated multi-site sector strike call.",
@@ -9385,6 +9398,14 @@
             "sources": [
               "https://www.nationalnursesunited.org/press/norcal-sutter-nurses-and-health-care-workers-to-hold-one-day-strike-on-dec-22"
             ]
+          },
+          {
+            "checked": "2026-12-23",
+            "status": "One-day strike window completed; lockout treated separately",
+            "summary": "The union’s 24-hour strike ended at 06:59 local time on 23 December. CNA/CHEU said Sutter planned to keep nurses out for an additional day; this is an employer lockout rather than an extension of the strike.",
+            "sources": [
+              "https://www.nationalnursesunited.org/press/norcal-sutter-nurses-and-health-care-workers-to-hold-one-day-strike-on-dec-22"
+            ]
           }
         ]
       },
@@ -9401,10 +9422,10 @@
         "relevance": "logistics",
         "scope": "national-sector",
         "state": "announced",
-        "status": "Conditional 23 December strike remains announced; payment confirmation pending",
+        "status": "Conditional 23 December date elapsed; commencement or withdrawal not reliably confirmed",
         "label": "Announced · conditional national transport strike",
-        "summary": "Armaguard cash-in-transit workers have notified a nationwide 24-hour stoppage for 23 December plus an overtime ban, but the union says the protected action will be withdrawn once the promised 4.3% pay rise and back pay reach workers’ accounts. An interim funding deal exists; the morning review found no confirmation that payment had arrived or that the notice had been withdrawn.",
-        "impact": "A stoppage could interrupt cash deliveries to banks and retailers immediately before Christmas. It is not automotive freight, and no Volkswagen exposure is identified.",
+        "summary": "Armaguard cash-in-transit workers have notified a nationwide 24-hour stoppage for 23 December plus an overtime ban, but the union says the protected action will be withdrawn once the promised 4.3% pay rise and back pay reach workers’ accounts. An interim funding deal exists; the morning review found no confirmation that payment had arrived or that the notice had been withdrawn. Evening review found no reliable public confirmation that the conditional 24-hour stoppage commenced or was formally withdrawn after the payment deadline; the prior verified conditional status is therefore preserved.",
+        "impact": "Cash-delivery disruption on 23 December remains unverified. Do not treat the conditional notice as a confirmed strike occurrence.",
         "sources": [
           {
             "name": "AFR · Armaguard 24-hour stoppage remains conditional on back-pay receipt",
@@ -11164,8 +11185,13 @@
       {
         "region": "Europe",
         "checkedAt": "2026-12-23",
-        "note": "Midday review: Barcelona-El Prat’s remaining December security-screening strikes were withdrawn after a mediated agreement. Piraeus’ 24-hour action is ended, Portugal’s CP programme continues, and Spain’s road-transport Christmas strike remains cancelled. No new Volkswagen warning-strike date, site list or scale was announced.",
+        "note": "Evening review: no new Volkswagen warning-strike dates, sites or scale were announced. Barcelona airport security action remains withdrawn, Piraeus is ended, and Spain’s Christmas road-transport strike remains cancelled. TransPennine Express still plans a very limited timetable for the 24 December conductor strike.",
         "sources": [
+          {
+            "name": "National Rail · TransPennine Express strike timetable",
+            "url": "https://www.nationalrail.co.uk/disruptions/tpe-industrial-action-20261208/",
+            "published": "2026-12-23"
+          },
           {
             "name": "Europa Press · Barcelona airport security strike withdrawn",
             "url": "https://www.europapress.es/catalunya/noticia-desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes-20261223073109.html",
@@ -11235,19 +11261,19 @@
             "name": "The Irish Sun · Aer Lingus action withdrawn after WRC talks",
             "url": "https://www.thesun.ie/news/18076078/aer-lingus-christmas-strikes-postponed-wrc-talks/",
             "published": "2026-12-18"
-          },
-          {
-            "name": "RTP · easyJet New Year strike call",
-            "url": "https://www.rtp.pt/noticias/economia/tripulantes-de-cabine-da-easyjet-convocam-greve-de-cinco-dias_n1784904",
-            "published": "2026-12-11"
           }
         ]
       },
       {
         "region": "North America",
         "checkedAt": "2026-12-23",
-        "note": "Midday national, transport/logistics and automotive-supplier passes found no new confirmed action or settlement. Kaiser and Sutter remain within their announced California strike windows until 23 December local time.",
+        "note": "Evening review: the Kaiser and Sutter California strike windows have ended. Kaiser published return-to-work arrangements; Sutter’s reported additional-day employer lockout is kept separate from the strike. No new automotive, supplier, national, port or rail strike was verified.",
         "sources": [
+          {
+            "name": "Kaiser Permanente · orderly return after CNA strike",
+            "url": "https://about.kaiserpermanente.org/who-we-are/labor-relations/cna-bargaining/cna-bargaining-northern-california/an-orderly-return-to-work-not-a-lockout",
+            "published": "2026-12-22"
+          },
           {
             "name": "National Nurses United · Kaiser two-day AI-safeguards strike",
             "url": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-to-strike-dec-21-and-dec-22-over-unsafe-ai",
@@ -11316,18 +11342,13 @@
             "name": "Castanet · HVC workers await resumed bargaining",
             "url": "https://www.castanetkamloops.net/news/Kamloops/639889/Striking-Highland-Valley-Copper-workers-cautiously-optimistic-as-negotiations-set-to-resume",
             "published": "2026-12-03"
-          },
-          {
-            "name": "ALPA · PAL pilot leaders approve tentative agreement",
-            "url": "https://www.alpa.org/press-room/2026/12/pal-airlines-pilot-leaders-approve-tentative-agreement-for-member-ratification",
-            "published": "2026-12-07"
           }
         ]
       },
       {
         "region": "South America",
         "checkedAt": "2026-12-23",
-        "note": "Midday review: an 85-worker strike at San Antonio Terminal Internacional disrupted gate and cargo operations on 22 December but ended the same day after an agreement; normal operations resumed from the third shift. No Volkswagen cargo loss was identified.",
+        "note": "Evening review found no newer status change after the San Antonio STI strike ended through a same-day agreement. No Volkswagen or supplier cargo impact was verified.",
         "sources": [
           {
             "name": "PuraNoticia · San Antonio STI gate suspended during strike",
@@ -11409,7 +11430,7 @@
       {
         "region": "Asia",
         "checkedAt": "2026-12-23",
-        "note": "Midday review found no new confirmed national, transport/logistics or automotive-supplier status change. Assam’s shutdown remains postponed and Korea’s rail strike remains averted.",
+        "note": "Evening national, transport/logistics and automotive-supplier passes found no new confirmed action or settlement. Assam remains postponed and Korea’s rail strike remains averted.",
         "sources": [
           {
             "name": "Pratidin Time · Assam 22–23 December strike suspended",
@@ -11491,7 +11512,7 @@
       {
         "region": "Africa",
         "checkedAt": "2026-12-23",
-        "note": "Midday review: the Luanda railway strike continues through 24 December with four daily minimum-service trains; Senegal’s health actions remain within their announced windows and Kenya’s aviation strike remains suspended until 8 January.",
+        "note": "Evening review: the Luanda railway strike continues through 24 December; Senegal’s dated health actions remain within their announced windows and Kenya’s aviation strike remains suspended until 8 January.",
         "sources": [
           {
             "name": "O País · Luanda railway strike continues",
@@ -11573,8 +11594,13 @@
       {
         "region": "Australia / Oceania",
         "checkedAt": "2026-12-23",
-        "note": "Midday review: QantasLink A220 protected action continues through 27 December, with about 20 net cancellations on 23 December after contingency capacity. Armaguard’s action remains conditional because no reliable commencement or withdrawal confirmation was found.",
+        "note": "Evening review: QantasLink A220 protected action continues through 27 December. Armaguard’s conditional 23 December date has elapsed, but no reliable confirmation of commencement or withdrawal was found; the record remains explicitly unconfirmed rather than being inferred as cancelled or completed.",
         "sources": [
+          {
+            "name": "Qantas · planned A220 industrial-action travel update",
+            "url": "https://www.qantas.com/en-au/travel-information/updates/",
+            "published": "2026-12-18"
+          },
           {
             "name": "NewsWire via news.com.au · QantasLink cancellations on 23 December",
             "url": "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d",
@@ -11644,18 +11670,13 @@
             "name": "ABC News · Virgin TWU agreement and FAAA action",
             "url": "https://www.abc.net.au/news/2026-12-02/virgin-flight-crew-reach-pay-deal-after-strike-threat/107452694",
             "published": "2026-12-02"
-          },
-          {
-            "name": "TWU · Armaguard strike reconfirmed for 4 December",
-            "url": "https://www.twu.com.au/press/nationwide-cash-transport-strike-tomorrow-as-banks-vs-armaguard-standoff-drags-on/",
-            "published": "2026-12-03"
           }
         ]
       }
     ],
-    "coverageNote": "Full six-region midday review completed on 23 December 2026 with separate national, transport/logistics and automotive/VW-supplier passes. Individual verification dates were preserved where the latest status could not be confirmed.",
-    "refreshStatus": "Midday review refreshed 23 December: San Antonio STI strike ended after same-day agreement; Barcelona airport security programme withdrawn; QantasLink disruption updated; Luanda rail strike remains ongoing; Volkswagen recommendation remains undated.",
-    "dailyTime": "13:00 Europe/Prague",
+    "coverageNote": "Full six-region evening review completed on 23 December 2026 with separate national, transport/logistics and automotive/VW-supplier passes. Prior verification dates were preserved where public reporting did not establish whether conditional action occurred.",
+    "refreshStatus": "Evening review refreshed 23 December: Kaiser and Sutter strike windows ended; Sutter lockout kept separate; Armaguard occurrence remains unconfirmed; Luanda and QantasLink actions continue; no new Volkswagen strike dates.",
+    "dailyTime": "19:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -14195,6 +14216,27 @@
         "name": "NewsWire via news.com.au · QantasLink cancellations on 23 December",
         "url": "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d",
         "published": "2026-12-23",
+        "region": "Australia / Oceania",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Kaiser Permanente · orderly return after CNA strike",
+        "url": "https://about.kaiserpermanente.org/who-we-are/labor-relations/cna-bargaining/cna-bargaining-northern-california/an-orderly-return-to-work-not-a-lockout",
+        "published": "2026-12-22",
+        "region": "North America",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "National Rail · TransPennine Express strike timetable",
+        "url": "https://www.nationalrail.co.uk/disruptions/tpe-industrial-action-20261208/",
+        "published": "2026-12-23",
+        "region": "Europe",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Qantas · planned A220 industrial-action travel update",
+        "url": "https://www.qantas.com/en-au/travel-information/updates/",
+        "published": "2026-12-18",
         "region": "Australia / Oceania",
         "priority": "Transport / logistics"
       }
