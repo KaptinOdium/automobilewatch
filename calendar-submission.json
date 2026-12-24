@@ -6742,11 +6742,16 @@
         "state": "ongoing",
         "date": "2026-12-11",
         "endDate": "2026-12-27",
-        "status": "Protected A220 work bans continue through 27 December; delays, changes and cancellations remain possible",
+        "status": "Protected A220 work bans continue through 27 December; at least 50 Christmas Eve flights cancelled",
         "label": "Ongoing · targeted work bans with operational impact",
-        "summary": "Around 250 National Jet Systems pilots operating QantasLink A220s continue protected industrial action through 27 December. About 30 flights were cancelled on 23 December, while Qantas said added capacity limited the net shortfall to roughly 20 services for the day.",
-        "impact": "Confirmed cancellations continue on A220 routes, although added mainline and Jetstar capacity reduced net disruption. Other Qantas aircraft types are not covered; no automotive freight exposure is established.",
+        "summary": "Around 250 National Jet Systems pilots operating QantasLink A220s continue protected industrial action through 27 December. Qantas confirmed at least 50 domestic cancellations on 24 December, affecting about 10% of its domestic customers, while adding 25 replacement services.",
+        "impact": "At least 50 domestic flights were cancelled on Christmas Eve across major Australian airports. Qantas added 25 services and said most affected customers should arrive within hours of their original time. Other Qantas aircraft types are not covered; no automotive freight exposure is established.",
         "sources": [
+          {
+            "name": "ABC News · at least 50 Christmas Eve Qantas cancellations",
+            "url": "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958",
+            "published": "2026-12-24"
+          },
           {
             "name": "NewsWire via news.com.au · QantasLink cancellations on 23 December",
             "url": "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d",
@@ -6892,6 +6897,14 @@
             "summary": "Qantas continues to list the National Jet Systems A220 industrial action through 27 December and warns of same-day delays, schedule changes or cancellations. No settlement or withdrawal was verified.",
             "sources": [
               "https://www.qantas.com/en-au/travel-information/updates/"
+            ]
+          },
+          {
+            "checked": "2026-12-24",
+            "status": "At least 50 Christmas Eve flights cancelled",
+            "summary": "Qantas confirmed at least 50 domestic cancellations during the ongoing A220 protected action, affecting about 10% of domestic customers; 25 additional services were added.",
+            "sources": [
+              "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958"
             ]
           }
         ]
@@ -11447,7 +11460,7 @@
       {
         "region": "Europe",
         "checkedAt": "2026-12-24",
-        "note": "Morning review confirmed today’s TransPennine Express and First York actions, an additional First York date on 31 December, the early end of Saarbahn’s wave-strike programme, a national French health-sector notice for 24 December, and the completed G4S cash-logistics windows. No new dated Volkswagen warning-strike sites or scale were announced.",
+        "note": "Midday review confirmed today’s TransPennine Express and First York actions, an additional First York date on 31 December, the early end of Saarbahn’s wave-strike programme, a national French health-sector notice for 24 December, and the completed G4S cash-logistics windows. No new dated Volkswagen warning-strike sites or scale were announced.",
         "sources": [
           {
             "name": "National Rail · TransPennine Express 24 December strike timetable",
@@ -11509,7 +11522,7 @@
       {
         "region": "North America",
         "checkedAt": "2026-12-24",
-        "note": "Morning national, transport/logistics and automotive/VW-supplier passes found no new confirmed strike call, cancellation or settlement. Kaiser and Sutter strike windows remain ended; the separate Sutter employer lockout is not counted as strike action.",
+        "note": "Midday national, transport/logistics and automotive/VW-supplier passes found no new confirmed strike call, cancellation or settlement. Kaiser and Sutter strike windows remain ended; the separate Sutter employer lockout is not counted as strike action.",
         "sources": [
           {
             "name": "Kaiser Permanente · orderly return after CNA strike",
@@ -11590,7 +11603,7 @@
       {
         "region": "South America",
         "checkedAt": "2026-12-24",
-        "note": "Morning national, transport/logistics and automotive passes found no newer action after Argentina’s 21 December calls ended and the San Antonio STI strike settled. No Volkswagen or supplier cargo impact was verified.",
+        "note": "Midday national, transport/logistics and automotive passes found no newer action after Argentina’s 21 December calls ended and the San Antonio STI strike settled. No Volkswagen or supplier cargo impact was verified.",
         "sources": [
           {
             "name": "PuraNoticia · San Antonio STI gate suspended during strike",
@@ -11672,7 +11685,7 @@
       {
         "region": "Asia",
         "checkedAt": "2026-12-24",
-        "note": "Morning national, transport/logistics and automotive-supplier passes found no new confirmed strike call or settlement. Korea’s rail strike remains averted; standing Japanese notices are not treated as continuous disruption without dated participation.",
+        "note": "Midday national, transport/logistics and automotive-supplier passes found no new confirmed strike call or settlement. Korea’s rail strike remains averted; standing Japanese notices are not treated as continuous disruption without dated participation.",
         "sources": [
           {
             "name": "Pratidin Time · Assam 22–23 December strike suspended",
@@ -11754,7 +11767,7 @@
       {
         "region": "Africa",
         "checkedAt": "2026-12-24",
-        "note": "Morning review confirmed the Luanda first-phase strike remains scheduled through 24 December, Senegal’s dated health calls remain within their announced windows, and Kenya’s aviation strike remains suspended until 8 January. No new Volkswagen Group Africa action was verified.",
+        "note": "Midday review confirmed the Luanda first-phase strike remains scheduled through 24 December, Senegal’s dated health calls remain within their announced windows, and Kenya’s aviation strike remains suspended until 8 January. No new Volkswagen Group Africa action was verified.",
         "sources": [
           {
             "name": "O País · Luanda railway strike continues",
@@ -11836,8 +11849,13 @@
       {
         "region": "Australia / Oceania",
         "checkedAt": "2026-12-24",
-        "note": "Morning review confirmed QantasLink A220 protected action remains scheduled through 27 December. Armaguard’s conditional 23 December notice still lacks reliable confirmation of commencement or withdrawal, so its prior verified date is preserved. No new automotive or nationwide strike was found.",
+        "note": "Midday review confirmed at least 50 Qantas domestic cancellations on 24 December during the protected A220 action, with 25 replacement services added. Armaguard’s conditional 23 December notice still lacks reliable confirmation of commencement or withdrawal, so its prior verified date is preserved. No new automotive or nationwide strike was found.",
         "sources": [
+          {
+            "name": "ABC News · at least 50 Christmas Eve Qantas cancellations",
+            "url": "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958",
+            "published": "2026-12-24"
+          },
           {
             "name": "Qantas · planned A220 industrial-action travel update",
             "url": "https://www.qantas.com/en-au/travel-information/updates/",
@@ -11907,18 +11925,13 @@
             "name": "News.com.au · Virgin cabin-crew stoppage schedule",
             "url": "https://www.news.com.au/travel/travel-updates/flight-updates/virgin-australia-cabin-crew-vote-to-strike-before-christmas-amid-bitter-pay-dispute/news-story/1889c27c61e9e4c12fcb7d7ab1b041eb",
             "published": "2026-12-02"
-          },
-          {
-            "name": "ABC News · Virgin TWU agreement and FAAA action",
-            "url": "https://www.abc.net.au/news/2026-12-02/virgin-flight-crew-reach-pay-deal-after-strike-threat/107452694",
-            "published": "2026-12-02"
           }
         ]
       }
     ],
-    "coverageNote": "Full six-region morning review completed on 24 December 2026 with separate national/confederation, transport/logistics and automotive/VW-supplier passes, including explicit French CGT, CFDT, FO, UNSA and FSU checks. Prior verification dates were preserved where public reporting did not establish whether conditional action occurred.",
-    "refreshStatus": "Morning review refreshed 24 December: TransPennine Express and First York actions are active; First York added 31 December; Saarbahn and G4S windows ended; France has a dated national health-sector notice; QantasLink and Luanda continue; no new dated Volkswagen stoppage.",
-    "dailyTime": "07:00 Europe/Prague",
+    "coverageNote": "Full six-region midday review completed on 24 December 2026 with separate national/confederation, transport/logistics and automotive/VW-supplier passes, including explicit French CGT, CFDT, FO, UNSA and FSU checks. Prior verification dates were preserved where public reporting did not establish whether conditional action occurred.",
+    "refreshStatus": "Midday review refreshed 24 December: Qantas confirmed at least 50 Christmas Eve cancellations; TransPennine Express and First York actions remain active; First York added 31 December; Saarbahn and G4S windows ended; France has a dated national health-sector notice; no new dated Volkswagen stoppage.",
+    "dailyTime": "13:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
