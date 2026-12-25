@@ -6487,13 +6487,13 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "national-sector",
-        "state": "postponed",
-        "lastChecked": "2026-12-10",
+        "state": "cancelled",
+        "lastChecked": "2026-12-25",
         "date": "2026-12-10",
         "country": "South Korea",
         "title": "KORAIL: 10 December strike put on hold after tentative agreement",
         "time": "Original start: 09:00 KST on 10 December (01:00 CET); on hold, no replacement date announced",
-        "summary": "KORAIL and the Korean Railway Workers’ Union reached a tentative agreement on 9 December. The union put the indefinite strike scheduled for 10 December at 09:00 KST on hold. No replacement date was announced in the cited reports.",
+        "summary": "KORAIL and the Korean Railway Workers’ Union formally signed their 2026 wage and collective agreement on 24 December after members approved the tentative deal. The indefinite national strike planned for 10 December did not begin and is now closed as a settled, cancelled call.",
         "impact": "The 21.5% freight service figure was a contingency plan, not an observed reduction. No new strike-related freight or Volkswagen shipment disruption was verified.",
         "sources": [
           {
@@ -6568,6 +6568,11 @@
             "name": "Yonhap · KORAIL strike postponed and normal service expected",
             "url": "https://m-en.yna.co.kr/view/AEN20261210000300315?section=national%2Fnational",
             "published": "2026-12-10"
+          },
+          {
+            "name": "Aju Press · KORAIL wage and collective agreement signed",
+            "url": "https://www.ajupress.com/view/20261224181670132",
+            "published": "2026-12-24"
           }
         ],
         "screening": {
@@ -6580,7 +6585,7 @@
         "aliases": [
           "KR-KORAIL-2026-12-10"
         ],
-        "status": "10 December strike on hold following tentative agreement",
+        "status": "10 December strike averted; 2026 wage agreement signed on 24 December",
         "evidenceHistory": [
           {
             "lastChecked": "2026-11-26",
@@ -6667,8 +6672,17 @@
             "sources": [
               "https://m-en.yna.co.kr/view/AEN20261210000300315?section=national%2Fnational"
             ]
+          },
+          {
+            "checked": "2026-12-25",
+            "status": "2026 wage and collective agreement signed; strike call closed",
+            "summary": "KORAIL and the union signed the final agreement on 24 December after ratification, confirming the 10 December national strike was averted and the dispute settled.",
+            "sources": [
+              "https://www.ajupress.com/view/20261224181670132"
+            ]
           }
-        ]
+        ],
+        "label": "Cancelled · national rail strike averted by signed agreement"
       },
       {
         "id": "spain-magna-seating-vigo-20261210",
@@ -11846,8 +11860,13 @@
       {
         "region": "Asia",
         "checkedAt": "2026-12-25",
-        "note": "Morning national, transport/logistics and automotive-supplier passes found no new confirmed strike call, cancellation or settlement. Korea’s rail strike remains averted; standing Japanese notices are not treated as continuous disruption without dated participation.",
+        "note": "Midday national, transport/logistics and automotive-supplier review confirmed KORAIL and the railway union signed their 2026 wage and collective agreement on 24 December, closing the postponed 10 December national strike as settled. No new confirmed strike call or supplier disruption was found.",
         "sources": [
+          {
+            "name": "Aju Press · KORAIL wage and collective agreement signed",
+            "url": "https://www.ajupress.com/view/20261224181670132",
+            "published": "2026-12-24"
+          },
           {
             "name": "Pratidin Time · Assam 22–23 December strike suspended",
             "url": "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/assam-transport-strike-suspended-government-assurance-12934387",
@@ -11916,11 +11935,6 @@
           {
             "name": "Yonhap · tentative agreement and 10 December strike put on hold",
             "url": "https://www.yna.co.kr/view/AKR20261209187900063?section=industry%2Fall",
-            "published": "2026-12-09"
-          },
-          {
-            "name": "MoneyToday · union suspends walkout and planned rallies after tentative agreement",
-            "url": "https://www.mt.co.kr/amp/estate/2026/12/10/2026120923584218511",
             "published": "2026-12-09"
           }
         ]
@@ -12090,9 +12104,9 @@
         ]
       }
     ],
-    "coverageNote": "Full six-region morning review completed on 25 December 2026 with separate national/confederation, transport/logistics and automotive/VW-supplier passes, including explicit French CGT, CFDT, FO, UNSA and FSU checks. Prior verification dates were preserved where public reporting did not establish whether conditional action occurred.",
-    "refreshStatus": "Morning review refreshed 25 December: Senegal’s 28–31 December tax-administration strike was suspended before commencement; six 24 December action windows moved to ended; the Met Police call-handler and QantasLink actions remain underway. No new dated Volkswagen stoppage or major general-strike call.",
-    "dailyTime": "07:00 Europe/Prague",
+    "coverageNote": "Full six-region midday review completed on 25 December 2026 with separate national/confederation, transport/logistics and automotive/VW-supplier passes, including explicit French CGT, CFDT, FO, UNSA and FSU checks. Prior verification dates were preserved where public reporting did not establish whether conditional action occurred.",
+    "refreshStatus": "Midday review refreshed 25 December: KORAIL’s postponed national strike is now closed after the 2026 agreement was signed; the earlier Senegal suspension and elapsed 24 December actions remain correctly classified. Met Police call handlers and QantasLink pilots remain in active windows. No new dated Volkswagen stoppage or major general-strike call.",
+    "dailyTime": "13:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -14676,6 +14690,13 @@
         "published": "2026-12-24",
         "region": "Europe",
         "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Aju Press · KORAIL wage and collective agreement signed",
+        "url": "https://www.ajupress.com/view/20261224181670132",
+        "published": "2026-12-24",
+        "region": "Asia",
+        "priority": "Transport / logistics"
       }
     ]
   }
