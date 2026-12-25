@@ -8075,10 +8075,10 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "national rail sector",
-        "state": "ongoing",
-        "status": "National strike programme ongoing; Lisbon partial action through 23 December",
+        "state": "announced",
+        "status": "Lisbon partial action ended 23 December; next full stoppage called for 20:00 on 31 December–06:00 on 1 January",
         "label": "Announced · national rail-sector action",
-        "summary": "SMAQ’s CP strike programme is ongoing from 17 December through 1 January. The full 18 December stoppage has passed; partial Lisbon urban action continues through 23 December, and a further full stoppage is called from 20:00 on 31 December to 06:00 on 1 January. Reporting says 181 Lisbon commuter trains were cancelled by 18:00 on 20 December.",
+        "summary": "SMAQ’s CP strike programme runs through 1 January. The full 18 December stoppage and partial Lisbon urban action through 23 December have ended. The remaining confirmed window is a full stoppage from 20:00 on 31 December to 06:00 on 1 January.",
         "impact": "Passenger rail disruption is confirmed, especially in Lisbon. The current evidence does not establish a nationwide freight shutdown or Volkswagen-specific effect.",
         "sources": [
           {
@@ -8107,7 +8107,7 @@
             "published": "2026-12-15"
           }
         ],
-        "lastChecked": "2026-12-21",
+        "lastChecked": "2026-12-25",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated national rail-sector strike programme with official minimum-service ruling.",
@@ -8121,6 +8121,18 @@
             "sources": [
               "https://www.cp.pt/pt/avisos",
               "https://lisbonbrief.com/lisbon/cp-strike-cancels-181-lisbon-commuter-trains-on-dec-20-and-runs-to-dec-23/"
+            ]
+          },
+          {
+            "checked": "2026-12-25",
+            "status": "Lisbon partial action ended 23 December; next full stoppage called for 20:00 on 31 December–06:00 on 1 January",
+            "summary": "SMAQ’s CP strike programme runs through 1 January. The full 18 December stoppage and partial Lisbon urban action through 23 December have ended. The remaining confirmed window is a full stoppage from 20:00 on 31 December to 06:00 on 1 January.",
+            "sources": [
+              "https://lisbonbrief.com/lisbon/cp-strike-cancels-181-lisbon-commuter-trains-on-dec-20-and-runs-to-dec-23/",
+              "https://www.cp.pt/pt/avisos",
+              "https://ces.pt/decisoes/proc-n-o-arb-41-2026-greve-na-cp-comboios-de-portugal-e-p-e-smaq/",
+              "https://www.rtp.pt/noticias/economia/greve-de-maquinistas-da-cp-decretados-servicos-minimos-para-urbanos-de-lisboa-e-porto_n1785552",
+              "https://www.cp.pt/info/en/search?delta=4&modifiedFrom=2026-12-15&modifiedTo=2026-12-16&q=horarios+comboios&sort=modified-"
             ]
           }
         ]
@@ -10762,6 +10774,106 @@
             ]
           }
         ]
+      },
+      {
+        "id": "portugal-ryanair-groundlink-strike-20261227",
+        "date": "2026-12-27",
+        "endDate": "2026-12-28",
+        "title": "Portugal: Ryanair/Groundlink handling workers’ 48-hour strike",
+        "company": "Ryanair DAC · Groundlink III Handling · SITAVA",
+        "site": "Ryanair ground-handling operations at Portuguese airports",
+        "country": "Portugal",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "national aviation ground handling",
+        "state": "announced",
+        "status": "48-hour ground-handling strike called for 27–28 December; minimum services set",
+        "label": "Announced · aviation ground handling",
+        "summary": "SITAVA called Ryanair and Groundlink ground-handling workers in Portugal to a 48-hour strike on 27–28 December over pay, progression and working conditions. The government set minimum services covering 86 flights across four airports; the union says these represent more than 30% of Ryanair’s planned operation.",
+        "impact": "Potential delays, cancellations and baggage or turnaround disruption on Ryanair services in Portugal. The minimum-services order preserves specified flights; no Volkswagen or freight exposure is identified.",
+        "sources": [
+          {
+            "name": "DGERT · minimum-services order for Ryanair/Groundlink strike",
+            "url": "https://www.dgert.gov.pt/despacho-sm-n-o-83-24-12-sitava_ryanair-e-groundlink-greve-27-e-28-de-dezembro-de-2026",
+            "published": "2026-12-24"
+          },
+          {
+            "name": "SITAVA · Ryanair/Groundlink 27–28 December strike call",
+            "url": "https://www.sitava.pt/press_page/20/ryanair",
+            "published": "2026-12-11"
+          },
+          {
+            "name": "Renascença · strike and overtime-ban scope",
+            "url": "https://rr.pt/noticia/pais/2026/12/24/sitava-critica-servicos-minimos-definidos-pelo-goveno-para-greve-da-ryanair/498846/",
+            "published": "2026-12-24"
+          }
+        ],
+        "lastChecked": "2026-12-25",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed dated aviation ground-handling strike with official minimum services; no automotive exposure verified.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-25",
+            "status": "27–28 December strike confirmed; minimum services set",
+            "summary": "Official and union sources confirm the 48-hour ground-handling strike. The government designated minimum services for 86 flights across four Portuguese airports.",
+            "sources": [
+              "https://www.dgert.gov.pt/despacho-sm-n-o-83-24-12-sitava_ryanair-e-groundlink-greve-27-e-28-de-dezembro-de-2026",
+              "https://www.sitava.pt/press_page/20/ryanair",
+              "https://rr.pt/noticia/pais/2026/12/24/sitava-critica-servicos-minimos-definidos-pelo-goveno-para-greve-da-ryanair/498846/"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "portugal-ryanair-groundlink-overtime-20261225",
+        "date": "2026-12-25",
+        "endDate": "2027-01-31",
+        "title": "Portugal: Ryanair/Groundlink overtime-work ban",
+        "company": "Ryanair DAC · Groundlink III Handling · SITAVA",
+        "site": "Ryanair ground-handling operations at Portuguese airports",
+        "country": "Portugal",
+        "region": "Europe",
+        "category": "milestone",
+        "relevance": "logistics",
+        "scope": "national aviation ground handling",
+        "state": "announced",
+        "status": "Overtime-work ban called from 25 December through 31 January; participation not yet quantified",
+        "label": "Action short of full strike · overtime ban",
+        "summary": "SITAVA separately called Ryanair and Groundlink ground-handling staff to refuse overtime from 25 December 2026 through 31 January 2027. This is action short of the separately dated 48-hour strike on 27–28 December, and actual participation or service effects were not yet quantified at the evening check.",
+        "impact": "Possible reduced resilience for Ryanair ground handling in Portugal, especially during disruption peaks. No direct freight, automotive or Volkswagen exposure is identified.",
+        "sources": [
+          {
+            "name": "SITAVA · Ryanair/Groundlink 27–28 December strike call",
+            "url": "https://www.sitava.pt/press_page/20/ryanair",
+            "published": "2026-12-11"
+          },
+          {
+            "name": "Renascença · strike and overtime-ban scope",
+            "url": "https://rr.pt/noticia/pais/2026/12/24/sitava-critica-servicos-minimos-definidos-pelo-goveno-para-greve-da-ryanair/498846/",
+            "published": "2026-12-24"
+          }
+        ],
+        "lastChecked": "2026-12-25",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed overtime-work ban, separated from the full 27–28 December strike; participation not yet quantified.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-25",
+            "status": "Overtime-work ban called from 25 December through 31 January",
+            "summary": "SITAVA’s overtime refusal began its announced window on 25 December; no participation or operational effect was yet quantified.",
+            "sources": [
+              "https://www.sitava.pt/press_page/20/ryanair",
+              "https://rr.pt/noticia/pais/2026/12/24/sitava-critica-servicos-minimos-definidos-pelo-goveno-para-greve-da-ryanair/498846/"
+            ]
+          }
+        ]
       }
     ],
     "watchlist": [
@@ -11630,7 +11742,7 @@
       {
         "region": "Europe",
         "checkedAt": "2026-12-25",
-        "note": "Morning review found no new dated Volkswagen stoppage or major general-strike call. The 24 December TransPennine Express, First York and French health-sector windows ended; the Metropolitan Police call-handler strike is underway until 26 December. GWR Retail Accounts work-to-rule remains separated in the watchlist as action short of strike.",
+        "note": "Evening review found no new dated Volkswagen stoppage or major general-strike call. Portugal’s Ryanair/Groundlink handling workers have a confirmed 27–28 December strike with official minimum services, plus a separate overtime-work ban called from 25 December through 31 January. CP’s earlier Lisbon partial action ended on 23 December; the next CP full stoppage remains called for New Year’s Eve.",
         "sources": [
           {
             "name": "TSSA · GWR Retail Accounts action short of strike",
@@ -11691,6 +11803,21 @@
             "name": "El País · Barcelona airport security action suspended",
             "url": "https://elpais.com/espana/catalunya/2026-12-22/largas-colas-en-la-segunda-jornada-de-huelga-en-el-prat-he-venido-con-mas-de-cinco-horas-de-antelacion.html",
             "published": "2026-12-22"
+          },
+          {
+            "name": "DGERT · minimum-services order for Ryanair/Groundlink strike",
+            "url": "https://www.dgert.gov.pt/despacho-sm-n-o-83-24-12-sitava_ryanair-e-groundlink-greve-27-e-28-de-dezembro-de-2026",
+            "published": "2026-12-24"
+          },
+          {
+            "name": "SITAVA · Ryanair/Groundlink 27–28 December strike call",
+            "url": "https://www.sitava.pt/press_page/20/ryanair",
+            "published": "2026-12-11"
+          },
+          {
+            "name": "Renascença · strike and overtime-ban scope",
+            "url": "https://rr.pt/noticia/pais/2026/12/24/sitava-critica-servicos-minimos-definidos-pelo-goveno-para-greve-da-ryanair/498846/",
+            "published": "2026-12-24"
           }
         ]
       },
@@ -12104,9 +12231,9 @@
         ]
       }
     ],
-    "coverageNote": "Full six-region midday review completed on 25 December 2026 with separate national/confederation, transport/logistics and automotive/VW-supplier passes, including explicit French CGT, CFDT, FO, UNSA and FSU checks. Prior verification dates were preserved where public reporting did not establish whether conditional action occurred.",
-    "refreshStatus": "Midday review refreshed 25 December: KORAIL’s postponed national strike is now closed after the 2026 agreement was signed; the earlier Senegal suspension and elapsed 24 December actions remain correctly classified. Met Police call handlers and QantasLink pilots remain in active windows. No new dated Volkswagen stoppage or major general-strike call.",
-    "dailyTime": "13:00 Europe/Prague",
+    "coverageNote": "Full six-region evening review completed on 25 December 2026 with separate national/confederation, transport/logistics and automotive/VW-supplier passes, including explicit French CGT, CFDT, FO, UNSA and FSU checks. Prior verification dates were preserved where public reporting did not establish whether conditional action occurred.",
+    "refreshStatus": "Evening review refreshed 25 December: Portugal’s 27–28 December Ryanair/Groundlink handling strike and separate overtime ban were added; KORAIL’s settled call, Senegal’s suspended tax strike and elapsed 24 December actions remain correctly classified. No new dated Volkswagen stoppage or major general-strike call.",
+    "dailyTime": "19:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -14696,6 +14823,27 @@
         "url": "https://www.ajupress.com/view/20261224181670132",
         "published": "2026-12-24",
         "region": "Asia",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "DGERT · minimum-services order for Ryanair/Groundlink strike",
+        "url": "https://www.dgert.gov.pt/despacho-sm-n-o-83-24-12-sitava_ryanair-e-groundlink-greve-27-e-28-de-dezembro-de-2026",
+        "published": "2026-12-24",
+        "region": "Europe",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "SITAVA · Ryanair/Groundlink 27–28 December strike call",
+        "url": "https://www.sitava.pt/press_page/20/ryanair",
+        "published": "2026-12-11",
+        "region": "Europe",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Renascença · strike and overtime-ban scope",
+        "url": "https://rr.pt/noticia/pais/2026/12/24/sitava-critica-servicos-minimos-definidos-pelo-goveno-para-greve-da-ryanair/498846/",
+        "published": "2026-12-24",
+        "region": "Europe",
         "priority": "Transport / logistics"
       }
     ]
