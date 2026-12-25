@@ -1,9 +1,9 @@
 {
-  "expectedRevision": 69,
+  "expectedRevision": 70,
   "snapshot": {
-    "asOf": "2026-12-24",
-    "rangeStart": "2026-12-24",
-    "rangeEnd": "2027-03-23",
+    "asOf": "2026-12-25",
+    "rangeStart": "2026-12-25",
+    "rangeEnd": "2027-03-24",
     "events": [
       {
         "id": "nigeria-apmt-apapa-dockworkers-20261202",
@@ -6742,9 +6742,9 @@
         "state": "ongoing",
         "date": "2026-12-11",
         "endDate": "2026-12-27",
-        "status": "Protected A220 work bans continue through 27 December; at least 50 Christmas Eve flights cancelled",
+        "status": "Protected A220 action continues through 27 December; 45 Christmas Day cancellations reported",
         "label": "Ongoing · targeted work bans with operational impact",
-        "summary": "Around 250 National Jet Systems pilots operating QantasLink A220s continue protected industrial action through 27 December. Qantas confirmed at least 50 domestic cancellations on 24 December, affecting about 10% of its domestic customers, while adding 25 replacement services.",
+        "summary": "Protected industrial action by National Jet Systems A220 pilots continues through 27 December. Reporting on 25 December counted 45 cancelled services and 18 added relief services; Qantas said around 90% of domestic Christmas Day customers were unaffected.",
         "impact": "At least 50 domestic flights were cancelled on Christmas Eve across major Australian airports. Qantas added 25 services and said most affected customers should arrive within hours of their original time. Other Qantas aircraft types are not covered; no automotive freight exposure is established.",
         "sources": [
           {
@@ -6808,7 +6808,7 @@
             "published": "2026-12-11"
           }
         ],
-        "lastChecked": "2026-12-24",
+        "lastChecked": "2026-12-25",
         "screening": {
           "decision": "internal",
           "reason": "Dated protected work bans; explicitly not a work stoppage at this stage.",
@@ -6905,6 +6905,14 @@
             "summary": "Qantas confirmed at least 50 domestic cancellations during the ongoing A220 protected action, affecting about 10% of domestic customers; 25 additional services were added.",
             "sources": [
               "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958"
+            ]
+          },
+          {
+            "checked": "2026-12-25",
+            "status": "Protected A220 action continues through 27 December; 45 Christmas Day cancellations reported",
+            "summary": "Protected industrial action by National Jet Systems A220 pilots continues through 27 December. Reporting on 25 December counted 45 cancelled services and 18 added relief services; Qantas said around 90% of domestic Christmas Day customers were unaffected.",
+            "sources": [
+              "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d"
             ]
           }
         ]
@@ -8636,10 +8644,10 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "regional rail",
-        "state": "ongoing",
-        "status": "First strike phase scheduled through 24 December; four daily minimum-service trains",
-        "label": "Ongoing · regional passenger rail",
-        "summary": "Workers at Caminho de Ferro de Luanda began the first phase of an intermittent strike on 21 December after wage negotiations failed to produce a suspension agreement. The 21–24 December phase reduces the Viana–Bungo service to four trains daily—two morning and two afternoon services—while talks continue.",
+        "state": "ended",
+        "status": "First strike phase ended 24 December; dispute unresolved and talks due",
+        "label": "Ended · first regional-rail phase",
+        "summary": "The first intermittent strike phase on the Viana–Bungo corridor ended on 24 December. Four minimum-service trains operated daily; no settlement or extension was verified, and the parties were due to meet on 27 December.",
         "impact": "Confirmed disruption to passenger rail in the Luanda corridor. The reviewed sources do not establish freight, automotive or Volkswagen exposure.",
         "sources": [
           {
@@ -8653,7 +8661,7 @@
             "published": "2026-12-22"
           }
         ],
-        "lastChecked": "2026-12-24",
+        "lastChecked": "2026-12-25",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated transport-sector strike with minimum services; no automotive exposure verified.",
@@ -8676,6 +8684,15 @@
             "sources": [
               "https://ciam.gov.ao/ao/noticia/5747",
               "https://opais.ao/sociedade/mantem-se-o-braco-de-ferro-entre-o-sifa-e-la-direccao-do-cfl-e-greve-prossegue/"
+            ]
+          },
+          {
+            "checked": "2026-12-25",
+            "status": "First strike phase ended 24 December; dispute unresolved and talks due",
+            "summary": "The first intermittent strike phase on the Viana–Bungo corridor ended on 24 December. Four minimum-service trains operated daily; no settlement or extension was verified, and the parties were due to meet on 27 December.",
+            "sources": [
+              "https://ciam.gov.ao/ao/noticia/5747",
+              "https://opais.ao/sociedade/mantem-se-o-braco-de-ferro-entre-o-sifa-e-a-direccao-do-cfl-e-greve-prossegue/"
             ]
           }
         ]
@@ -9303,10 +9320,10 @@
         "category": "strike",
         "relevance": "nationwide",
         "scope": "national-sector",
-        "state": "ongoing",
-        "status": "72-hour national health strike scheduled for 22–24 December",
-        "label": "Ongoing · national health sector",
-        "summary": "ASAS And Gueusseum called a 72-hour total strike across Senegal’s health and social-care sector for 22–24 December, alongside data withholding and programme boycotts. This is a separate union programme that overlaps with F2S’s confirmed 23–24 December call; the overlapping dates are not treated as additive disruption.",
+        "state": "ended",
+        "status": "22–24 December strike window ended; no settlement or extension verified",
+        "label": "Ended · national health sector",
+        "summary": "ASAS And Gueusseum’s announced 72-hour national health-sector strike window ended on 24 December. No settlement or extension was verified in the reviewed reporting.",
         "impact": "Nationwide health and social-care disruption is possible subject to emergency coverage. No automotive or Volkswagen exposure is identified.",
         "sources": [
           {
@@ -9320,7 +9337,7 @@
             "published": "2026-12-20"
           }
         ],
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-25",
         "screening": {
           "decision": "internal",
           "reason": "Dated nationwide sector strike call by a distinct union alliance.",
@@ -9331,6 +9348,15 @@
             "checked": "2026-12-22",
             "status": "72-hour national health strike begins 22 December",
             "summary": "ASAS And Gueusseum announced a total national health-sector strike for 22–24 December, overlapping a separate F2S call on 23–24 December.",
+            "sources": [
+              "https://eng.madar.mr/senegal/senegal-and-gueusseum-72-hour-health-strike-minister-ibrahima-sy-persona-non-grata-20261220",
+              "https://seneweb.com/en/news/Sante/brassards-noirs-greve-et-retention-de-donnees-le-nouveau-bras-de-fer-dand-gueusseum-avec-le-ministere-de-la-sante_n_999006928.html"
+            ]
+          },
+          {
+            "checked": "2026-12-25",
+            "status": "22–24 December strike window ended; no settlement or extension verified",
+            "summary": "ASAS And Gueusseum’s announced 72-hour national health-sector strike window ended on 24 December. No settlement or extension was verified in the reviewed reporting.",
             "sources": [
               "https://eng.madar.mr/senegal/senegal-and-gueusseum-72-hour-health-strike-minister-ibrahima-sy-persona-non-grata-20261220",
               "https://seneweb.com/en/news/Sante/brassards-noirs-greve-et-retention-de-donnees-le-nouveau-bras-de-fer-dand-gueusseum-avec-le-ministere-de-la-sante_n_999006928.html"
@@ -9674,10 +9700,10 @@
         "category": "strike",
         "relevance": "nationwide",
         "scope": "national-sector",
-        "state": "announced",
-        "status": "Nationwide 48-hour strike called for 23–24 December",
-        "label": "Announced · national health sector",
-        "summary": "F2S’s nationwide 48-hour strike across health and social-care facilities remains called for 23–24 December. Its wider programme began with a vaccination-activity boycott on 21 December. A separate ASAS And Gueusseum action covers 22–24 December; the overlapping dates are tracked separately and are not summed as independent nationwide shutdowns.",
+        "state": "ended",
+        "status": "23–24 December strike window ended; no settlement or extension verified",
+        "label": "Ended · national health sector",
+        "summary": "F2S’s announced 48-hour national health and social-care strike window ended on 24 December. No settlement or extension was verified; the overlapping ASAS programme is tracked separately.",
         "impact": "National health and social-care services may be disrupted, subject to emergency coverage. No automotive or Volkswagen exposure is identified.",
         "sources": [
           {
@@ -9691,7 +9717,7 @@
             "published": "2026-12-16"
           }
         ],
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-25",
         "screening": {
           "decision": "internal",
           "reason": "Dated nationwide sector strike call.",
@@ -9711,6 +9737,15 @@
             "checked": "2026-12-22",
             "status": "23–24 December call remains announced; overlaps distinct ASAS programme",
             "summary": "F2S’s nationwide 48-hour strike across health and social-care facilities remains called for 23–24 December. Its wider programme began with a vaccination-activity boycott on 21 December. A separate ASAS And Gueusseum action covers 22–24 December; the overlapping dates are tracked separately and are not summed as independent nationwide shutdowns.",
+            "sources": [
+              "https://actusen.sn/sante-la-f2s-decline-son-nouveau-plan-daction-pour-la-satisfaction-de-ses-revendications/",
+              "https://www.pressafrik.com/Sante-et-action-sociale-la-F2S-lance-un-calendrier-de-mobilisation-des-le-21-decembre-avec-un-boycott-vaccinal-et-une_a316205.amp.html"
+            ]
+          },
+          {
+            "checked": "2026-12-25",
+            "status": "23–24 December strike window ended; no settlement or extension verified",
+            "summary": "F2S’s announced 48-hour national health and social-care strike window ended on 24 December. No settlement or extension was verified; the overlapping ASAS programme is tracked separately.",
             "sources": [
               "https://actusen.sn/sante-la-f2s-decline-son-nouveau-plan-daction-pour-la-satisfaction-de-ses-revendications/",
               "https://www.pressafrik.com/Sante-et-action-sociale-la-F2S-lance-un-calendrier-de-mobilisation-des-le-21-decembre-avec-un-boycott-vaccinal-et-une_a316205.amp.html"
@@ -9793,12 +9828,12 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "local passenger transport",
-        "state": "ongoing",
+        "state": "ended",
         "date": "2026-12-24",
         "endDate": "2026-12-24",
-        "status": "Christmas Eve driver strike underway with reduced and short-notice services",
-        "label": "Ongoing · local bus strike",
-        "summary": "About 200 First York drivers are striking on 24 December over pay parity. First Bus says reduced frequencies and short-notice cancellations are expected, while contracted operators are supporting some Park & Ride and city services.",
+        "status": "24 December strike completed; separate 31 December date remains announced",
+        "label": "Ended · local bus strike",
+        "summary": "The First York driver strike on 24 December has ended. First Bus operated reduced services and warned of short-notice cancellations; a separate strike date remains announced for 31 December.",
         "impact": "Local passenger-bus disruption in York, with some journeys not running and services finishing earlier than usual; no direct freight or Volkswagen exposure verified.",
         "sources": [
           {
@@ -9812,7 +9847,7 @@
             "published": "2026-12-18"
           }
         ],
-        "lastChecked": "2026-12-24",
+        "lastChecked": "2026-12-25",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed local passenger-transport strike; no automotive exposure verified.",
@@ -9824,6 +9859,15 @@
             "status": "Christmas Eve strike underway with reduced services",
             "summary": "First Bus confirmed the 24 December industrial action is affecting York services and published reduced-service arrangements.",
             "sources": [
+              "https://www.firstbus.co.uk/york/news-and-service-updates/industrial-action-york"
+            ]
+          },
+          {
+            "checked": "2026-12-25",
+            "status": "24 December strike completed; separate 31 December date remains announced",
+            "summary": "The First York driver strike on 24 December has ended. First Bus operated reduced services and warned of short-notice cancellations; a separate strike date remains announced for 31 December.",
+            "sources": [
+              "https://sharepoint.unitetheunion.org/news-events/news/2026/december/first-york-christmas-eve-strike-announced-after-company-dishonesty",
               "https://www.firstbus.co.uk/york/news-and-service-updates/industrial-action-york"
             ]
           }
@@ -9841,9 +9885,9 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "passenger rail",
-        "state": "ongoing",
-        "label": "Ongoing · 24-hour conductor strike",
-        "summary": "RMT conductors are taking a 24-hour strike on 24 December after productivity talks failed to produce acceptable guarantees or proposals. National Rail says only a very limited number of TransPennine Express services will operate. This is one of four separately dated strike days; the records do not imply continuous action between them.",
+        "state": "ended",
+        "label": "Ended · 24-hour conductor strike",
+        "summary": "The separately dated 24 December conductor strike window has elapsed. A very limited timetable operated across the TransPennine Express network; further strike dates remain separately scheduled for 27 and 31 December.",
         "impact": "A very limited timetable is operating across the TransPennine Express network on 24 December; later strike dates remain separately scheduled for 27 and 31 December.",
         "sources": [
           {
@@ -9862,13 +9906,13 @@
             "published": "2026-12-16"
           }
         ],
-        "lastChecked": "2026-12-24",
+        "lastChecked": "2026-12-25",
         "screening": {
           "decision": "internal",
           "reason": "Dated passenger-rail sector strike; no direct VW exposure verified.",
           "exposureVerified": false
         },
-        "status": "24-hour conductor strike underway; very limited network service",
+        "status": "24 December strike completed; further strike dates remain on 27 and 31 December",
         "evidenceHistory": [
           {
             "checked": "2026-12-24",
@@ -9876,6 +9920,16 @@
             "summary": "National Rail confirmed that the 24 December conductor strike is affecting all TransPennine Express routes and only a very limited number of services are planned.",
             "sources": [
               "https://www.nationalrail.co.uk/disruptions/tpe-industrial-action-20261208/"
+            ]
+          },
+          {
+            "checked": "2026-12-25",
+            "status": "24 December strike completed; further strike dates remain on 27 and 31 December",
+            "summary": "The separately dated 24 December conductor strike window has elapsed. A very limited timetable operated across the TransPennine Express network; further strike dates remain separately scheduled for 27 and 31 December.",
+            "sources": [
+              "https://www.nationalrail.co.uk/disruptions/tpe-industrial-action-20261208/",
+              "https://www.rmt.org.uk/news/rmt-conductors-on-tpe-to-take-strike-action/",
+              "https://www.rmt.org.uk/news/archive/?p=1"
             ]
           }
         ]
@@ -10500,10 +10554,10 @@
         "category": "strike",
         "relevance": "nationwide",
         "scope": "national-sector",
-        "state": "announced",
-        "status": "National strike notice covers 24 December; participation not yet quantified",
-        "label": "Announced · national-sector notice",
-        "summary": "CGT Santé Action Sociale filed a national strike notice covering 24 December for medical and non-medical staff in public and private health, social-care and medico-social establishments. The notice confirms the call, but reviewed sources do not yet quantify actual participation or service effects.",
+        "state": "ended",
+        "status": "24 December national notice window elapsed; participation not quantified",
+        "label": "Ended · national-sector notice",
+        "summary": "The CGT Santé Action Sociale national notice covered 24 December and its dated window has elapsed. Reviewed sources did not quantify actual participation or service effects.",
         "impact": "Potential disruption in French health and social-care services. No direct automotive or Volkswagen production impact is inferred.",
         "sources": [
           {
@@ -10512,12 +10566,22 @@
             "published": "2026-12-10"
           }
         ],
-        "lastChecked": "2026-12-24",
+        "lastChecked": "2026-12-25",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed national-sector strike notice; actual participation not yet quantified.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-25",
+            "status": "24 December national notice window elapsed; participation not quantified",
+            "summary": "The CGT Santé Action Sociale national notice covered 24 December and its dated window has elapsed. Reviewed sources did not quantify actual participation or service effects.",
+            "sources": [
+              "https://cgt-sante-action-sociale.fr/wp-content/uploads/2026/12/18-12-au-24-12-2026.pdf"
+            ]
+          }
+        ]
       },
       {
         "id": "uk-g4s-cash-services-20261215",
@@ -10572,24 +10636,40 @@
         "category": "strike",
         "relevance": "industry",
         "scope": "public emergency communications",
-        "state": "announced",
-        "status": "Targeted strike called from 18:30 on 24 December to 07:00 on 26 December",
-        "label": "Announced · public-service strike",
-        "summary": "PCS members working as Metropolitan Police 999 and 101 call handlers are called to targeted strike action from 18:30 on Christmas Eve until 07:00 on Boxing Day as part of the union’s wider national civil-service campaign.",
+        "state": "ongoing",
+        "status": "Targeted call-handler strike underway until 07:00 on 26 December",
+        "label": "Ongoing · public-service strike",
+        "summary": "PCS members in the Metropolitan Police communications command are taking targeted strike action from 18:30 on 24 December until 07:00 on 26 December. PCS reported that the Met arranged bonuses, overtime and altered shifts for cover after talks did not resolve the dispute.",
         "impact": "Potential disruption to civilian emergency and non-emergency call handling in London. No automotive or logistics exposure is identified.",
         "sources": [
           {
             "name": "PCS · Met Police call handlers’ Christmas strike",
             "url": "https://www.pcs.org.uk/news-events/news/pcs-members-met-police-strike-over-christmas",
             "published": "2026-12-18"
+          },
+          {
+            "name": "PCS · Met Police strike cover update",
+            "url": "https://www.pcs.org.uk/news-events/news/met-polices-desperate-attempts-undermine-christmas-strike",
+            "published": "2026-12-24"
           }
         ],
-        "lastChecked": "2026-12-24",
+        "lastChecked": "2026-12-25",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated public-service strike call at a London employer; not a national shutdown.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-25",
+            "status": "Targeted call-handler strike underway until 07:00 on 26 December",
+            "summary": "PCS members in the Metropolitan Police communications command are taking targeted strike action from 18:30 on 24 December until 07:00 on 26 December. PCS reported that the Met arranged bonuses, overtime and altered shifts for cover after talks did not resolve the dispute.",
+            "sources": [
+              "https://www.pcs.org.uk/news-events/news/pcs-members-met-police-strike-over-christmas",
+              "https://www.pcs.org.uk/news-events/news/met-polices-desperate-attempts-undermine-christmas-strike"
+            ]
+          }
+        ]
       },
       {
         "id": "uk-first-york-bus-20261231",
@@ -10621,6 +10701,53 @@
           "reason": "Confirmed dated local passenger-transport strike.",
           "exposureVerified": false
         }
+      },
+      {
+        "id": "senegal-said-staf-tax-strike-20261228",
+        "date": "2026-12-28",
+        "endDate": "2026-12-31",
+        "title": "Senegal: four-day tax-administration strike suspended",
+        "company": "DGID tax and land administration · SAID · STAF",
+        "site": "Tax and land-administration services nationwide",
+        "country": "Senegal",
+        "region": "Africa",
+        "category": "strike",
+        "relevance": "nationwide",
+        "scope": "national-sector",
+        "state": "postponed",
+        "status": "Four-day strike planned from 28 December suspended as consultations begin",
+        "label": "Postponed · national tax administration",
+        "summary": "SAID and STAF suspended their four-day general strike planned from 28 December after consultations began with authorities over the DGID/DGCAF reform. No replacement dates were announced; the unions maintained their demands and reserved the right to resume action if talks fail.",
+        "impact": "The planned nationwide tax-administration stoppage is not proceeding on 28–31 December under the current suspension. No automotive or Volkswagen exposure is identified.",
+        "sources": [
+          {
+            "name": "Dakaractu · SAID and STAF suspend 28 December strike",
+            "url": "https://www.dakaractu.com/Scission-de-la-DGID-le-SAID-et-le-STAF-suspendent-la-greve-prevue-le-28-decembre_a279649.html",
+            "published": "2026-12-24"
+          },
+          {
+            "name": "APS · original DGID four-day strike call",
+            "url": "https://aps.sn/dgid-les-syndicats-lancent-un-mouvement-daction-contre-la-scission-de-la-direction/",
+            "published": "2026-12-08"
+          }
+        ],
+        "lastChecked": "2026-12-25",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed national-sector strike call suspended before commencement; no replacement dates announced.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-25",
+            "status": "28–31 December strike suspended before commencement",
+            "summary": "SAID and STAF suspended the four-day general strike after consultations began with the authorities. The unions maintained their demands and reserved the right to resume action if talks fail.",
+            "sources": [
+              "https://www.dakaractu.com/Scission-de-la-DGID-le-SAID-et-le-STAF-suspendent-la-greve-prevue-le-28-decembre_a279649.html",
+              "https://aps.sn/dgid-les-syndicats-lancent-un-mouvement-daction-contre-la-scission-de-la-direction/"
+            ]
+          }
+        ]
       }
     ],
     "watchlist": [
@@ -11488,8 +11615,8 @@
     "coverage": [
       {
         "region": "Europe",
-        "checkedAt": "2026-12-24",
-        "note": "Evening review found no new dated Volkswagen stoppage or major general-strike call. Today’s TransPennine Express and First York strikes remain within their announced windows. GWR Retail Accounts staff began continuous work-to-rule action, explicitly short of a strike, and it is therefore separated into the watchlist.",
+        "checkedAt": "2026-12-25",
+        "note": "Morning review found no new dated Volkswagen stoppage or major general-strike call. The 24 December TransPennine Express, First York and French health-sector windows ended; the Metropolitan Police call-handler strike is underway until 26 December. GWR Retail Accounts work-to-rule remains separated in the watchlist as action short of strike.",
         "sources": [
           {
             "name": "TSSA · GWR Retail Accounts action short of strike",
@@ -11555,8 +11682,8 @@
       },
       {
         "region": "North America",
-        "checkedAt": "2026-12-24",
-        "note": "Evening national, transport/logistics and automotive/VW-supplier passes found no new confirmed strike call, cancellation or settlement. Kaiser and Sutter strike windows remain ended; the separate Sutter employer lockout is not counted as strike action.",
+        "checkedAt": "2026-12-25",
+        "note": "Morning national, transport/logistics and automotive/VW-supplier passes found no new confirmed strike call, cancellation or settlement. Kaiser and Sutter strike windows remain ended; the separate Sutter employer lockout is not counted as strike action.",
         "sources": [
           {
             "name": "Kaiser Permanente · orderly return after CNA strike",
@@ -11636,8 +11763,8 @@
       },
       {
         "region": "South America",
-        "checkedAt": "2026-12-24",
-        "note": "Evening national, transport/logistics and automotive passes found no newer action after Argentina’s 21 December calls ended and the San Antonio STI strike settled. No Volkswagen or supplier cargo impact was verified.",
+        "checkedAt": "2026-12-25",
+        "note": "Morning national, transport/logistics and automotive passes found no new confirmed strike call, cancellation or settlement. Argentina’s 21 December calls remain ended and the San Antonio STI strike remains settled; no Volkswagen or supplier cargo impact was verified.",
         "sources": [
           {
             "name": "PuraNoticia · San Antonio STI gate suspended during strike",
@@ -11718,8 +11845,8 @@
       },
       {
         "region": "Asia",
-        "checkedAt": "2026-12-24",
-        "note": "Evening national, transport/logistics and automotive-supplier passes found no new confirmed strike call or settlement. Korea’s rail strike remains averted; standing Japanese notices are not treated as continuous disruption without dated participation.",
+        "checkedAt": "2026-12-25",
+        "note": "Morning national, transport/logistics and automotive-supplier passes found no new confirmed strike call, cancellation or settlement. Korea’s rail strike remains averted; standing Japanese notices are not treated as continuous disruption without dated participation.",
         "sources": [
           {
             "name": "Pratidin Time · Assam 22–23 December strike suspended",
@@ -11800,8 +11927,8 @@
       },
       {
         "region": "Africa",
-        "checkedAt": "2026-12-24",
-        "note": "Evening review confirmed the Luanda first-phase strike remains scheduled through 24 December, Senegal’s dated health calls remain within their announced windows, and Kenya’s aviation strike remains suspended until 8 January. No new Volkswagen Group Africa action was verified.",
+        "checkedAt": "2026-12-25",
+        "note": "Morning review moved the Luanda first-phase rail strike and Senegal’s dated health-sector calls to ended after their windows elapsed. SAID and STAF suspended the four-day Senegal tax-administration strike planned from 28 December as consultations began. Kenya’s aviation strike remains suspended until 8 January; no Volkswagen Group Africa action was verified.",
         "sources": [
           {
             "name": "O País · Luanda railway strike continues",
@@ -11839,11 +11966,6 @@
             "published": "2026-12-19"
           },
           {
-            "name": "Reuters · Kenya aviation strike threat from 23 December",
-            "url": "https://www.reuters.com/business/world-at-work/kenya-aviation-workers-threaten-strike-december-23-2026-12-17/",
-            "published": "2026-12-17"
-          },
-          {
             "name": "The Star Kenya · KAWU strike notice for 23 December",
             "url": "https://www.the-star.co.ke/news/2026-12-16-kenya-airport-workers-issue-fresh-strike-notice",
             "published": "2026-12-16"
@@ -11874,16 +11996,21 @@
             "published": "2026-12-11"
           },
           {
-            "name": "Vanguard · Nigeria payments begin and month-end ultimatum",
-            "url": "https://www.vanguardngr.com/2026/12/labour-issues-fresh-ultimatum-to-fg-govs-over-pending-entitlements/",
-            "published": "2026-12-14"
+            "name": "Dakaractu · SAID and STAF suspend 28 December strike",
+            "url": "https://www.dakaractu.com/Scission-de-la-DGID-le-SAID-et-le-STAF-suspendent-la-greve-prevue-le-28-decembre_a279649.html",
+            "published": "2026-12-24"
+          },
+          {
+            "name": "APS · original DGID four-day strike call",
+            "url": "https://aps.sn/dgid-les-syndicats-lancent-un-mouvement-daction-contre-la-scission-de-la-direction/",
+            "published": "2026-12-08"
           }
         ]
       },
       {
         "region": "Australia / Oceania",
-        "checkedAt": "2026-12-24",
-        "note": "Evening review confirmed at least 50 Qantas domestic cancellations on 24 December during the protected A220 action, with 25 replacement services added. Armaguard’s conditional 23 December notice still lacks reliable confirmation of commencement or withdrawal, so its prior verified date is preserved. No new automotive or nationwide strike was found.",
+        "checkedAt": "2026-12-25",
+        "note": "Morning review confirmed QantasLink A220 protected action continues through 27 December, with 45 Christmas Day cancellations reported and relief flights added. No Volkswagen or supplier action was found; Armaguard’s conditional warning remains unconfirmed, so its earlier verification date is preserved.",
         "sources": [
           {
             "name": "ABC News · at least 50 Christmas Eve Qantas cancellations",
@@ -11894,11 +12021,6 @@
             "name": "Qantas · planned A220 industrial-action travel update",
             "url": "https://www.qantas.com/en-au/travel-information/updates/",
             "published": "2026-12-18"
-          },
-          {
-            "name": "NewsWire via news.com.au · QantasLink cancellations on 23 December",
-            "url": "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d",
-            "published": "2026-12-23"
           },
           {
             "name": "Qantas · planned A220 industrial-action travel update",
@@ -11959,13 +12081,18 @@
             "name": "News.com.au · Virgin cabin-crew stoppage schedule",
             "url": "https://www.news.com.au/travel/travel-updates/flight-updates/virgin-australia-cabin-crew-vote-to-strike-before-christmas-amid-bitter-pay-dispute/news-story/1889c27c61e9e4c12fcb7d7ab1b041eb",
             "published": "2026-12-02"
+          },
+          {
+            "name": "News.com.au · Christmas Day QantasLink cancellations",
+            "url": "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d",
+            "published": "2026-12-25"
           }
         ]
       }
     ],
-    "coverageNote": "Full six-region evening review completed on 24 December 2026 with separate national/confederation, transport/logistics and automotive/VW-supplier passes, including explicit French CGT, CFDT, FO, UNSA and FSU checks. Prior verification dates were preserved where public reporting did not establish whether conditional action occurred.",
-    "refreshStatus": "Evening review refreshed 24 December: GWR Retail Accounts work-to-rule added to the watchlist as action short of strike; QantasLink, TransPennine Express, First York and Luanda remain within current windows; no new dated Volkswagen stoppage or major general-strike call.",
-    "dailyTime": "19:00 Europe/Prague",
+    "coverageNote": "Full six-region morning review completed on 25 December 2026 with separate national/confederation, transport/logistics and automotive/VW-supplier passes, including explicit French CGT, CFDT, FO, UNSA and FSU checks. Prior verification dates were preserved where public reporting did not establish whether conditional action occurred.",
+    "refreshStatus": "Morning review refreshed 25 December: Senegal’s 28–31 December tax-administration strike was suspended before commencement; six 24 December action windows moved to ended; the Met Police call-handler and QantasLink actions remain underway. No new dated Volkswagen stoppage or major general-strike call.",
+    "dailyTime": "07:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -14528,6 +14655,27 @@
         "published": "2026-12-18",
         "region": "Australia / Oceania",
         "priority": "Transport / logistics"
+      },
+      {
+        "name": "Dakaractu · SAID and STAF suspend 28 December strike",
+        "url": "https://www.dakaractu.com/Scission-de-la-DGID-le-SAID-et-le-STAF-suspendent-la-greve-prevue-le-28-decembre_a279649.html",
+        "published": "2026-12-24",
+        "region": "Africa",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "APS · original DGID four-day strike call",
+        "url": "https://aps.sn/dgid-les-syndicats-lancent-un-mouvement-daction-contre-la-scission-de-la-direction/",
+        "published": "2026-12-08",
+        "region": "Africa",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "PCS · Met Police strike cover update",
+        "url": "https://www.pcs.org.uk/news-events/news/met-polices-desperate-attempts-undermine-christmas-strike",
+        "published": "2026-12-24",
+        "region": "Europe",
+        "priority": "Regional / nationwide"
       }
     ]
   }
