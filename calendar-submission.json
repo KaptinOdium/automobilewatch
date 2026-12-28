@@ -1,9 +1,9 @@
 {
   "expectedRevision": 70,
   "snapshot": {
-    "asOf": "2026-12-25",
-    "rangeStart": "2026-12-25",
-    "rangeEnd": "2027-03-24",
+    "asOf": "2026-12-28",
+    "rangeStart": "2026-12-28",
+    "rangeEnd": "2027-03-27",
     "events": [
       {
         "id": "nigeria-apmt-apapa-dockworkers-20261202",
@@ -6753,12 +6753,12 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "airline",
-        "state": "ongoing",
+        "state": "ended",
         "date": "2026-12-11",
         "endDate": "2026-12-27",
-        "status": "Protected A220 action continues through 27 December; 45 Christmas Day cancellations reported",
-        "label": "Ongoing · targeted work bans with operational impact",
-        "summary": "Protected industrial action by National Jet Systems A220 pilots continues through 27 December. Reporting on 25 December counted 45 cancelled services and 18 added relief services; Qantas said around 90% of domestic Christmas Day customers were unaffected.",
+        "status": "Protected A220 action window ended on 27 December; no extension or settlement verified",
+        "label": "Ended · protected work bans",
+        "summary": "The published National Jet Systems A220 protected-action window ended on 27 December after causing flight cancellations during the Christmas period. No extension, withdrawal or collective-agreement settlement was verified in the 28 December review.",
         "impact": "At least 50 domestic flights were cancelled on Christmas Eve across major Australian airports. Qantas added 25 services and said most affected customers should arrive within hours of their original time. Other Qantas aircraft types are not covered; no automotive freight exposure is established.",
         "sources": [
           {
@@ -6822,7 +6822,7 @@
             "published": "2026-12-11"
           }
         ],
-        "lastChecked": "2026-12-25",
+        "lastChecked": "2026-12-28",
         "screening": {
           "decision": "internal",
           "reason": "Dated protected work bans; explicitly not a work stoppage at this stage.",
@@ -6927,6 +6927,15 @@
             "summary": "Protected industrial action by National Jet Systems A220 pilots continues through 27 December. Reporting on 25 December counted 45 cancelled services and 18 added relief services; Qantas said around 90% of domestic Christmas Day customers were unaffected.",
             "sources": [
               "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d"
+            ]
+          },
+          {
+            "checked": "2026-12-28",
+            "status": "Protected A220 action window ended on 27 December; no extension or settlement verified",
+            "summary": "The published National Jet Systems A220 protected-action window ended on 27 December after causing flight cancellations during the Christmas period. No extension, withdrawal or collective-agreement settlement was verified in the 28 December review.",
+            "sources": [
+              "https://www.qantas.com/en-au/travel-information/updates",
+              "https://aapnews.aap.com.au/news/christmas-flights-cut-as-regional-pilots-battle-qantas"
             ]
           }
         ]
@@ -9972,9 +9981,9 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "passenger rail",
-        "state": "announced",
-        "label": "Announced · 24-hour conductor strike",
-        "summary": "RMT conductors are called to a 24-hour strike after productivity talks failed to produce acceptable guarantees or proposals. This is one of four separately dated strike days; the records do not imply continuous action between them.",
+        "state": "ended",
+        "label": "Ended · 24-hour conductor strike",
+        "summary": "The separately dated 27 December TransPennine Express conductor strike completed its 24-hour window. National Rail reported a significantly reduced timetable and no strike replacement buses; the separate 31 December action remains announced.",
         "impact": "Potential cancellations and reduced service across TransPennine Express routes; exact timetable impact remains to be confirmed.",
         "sources": [
           {
@@ -9986,15 +9995,30 @@
             "name": "RMT · 20 December strike reconfirmed",
             "url": "https://www.rmt.org.uk/news/archive/?p=1",
             "published": "2026-12-16"
+          },
+          {
+            "name": "National Rail · TransPennine Express 27 and 31 December disruption",
+            "url": "https://www.nationalrail.co.uk/disruptions/tpe-industrial-action-20261208/",
+            "published": "2026-12-27"
           }
         ],
-        "lastChecked": "2026-12-18",
+        "lastChecked": "2026-12-28",
         "screening": {
           "decision": "internal",
           "reason": "Dated passenger-rail sector strike; no direct VW exposure verified.",
           "exposureVerified": false
         },
-        "status": "24-hour conductor strike called for 27 December"
+        "status": "27 December conductor strike completed with significantly reduced service",
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-28",
+            "status": "27 December conductor strike completed with significantly reduced service",
+            "summary": "The separately dated 27 December TransPennine Express conductor strike completed its 24-hour window. National Rail reported a significantly reduced timetable and no strike replacement buses; the separate 31 December action remains announced.",
+            "sources": [
+              "https://www.nationalrail.co.uk/disruptions/tpe-industrial-action-20261208/"
+            ]
+          }
+        ]
       },
       {
         "id": "portugal-easyjet-20261230",
@@ -10098,15 +10122,30 @@
             "name": "RMT · 20 December strike reconfirmed",
             "url": "https://www.rmt.org.uk/news/archive/?p=1",
             "published": "2026-12-16"
+          },
+          {
+            "name": "National Rail · TransPennine Express 27 and 31 December disruption",
+            "url": "https://www.nationalrail.co.uk/disruptions/tpe-industrial-action-20261208/",
+            "published": "2026-12-27"
           }
         ],
-        "lastChecked": "2026-12-18",
+        "lastChecked": "2026-12-28",
         "screening": {
           "decision": "internal",
           "reason": "Dated passenger-rail sector strike; no direct VW exposure verified.",
           "exposureVerified": false
         },
-        "status": "24-hour conductor strike called for 31 December"
+        "status": "24-hour conductor strike remains called for 31 December; significantly reduced service expected",
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-28",
+            "status": "24-hour conductor strike remains called for 31 December; significantly reduced service expected",
+            "summary": "National Rail continues to list the 31 December conductor strike and advises passengers to expect a significantly reduced timetable.",
+            "sources": [
+              "https://www.nationalrail.co.uk/disruptions/tpe-industrial-action-20261208/"
+            ]
+          }
+        ]
       },
       {
         "id": "vw-peace-20261231",
@@ -10662,10 +10701,10 @@
         "category": "strike",
         "relevance": "industry",
         "scope": "public emergency communications",
-        "state": "ongoing",
-        "status": "Targeted call-handler strike underway until 07:00 on 26 December",
-        "label": "Ongoing · public-service strike",
-        "summary": "PCS members in the Metropolitan Police communications command are taking targeted strike action from 18:30 on 24 December until 07:00 on 26 December. PCS reported that the Met arranged bonuses, overtime and altered shifts for cover after talks did not resolve the dispute.",
+        "state": "ended",
+        "status": "Targeted call-handler strike completed at 07:00 on 26 December",
+        "label": "Ended · public-service strike",
+        "summary": "PCS members in the Metropolitan Police communications command completed their targeted strike at 07:00 on 26 December. PCS said the employer relied on officers and staff from other forces for cover; the wider pay dispute remains unresolved.",
         "impact": "Potential disruption to civilian emergency and non-emergency call handling in London. No automotive or logistics exposure is identified.",
         "sources": [
           {
@@ -10677,9 +10716,14 @@
             "name": "PCS · Met Police strike cover update",
             "url": "https://www.pcs.org.uk/news-events/news/met-polices-desperate-attempts-undermine-christmas-strike",
             "published": "2026-12-24"
+          },
+          {
+            "name": "PCS · Met Police Christmas strike completed",
+            "url": "https://www.pcs.org.uk/news-events/news/met-police-christmas-strike-demonstrates-strength-pcs-solidarity",
+            "published": "2026-12-26"
           }
         ],
-        "lastChecked": "2026-12-25",
+        "lastChecked": "2026-12-28",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated public-service strike call at a London employer; not a national shutdown.",
@@ -10693,6 +10737,14 @@
             "sources": [
               "https://www.pcs.org.uk/news-events/news/pcs-members-met-police-strike-over-christmas",
               "https://www.pcs.org.uk/news-events/news/met-polices-desperate-attempts-undermine-christmas-strike"
+            ]
+          },
+          {
+            "checked": "2026-12-28",
+            "status": "Targeted call-handler strike completed at 07:00 on 26 December",
+            "summary": "PCS members in the Metropolitan Police communications command completed their targeted strike at 07:00 on 26 December. PCS said the employer relied on officers and staff from other forces for cover; the wider pay dispute remains unresolved.",
+            "sources": [
+              "https://www.pcs.org.uk/news-events/news/met-police-christmas-strike-demonstrates-strength-pcs-solidarity"
             ]
           }
         ]
@@ -10710,23 +10762,38 @@
         "relevance": "logistics",
         "scope": "local passenger transport",
         "state": "announced",
-        "status": "Additional driver strike called for 31 December",
+        "status": "New Year’s Eve driver strike remains called; revised service information pending",
         "label": "Announced · local bus strike",
-        "summary": "Unite has added a 31 December strike by about 200 First York drivers to the pay-parity dispute after earlier December walkouts. The call is separate from the 24 December date and may be followed by further action if the dispute remains unresolved.",
+        "summary": "The 31 December strike by about 200 First York drivers remains announced in the pay-parity dispute. First Bus says services will be affected and revised operating details remain pending, with possible short-notice changes.",
         "impact": "Local passenger-bus disruption is expected in York on New Year’s Eve; no freight or Volkswagen exposure is verified.",
         "sources": [
           {
             "name": "Unite · First York New Year’s Eve strike",
             "url": "https://sharepoint.unitetheunion.org/news-events/news/2026/december/first-york-bus-drivers-to-strike-on-new-years-eve-amid-pay-dispute",
             "published": "2026-12-21"
+          },
+          {
+            "name": "First Bus · York 31 December industrial-action update",
+            "url": "https://www.firstbus.co.uk/york/news-and-service-updates/industrial-action-york",
+            "published": "2026-12-28"
           }
         ],
-        "lastChecked": "2026-12-24",
+        "lastChecked": "2026-12-28",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated local passenger-transport strike.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-28",
+            "status": "New Year’s Eve driver strike remains called; revised service information pending",
+            "summary": "The 31 December strike by about 200 First York drivers remains announced in the pay-parity dispute. First Bus says services will be affected and revised operating details remain pending, with possible short-notice changes.",
+            "sources": [
+              "https://www.firstbus.co.uk/york/news-and-service-updates/industrial-action-york"
+            ]
+          }
+        ]
       },
       {
         "id": "senegal-said-staf-tax-strike-20261228",
@@ -10787,10 +10854,10 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "national aviation ground handling",
-        "state": "announced",
-        "status": "48-hour ground-handling strike called for 27–28 December; minimum services set",
-        "label": "Announced · aviation ground handling",
-        "summary": "SITAVA called Ryanair and Groundlink ground-handling workers in Portugal to a 48-hour strike on 27–28 December over pay, progression and working conditions. The government set minimum services covering 86 flights across four airports; the union says these represent more than 30% of Ryanair’s planned operation.",
+        "state": "ongoing",
+        "status": "48-hour ground-handling strike underway through 28 December; only minimum-service flights handled",
+        "label": "Ongoing · aviation ground handling",
+        "summary": "Ryanair and Groundlink handling staff began their 48-hour strike on 27 December. Reporting says crews at Lisbon, Porto and Faro were handling only flights covered by the government’s minimum-service order; Ryanair notified affected passengers of cancellations.",
         "impact": "Potential delays, cancellations and baggage or turnaround disruption on Ryanair services in Portugal. The minimum-services order preserves specified flights; no Volkswagen or freight exposure is identified.",
         "sources": [
           {
@@ -10807,9 +10874,14 @@
             "name": "Renascença · strike and overtime-ban scope",
             "url": "https://rr.pt/noticia/pais/2026/12/24/sitava-critica-servicos-minimos-definidos-pelo-goveno-para-greve-da-ryanair/498846/",
             "published": "2026-12-24"
+          },
+          {
+            "name": "Airways · Ryanair/Groundlink strike underway in Portugal",
+            "url": "https://www.airwaysmag.com/new-post/ryanair-portugal-ground-handling-strike",
+            "published": "2026-12-27"
           }
         ],
-        "lastChecked": "2026-12-25",
+        "lastChecked": "2026-12-28",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated aviation ground-handling strike with official minimum services; no automotive exposure verified.",
@@ -10824,6 +10896,15 @@
               "https://www.dgert.gov.pt/despacho-sm-n-o-83-24-12-sitava_ryanair-e-groundlink-greve-27-e-28-de-dezembro-de-2026",
               "https://www.sitava.pt/press_page/20/ryanair",
               "https://rr.pt/noticia/pais/2026/12/24/sitava-critica-servicos-minimos-definidos-pelo-goveno-para-greve-da-ryanair/498846/"
+            ]
+          },
+          {
+            "checked": "2026-12-28",
+            "status": "48-hour ground-handling strike underway through 28 December; only minimum-service flights handled",
+            "summary": "Ryanair and Groundlink handling staff began their 48-hour strike on 27 December. Reporting says crews at Lisbon, Porto and Faro were handling only flights covered by the government’s minimum-service order; Ryanair notified affected passengers of cancellations.",
+            "sources": [
+              "https://www.airwaysmag.com/new-post/ryanair-portugal-ground-handling-strike",
+              "https://www.dgert.gov.pt/despacho-sm-n-o-83-24-12-sitava_ryanair-e-groundlink-greve-27-e-28-de-dezembro-de-2026"
             ]
           }
         ]
@@ -10841,9 +10922,9 @@
         "relevance": "logistics",
         "scope": "national aviation ground handling",
         "state": "announced",
-        "status": "Overtime-work ban called from 25 December through 31 January; participation not yet quantified",
+        "status": "Overtime-work ban window continues through 31 January; separate participation not quantified",
         "label": "Action short of full strike · overtime ban",
-        "summary": "SITAVA separately called Ryanair and Groundlink ground-handling staff to refuse overtime from 25 December 2026 through 31 January 2027. This is action short of the separately dated 48-hour strike on 27–28 December, and actual participation or service effects were not yet quantified at the evening check.",
+        "summary": "SITAVA’s separate call to refuse overtime runs from 25 December 2026 through 31 January 2027. It remains distinct from the 27–28 December full strike; reviewed sources did not separately quantify participation or service effects attributable to the overtime ban.",
         "impact": "Possible reduced resilience for Ryanair ground handling in Portugal, especially during disruption peaks. No direct freight, automotive or Volkswagen exposure is identified.",
         "sources": [
           {
@@ -10857,7 +10938,7 @@
             "published": "2026-12-24"
           }
         ],
-        "lastChecked": "2026-12-25",
+        "lastChecked": "2026-12-28",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed overtime-work ban, separated from the full 27–28 December strike; participation not yet quantified.",
@@ -10871,6 +10952,109 @@
             "sources": [
               "https://www.sitava.pt/press_page/20/ryanair",
               "https://rr.pt/noticia/pais/2026/12/24/sitava-critica-servicos-minimos-definidos-pelo-goveno-para-greve-da-ryanair/498846/"
+            ]
+          },
+          {
+            "checked": "2026-12-28",
+            "status": "Overtime-work ban window continues through 31 January; separate participation not quantified",
+            "summary": "SITAVA’s separate call to refuse overtime runs from 25 December 2026 through 31 January 2027. It remains distinct from the 27–28 December full strike; reviewed sources did not separately quantify participation or service effects attributable to the overtime ban.",
+            "sources": [
+              "https://www.sitava.pt/press_page/20/ryanair",
+              "https://rr.pt/noticia/pais/2026/12/24/sitava-critica-servicos-minimos-definidos-pelo-goveno-para-greve-da-ryanair/498846/"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gabon-totalenergies-strike-20261229",
+        "date": "2026-12-29",
+        "endDate": null,
+        "title": "Gabon: TotalEnergies EP unlimited strike suspended for mediation",
+        "company": "TotalEnergies EP Gabon · ONEP",
+        "site": "TotalEnergies EP Gabon operations",
+        "country": "Gabon",
+        "region": "Africa",
+        "category": "strike",
+        "relevance": "industry",
+        "scope": "national oil sector",
+        "state": "postponed",
+        "status": "Unlimited strike planned from 29 December suspended for ministerial mediation",
+        "label": "Postponed · oil-sector strike",
+        "summary": "ONEP’s unlimited strike at TotalEnergies EP Gabon, planned from 29 December after conciliation failed, was suspended when the labour minister convened the union and company for mediation on 28 December. No replacement start date was announced; the underlying seven-point dispute remains unresolved.",
+        "impact": "The planned oil-sector stoppage is not proceeding on 29 December under the current suspension. No direct Volkswagen or automotive-supply exposure is identified.",
+        "sources": [
+          {
+            "name": "Gabon Review · ministerial mediation suspends TotalEnergies strike",
+            "url": "https://www.gabonreview.com/greve-a-totalenergies-nguema-mba-eteint-la-meche-pas-lincendie/",
+            "published": "2026-12-27"
+          },
+          {
+            "name": "Gabon Actu · 29 December oil strike suspended",
+            "url": "https://gabonactu.com/blog/2026/12/25/petrole-la-greve-du-29-decembre-suspendue/",
+            "published": "2026-12-25"
+          }
+        ],
+        "lastChecked": "2026-12-28",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed sector strike call suspended before commencement for ministerial mediation.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-28",
+            "status": "29 December unlimited strike suspended before commencement",
+            "summary": "Ministerial mediation scheduled for 28 December suspended ONEP’s planned strike; no replacement date was announced.",
+            "sources": [
+              "https://www.gabonreview.com/greve-a-totalenergies-nguema-mba-eteint-la-meche-pas-lincendie/",
+              "https://gabonactu.com/blog/2026/12/25/petrole-la-greve-du-29-decembre-suspendue/"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "new-zealand-warehouse-auckland-distribution-20261223",
+        "date": "2026-12-23",
+        "endDate": "2026-12-24",
+        "title": "New Zealand: The Warehouse Auckland distribution-centre strikes",
+        "company": "The Warehouse Group · Workers First Union",
+        "site": "Auckland Distribution Centre and Manukau picket",
+        "country": "New Zealand",
+        "region": "Australia / Oceania",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "retail distribution",
+        "state": "ended",
+        "status": "Driver and distribution-centre strike windows completed on 23–24 December",
+        "label": "Ended · distribution logistics",
+        "summary": "Drivers at The Warehouse’s Auckland Distribution Centre withdrew labour for 24 hours on 23 December, followed by about 100 union members across the centre on 24 December. Both dated windows completed; bargaining remained unresolved and no additional strike date was reported by 28 December.",
+        "impact": "Temporary disruption to a major New Zealand retailer’s Auckland distribution operation. No automotive or Volkswagen exposure is identified.",
+        "sources": [
+          {
+            "name": "Workers First Union via Scoop · Auckland distribution strikes called",
+            "url": "https://www.scoop.co.nz/stories/AK2612/S00897/we-just-want-a-fair-deal-for-christmas-the-warehouse-distribution-workers-to-strike-ahead-of-public-holidays.htm",
+            "published": "2026-12-23"
+          },
+          {
+            "name": "RNZ via Scoop · Warehouse workers walked off on Christmas Eve",
+            "url": "https://www.scoop.co.nz/stories/BU2612/S00304/the-warehouse-workers-walk-off-job-on-christmas-eve.htm",
+            "published": "2026-12-24"
+          }
+        ],
+        "lastChecked": "2026-12-28",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed completed distribution-centre strikes; no automotive exposure.",
+          "exposureVerified": false
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2026-12-28",
+            "status": "23–24 December distribution strikes completed",
+            "summary": "Union and RNZ reporting confirm the driver strike on 23 December and broader distribution-centre strike on 24 December occurred and completed; no later date was reported.",
+            "sources": [
+              "https://www.scoop.co.nz/stories/AK2612/S00897/we-just-want-a-fair-deal-for-christmas-the-warehouse-distribution-workers-to-strike-ahead-of-public-holidays.htm",
+              "https://www.scoop.co.nz/stories/BU2612/S00304/the-warehouse-workers-walk-off-job-on-christmas-eve.htm"
             ]
           }
         ]
@@ -11741,19 +11925,9 @@
     "coverage": [
       {
         "region": "Europe",
-        "checkedAt": "2026-12-25",
-        "note": "Evening review found no new dated Volkswagen stoppage or major general-strike call. Portugal’s Ryanair/Groundlink handling workers have a confirmed 27–28 December strike with official minimum services, plus a separate overtime-work ban called from 25 December through 31 January. CP’s earlier Lisbon partial action ended on 23 December; the next CP full stoppage remains called for New Year’s Eve.",
+        "checkedAt": "2026-12-28",
+        "note": "Morning review found no new dated Volkswagen stoppage or major general-strike call. Portugal’s Ryanair/Groundlink strike is underway through 28 December; the 27 December TransPennine Express action ended, while the 31 December TPE and First York calls remain announced. The Metropolitan Police Christmas strike ended on 26 December.",
         "sources": [
-          {
-            "name": "TSSA · GWR Retail Accounts action short of strike",
-            "url": "https://www.tssa.org.uk/news-and-events/tssa-news/action-short-of-a-strike-on-horizon-as-tssa-calls-for-fair-pay-and-workloads-for-retail-accounts-at-gwr",
-            "published": "2026-12-14"
-          },
-          {
-            "name": "National Rail · TransPennine Express 24 December strike timetable",
-            "url": "https://www.nationalrail.co.uk/disruptions/tpe-industrial-action-20261208/",
-            "published": "2026-12-23"
-          },
           {
             "name": "First Bus · York industrial-action service plan",
             "url": "https://www.firstbus.co.uk/york/news-and-service-updates/industrial-action-york",
@@ -11818,13 +11992,23 @@
             "name": "Renascença · strike and overtime-ban scope",
             "url": "https://rr.pt/noticia/pais/2026/12/24/sitava-critica-servicos-minimos-definidos-pelo-goveno-para-greve-da-ryanair/498846/",
             "published": "2026-12-24"
+          },
+          {
+            "name": "PCS · Met Police Christmas strike completed",
+            "url": "https://www.pcs.org.uk/news-events/news/met-police-christmas-strike-demonstrates-strength-pcs-solidarity",
+            "published": "2026-12-26"
+          },
+          {
+            "name": "Airways · Ryanair/Groundlink strike underway in Portugal",
+            "url": "https://www.airwaysmag.com/new-post/ryanair-portugal-ground-handling-strike",
+            "published": "2026-12-27"
           }
         ]
       },
       {
         "region": "North America",
-        "checkedAt": "2026-12-25",
-        "note": "Morning national, transport/logistics and automotive/VW-supplier passes found no new confirmed strike call, cancellation or settlement. Kaiser and Sutter strike windows remain ended; the separate Sutter employer lockout is not counted as strike action.",
+        "checkedAt": "2026-12-28",
+        "note": "Morning national, transport/logistics and automotive/VW-supplier passes found no new confirmed strike call, cancellation or settlement. Existing ended and averted records remain unchanged.",
         "sources": [
           {
             "name": "Kaiser Permanente · orderly return after CNA strike",
@@ -11904,8 +12088,8 @@
       },
       {
         "region": "South America",
-        "checkedAt": "2026-12-25",
-        "note": "Morning national, transport/logistics and automotive passes found no new confirmed strike call, cancellation or settlement. Argentina’s 21 December calls remain ended and the San Antonio STI strike remains settled; no Volkswagen or supplier cargo impact was verified.",
+        "checkedAt": "2026-12-28",
+        "note": "Morning national, transport/logistics and automotive passes found no new confirmed strike call, cancellation or settlement. The San Antonio STI strike remains ended and the Argentina airport action remains suspended under conciliation.",
         "sources": [
           {
             "name": "PuraNoticia · San Antonio STI gate suspended during strike",
@@ -11986,8 +12170,8 @@
       },
       {
         "region": "Asia",
-        "checkedAt": "2026-12-25",
-        "note": "Midday national, transport/logistics and automotive-supplier review confirmed KORAIL and the railway union signed their 2026 wage and collective agreement on 24 December, closing the postponed 10 December national strike as settled. No new confirmed strike call or supplier disruption was found.",
+        "checkedAt": "2026-12-28",
+        "note": "Morning national, transport/logistics and automotive-supplier passes found no new confirmed dated strike call or settlement. KORAIL’s national strike remains closed by the signed agreement; Incheon Airport remains an undated ballot and mobilisation risk.",
         "sources": [
           {
             "name": "Aju Press · KORAIL wage and collective agreement signed",
@@ -12068,19 +12252,9 @@
       },
       {
         "region": "Africa",
-        "checkedAt": "2026-12-25",
-        "note": "Morning review moved the Luanda first-phase rail strike and Senegal’s dated health-sector calls to ended after their windows elapsed. SAID and STAF suspended the four-day Senegal tax-administration strike planned from 28 December as consultations began. Kenya’s aviation strike remains suspended until 8 January; no Volkswagen Group Africa action was verified.",
+        "checkedAt": "2026-12-28",
+        "note": "Morning review added ONEP’s planned unlimited strike at TotalEnergies EP Gabon as postponed after ministerial mediation suspended the 29 December start. Senegal’s tax-administration call and Kenya’s aviation notice remain suspended; no Volkswagen Group Africa action was verified.",
         "sources": [
-          {
-            "name": "O País · Luanda railway strike continues",
-            "url": "https://opais.ao/sociedade/mantem-se-o-braco-de-ferro-entre-o-sifa-e-a-direccao-do-cfl-e-greve-prossegue/",
-            "published": "2026-12-22"
-          },
-          {
-            "name": "Angola Government Information Centre · CFL reduced to four daily services",
-            "url": "https://ciam.gov.ao/ao/noticia/5747",
-            "published": "2026-12-22"
-          },
           {
             "name": "Madar · And Gueusseum announces 72-hour national health strike",
             "url": "https://eng.madar.mr/senegal/senegal-and-gueusseum-72-hour-health-strike-minister-ibrahima-sy-persona-non-grata-20261220",
@@ -12145,24 +12319,24 @@
             "name": "APS · original DGID four-day strike call",
             "url": "https://aps.sn/dgid-les-syndicats-lancent-un-mouvement-daction-contre-la-scission-de-la-direction/",
             "published": "2026-12-08"
+          },
+          {
+            "name": "Gabon Review · ministerial mediation suspends TotalEnergies strike",
+            "url": "https://www.gabonreview.com/greve-a-totalenergies-nguema-mba-eteint-la-meche-pas-lincendie/",
+            "published": "2026-12-27"
+          },
+          {
+            "name": "Gabon Actu · 29 December oil strike suspended",
+            "url": "https://gabonactu.com/blog/2026/12/25/petrole-la-greve-du-29-decembre-suspendue/",
+            "published": "2026-12-25"
           }
         ]
       },
       {
         "region": "Australia / Oceania",
-        "checkedAt": "2026-12-25",
-        "note": "Morning review confirmed QantasLink A220 protected action continues through 27 December, with 45 Christmas Day cancellations reported and relief flights added. No Volkswagen or supplier action was found; Armaguard’s conditional warning remains unconfirmed, so its earlier verification date is preserved.",
+        "checkedAt": "2026-12-28",
+        "note": "Morning review moved QantasLink’s A220 protected-action window to ended after 27 December, with no extension or settlement verified. The Warehouse Auckland distribution-centre strikes on 23–24 December were added as completed; no automotive or Volkswagen exposure was identified.",
         "sources": [
-          {
-            "name": "ABC News · at least 50 Christmas Eve Qantas cancellations",
-            "url": "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958",
-            "published": "2026-12-24"
-          },
-          {
-            "name": "Qantas · planned A220 industrial-action travel update",
-            "url": "https://www.qantas.com/en-au/travel-information/updates/",
-            "published": "2026-12-18"
-          },
           {
             "name": "Qantas · planned A220 industrial-action travel update",
             "url": "https://www.qantas.com/en-jp/travel-information/updates",
@@ -12227,13 +12401,23 @@
             "name": "News.com.au · Christmas Day QantasLink cancellations",
             "url": "https://www.news.com.au/travel/travel-updates/another-30-qantaslink-flights-canned-on-wednesday-amid-pilot-strike/news-story/a06499e2d22d83d9ddeb042e4919178d",
             "published": "2026-12-25"
+          },
+          {
+            "name": "Workers First Union via Scoop · Auckland distribution strikes called",
+            "url": "https://www.scoop.co.nz/stories/AK2612/S00897/we-just-want-a-fair-deal-for-christmas-the-warehouse-distribution-workers-to-strike-ahead-of-public-holidays.htm",
+            "published": "2026-12-23"
+          },
+          {
+            "name": "RNZ via Scoop · Warehouse workers walked off on Christmas Eve",
+            "url": "https://www.scoop.co.nz/stories/BU2612/S00304/the-warehouse-workers-walk-off-job-on-christmas-eve.htm",
+            "published": "2026-12-24"
           }
         ]
       }
     ],
-    "coverageNote": "Full six-region evening review completed on 25 December 2026 with separate national/confederation, transport/logistics and automotive/VW-supplier passes, including explicit French CGT, CFDT, FO, UNSA and FSU checks. Prior verification dates were preserved where public reporting did not establish whether conditional action occurred.",
-    "refreshStatus": "Evening review refreshed 25 December: Portugal’s 27–28 December Ryanair/Groundlink handling strike and separate overtime ban were added; KORAIL’s settled call, Senegal’s suspended tax strike and elapsed 24 December actions remain correctly classified. No new dated Volkswagen stoppage or major general-strike call.",
-    "dailyTime": "19:00 Europe/Prague",
+    "coverageNote": "Full six-region morning review completed on 28 December 2026 with separate national/confederation, transport/logistics and automotive/VW-supplier passes, including explicit French CGT, CFDT, FO, UNSA and FSU checks. Prior verification dates were preserved where public reporting did not establish whether conditional action occurred.",
+    "refreshStatus": "Morning review refreshed 28 December: Portugal’s Ryanair/Groundlink strike is underway; Met Police, 27 December TPE and QantasLink windows ended; completed Warehouse distribution strikes were added; Gabon’s planned TotalEnergies strike was suspended for mediation. No new dated Volkswagen stoppage or major general-strike call.",
+    "dailyTime": "07:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -14844,6 +15028,48 @@
         "url": "https://rr.pt/noticia/pais/2026/12/24/sitava-critica-servicos-minimos-definidos-pelo-goveno-para-greve-da-ryanair/498846/",
         "published": "2026-12-24",
         "region": "Europe",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "PCS · Met Police Christmas strike completed",
+        "url": "https://www.pcs.org.uk/news-events/news/met-police-christmas-strike-demonstrates-strength-pcs-solidarity",
+        "published": "2026-12-26",
+        "region": "Europe",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Airways · Ryanair/Groundlink strike underway in Portugal",
+        "url": "https://www.airwaysmag.com/new-post/ryanair-portugal-ground-handling-strike",
+        "published": "2026-12-27",
+        "region": "Europe",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Gabon Review · ministerial mediation suspends TotalEnergies strike",
+        "url": "https://www.gabonreview.com/greve-a-totalenergies-nguema-mba-eteint-la-meche-pas-lincendie/",
+        "published": "2026-12-27",
+        "region": "Africa",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Gabon Actu · 29 December oil strike suspended",
+        "url": "https://gabonactu.com/blog/2026/12/25/petrole-la-greve-du-29-decembre-suspendue/",
+        "published": "2026-12-25",
+        "region": "Africa",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Workers First Union via Scoop · Auckland distribution strikes called",
+        "url": "https://www.scoop.co.nz/stories/AK2612/S00897/we-just-want-a-fair-deal-for-christmas-the-warehouse-distribution-workers-to-strike-ahead-of-public-holidays.htm",
+        "published": "2026-12-23",
+        "region": "Australia / Oceania",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "RNZ via Scoop · Warehouse workers walked off on Christmas Eve",
+        "url": "https://www.scoop.co.nz/stories/BU2612/S00304/the-warehouse-workers-walk-off-job-on-christmas-eve.htm",
+        "published": "2026-12-24",
+        "region": "Australia / Oceania",
         "priority": "Transport / logistics"
       }
     ]
