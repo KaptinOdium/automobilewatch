@@ -9564,6 +9564,47 @@
         ]
       },
       {
+        "id": "sri-lanka-srilankan-cabin-action-20261222",
+        "title": "SriLankan Airlines cabin crew: work-to-rule escalates to timed strike",
+        "company": "SriLankan Airlines · Flight Attendants Union",
+        "site": "SriLankan Airlines network",
+        "country": "Sri Lanka",
+        "region": "Asia",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "national carrier",
+        "state": "ongoing",
+        "date": "2026-12-22",
+        "endDate": "2026-12-29",
+        "status": "Cabin-crew action remains in force; operational impact disputed",
+        "label": "Ongoing · airline cabin crew",
+        "summary": "The FAU began work-to-rule action on 22 December and said on 28 December that its notice remained in force. Union-linked reporting says a strike was launched through 12:00 on 29 December and alleged international cancellations; the airline and Deputy Civil Aviation Minister said operations continued without disruption. The strike is recorded, but cancellation claims remain unverified.",
+        "impact": "Passenger and international-flight disruption is possible, but the reported cancellation total is contested and no Volkswagen-specific cargo exposure is identified.",
+        "sources": [
+          {
+            "name": "News First · SriLankan cabin-crew work-to-rule begins",
+            "url": "https://newsfirst.lk/2026/12/23/srilankan-airlines-cabin-crew-launch-work-to-rule-action-over-pay-and-roster-disputes",
+            "published": "2026-12-23"
+          },
+          {
+            "name": "Daily Mirror · FAU strike and disputed cancellation report",
+            "url": "https://www.dailymirror.lk/print/breaking-news/Nearly-15-international-flights-cancelled-as-cabin-crew-launch-strike/108-358167",
+            "published": "2026-12-28"
+          },
+          {
+            "name": "Sri Lanka government · airline operations reported continuing",
+            "url": "https://news.lk/current-affairs/srilankan-airlines-operations-continue-without-disruption-deputy-minister-janitha-ruwan-kodithuwakku",
+            "published": "2026-12-28"
+          }
+        ],
+        "lastChecked": "2026-12-28",
+        "screening": {
+          "decision": "noreply",
+          "reason": "Confirmed airline industrial action with disputed operating impact; no VW/supplier exposure or major general strike.",
+          "exposureVerified": false
+        }
+      },
+      {
         "id": "us-sutter-health-20261222",
         "date": "2026-12-22",
         "endDate": "2026-12-23",
@@ -10535,6 +10576,42 @@
             ]
           }
         ]
+      },
+      {
+        "id": "senegal-and-gueusseum-health-strike-20261229",
+        "title": "Senegal: And Gueusseum calls 72-hour national health strike",
+        "company": "And Gueusseum / Alliance of Autonomous Health Unions",
+        "site": "Public health and social-care facilities nationwide",
+        "country": "Senegal",
+        "region": "Africa",
+        "category": "strike",
+        "relevance": "nationwide",
+        "scope": "national-sector",
+        "state": "announced",
+        "date": "2026-12-29",
+        "endDate": "2026-12-31",
+        "status": "Total 72-hour strike called without minimum or emergency service",
+        "label": "Announced · national health sector",
+        "summary": "And Gueusseum’s 23rd action plan calls a total health and social-care strike on 29–31 December, without minimum service or emergency cover, while continuing boycotts of vaccination and other programmes and withholding routine health data. An evaluation is scheduled for 2 January.",
+        "impact": "Potentially severe disruption to public health services across Senegal. This is a national-sector strike, not an interprofessional general strike, and no Volkswagen or automotive exposure is relevant.",
+        "sources": [
+          {
+            "name": "Seneweb · And Gueusseum 72-hour strike call",
+            "url": "https://www.seneweb.com/fr/news/Sante/sante-et-action-sociale-and-gueusseum-decrete-72-heures-de-greve-sans-service-minimum-ni-urgences-du-29-au-31-decembre_n_999007509.html",
+            "published": "2026-12-26"
+          },
+          {
+            "name": "Madar · And Gueusseum national health strike details",
+            "url": "https://fr.madar.mr/actualites/senegal/senegal-and-gueusseum-72-hour-total-health-strike-no-emergencies-29-31-december-contracts-20261227",
+            "published": "2026-12-27"
+          }
+        ],
+        "lastChecked": "2026-12-28",
+        "screening": {
+          "decision": "noreply",
+          "reason": "Confirmed national health-sector strike, but not a major general strike or VW/supplier disruption.",
+          "exposureVerified": false
+        }
       },
       {
         "id": "portugal-easyjet-20261230",
@@ -12268,7 +12345,7 @@
       {
         "region": "Europe",
         "checkedAt": "2026-12-28",
-        "note": "Midday national, transport and automotive passes added Spain’s TKE group strike days on 11, 20, 27 and 28 January and France’s 21 January national industry call. No newly dated Volkswagen stoppage or interprofessional general-strike call was found; Portugal’s Ryanair/Groundlink action remains underway through 28 December.",
+        "note": "Evening national, transport and automotive passes confirm Spain’s TKE group strike days and France’s 21 January national industry call already added in this review. No newly dated Volkswagen stoppage or interprofessional general-strike call was found; Portugal’s Ryanair/Groundlink action runs through 28 December.",
         "sources": [
           {
             "name": "GDL · Saarbahn wave-strike programme",
@@ -12350,7 +12427,7 @@
       {
         "region": "North America",
         "checkedAt": "2026-12-28",
-        "note": "Midday national, transport/logistics and automotive/VW-supplier passes found no new confirmed strike call, cancellation or settlement. CN disputes remain in conciliation, not confirmed strike calls; existing ended and averted records remain unchanged.",
+        "note": "Evening national, transport/logistics and automotive/VW-supplier passes found no new confirmed strike call, cancellation or settlement. CN disputes remain in conciliation, not confirmed strike calls; existing ended and averted records remain unchanged.",
         "sources": [
           {
             "name": "Kaiser Permanente · orderly return after CNA strike",
@@ -12431,7 +12508,7 @@
       {
         "region": "South America",
         "checkedAt": "2026-12-28",
-        "note": "Midday national, transport/logistics and automotive passes found no new confirmed strike call, cancellation or settlement. The San Antonio STI strike remains ended and Argentina airport action remains suspended under mandatory conciliation.",
+        "note": "Evening national, transport/logistics and automotive passes found no new confirmed strike call, cancellation or settlement. The San Antonio STI strike remains ended and Argentina airport action remains suspended under mandatory conciliation.",
         "sources": [
           {
             "name": "PuraNoticia · San Antonio STI gate suspended during strike",
@@ -12513,18 +12590,8 @@
       {
         "region": "Asia",
         "checkedAt": "2026-12-28",
-        "note": "Midday national, transport/logistics and automotive-supplier passes found no new confirmed dated stoppage. Japan’s current statutory rail, port and airline notices were added to watchlist because the ministry expressly says notices may not lead to action; KORAIL remains closed by agreement.",
+        "note": "Evening review added SriLankan Airlines cabin-crew action, with alleged flight cancellations explicitly disputed by the airline and government. Japan’s statutory rail, port and airline notices remain watchlist risks; KORAIL remains closed by agreement.",
         "sources": [
-          {
-            "name": "Pratidin Time · Assam 22–23 December strike suspended",
-            "url": "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/assam-transport-strike-suspended-government-assurance-12934387",
-            "published": "2026-12-21"
-          },
-          {
-            "name": "Times of India · Assam shutdown remains called",
-            "url": "https://timesofindia.indiatimes.com/city/guwahati/commercial-vehicles-to-stay-off-roads-on-dec-22-23-in-assam/articleshow/136801741.cms",
-            "published": "2026-12-17"
-          },
           {
             "name": "Asomiya Pratidin · Assam 22–23 December shutdown",
             "url": "https://www.asomiyapratidin.in/homepage/aamta-pressmeet-breaking-12909013",
@@ -12589,24 +12656,24 @@
             "name": "Japan MHLW · public-utility industrial-action notices",
             "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/koyou_roudou/roudouseisaku/sougikoui/index.html",
             "published": "2026-12-18"
+          },
+          {
+            "name": "Daily Mirror · FAU strike and disputed cancellation report",
+            "url": "https://www.dailymirror.lk/print/breaking-news/Nearly-15-international-flights-cancelled-as-cabin-crew-launch-strike/108-358167",
+            "published": "2026-12-28"
+          },
+          {
+            "name": "Sri Lanka government · airline operations reported continuing",
+            "url": "https://news.lk/current-affairs/srilankan-airlines-operations-continue-without-disruption-deputy-minister-janitha-ruwan-kodithuwakku",
+            "published": "2026-12-28"
           }
         ]
       },
       {
         "region": "Africa",
         "checkedAt": "2026-12-28",
-        "note": "Midday review added SAMTAC’s unlimited Transport Ministry strike in Gabon and a conditional 3 January SEGEA motorway notice to watchlist. TotalEnergies EP Gabon’s 29 December strike remains suspended for mediation; no Volkswagen Group Africa action was verified.",
+        "note": "Evening review added Senegal’s 29–31 December national health strike and retains SAMTAC’s Gabon Transport Ministry strike plus the conditional SEGEA motorway notice. TotalEnergies EP Gabon’s 29 December strike remains suspended for mediation; no Volkswagen Group Africa action was verified.",
         "sources": [
-          {
-            "name": "Actusen · F2S announces nationwide 48-hour health strike",
-            "url": "https://actusen.sn/sante-la-f2s-decline-son-nouveau-plan-daction-pour-la-satisfaction-de-ses-revendications/",
-            "published": "2026-12-16"
-          },
-          {
-            "name": "PressAfrik · Senegal health strike and vaccination boycott programme",
-            "url": "https://www.pressafrik.com/Sante-et-action-sociale-la-F2S-lance-un-calendrier-de-mobilisation-des-le-21-decembre-avec-un-boycott-vaccinal-et-une_a316205.amp.html",
-            "published": "2026-12-16"
-          },
           {
             "name": "Daily Nation · Kenya aviation strike suspended until 8 January",
             "url": "https://nation.africa/kenya/news/aviation-workers-suspend-strike-after-reaching-deal-on-cba--11255516",
@@ -12671,13 +12738,23 @@
             "name": "SeneNews · SEGEA strike notice and 3 January risk",
             "url": "https://www.senenews.com/actualites/transport-pourquoi-lautoroute-a-peage-risque-detre-paralysee-dans-8-jours_610619.html",
             "published": "2026-12-26"
+          },
+          {
+            "name": "Seneweb · And Gueusseum 72-hour strike call",
+            "url": "https://www.seneweb.com/fr/news/Sante/sante-et-action-sociale-and-gueusseum-decrete-72-heures-de-greve-sans-service-minimum-ni-urgences-du-29-au-31-decembre_n_999007509.html",
+            "published": "2026-12-26"
+          },
+          {
+            "name": "Madar · And Gueusseum national health strike details",
+            "url": "https://fr.madar.mr/actualites/senegal/senegal-and-gueusseum-72-hour-total-health-strike-no-emergencies-29-31-december-contracts-20261227",
+            "published": "2026-12-27"
           }
         ]
       },
       {
         "region": "Australia / Oceania",
         "checkedAt": "2026-12-28",
-        "note": "Midday review added ongoing Ports North marine-pilot work bans and placed SeaLink’s undated post-29 December protected-action risk in watchlist. QantasLink’s A220 action window remains ended after 27 December; no automotive or Volkswagen exposure was identified.",
+        "note": "Evening review retains ongoing Ports North marine-pilot work bans and SeaLink’s undated post-29 December protected-action risk. QantasLink’s A220 action window remains ended after 27 December; no automotive or Volkswagen exposure was identified.",
         "sources": [
           {
             "name": "AFR · Armaguard 24-hour stoppage remains conditional on back-pay receipt",
@@ -12757,9 +12834,9 @@
         ]
       }
     ],
-    "coverageNote": "All six regions were reviewed on 28 December through separate national/cross-sector, transport/logistics and automotive/VW-supplier passes. Confirmed strike calls remain in events; Japanese statutory notices, the SEGEA notice and SeaLink’s undated protected-action window remain in watchlist. No newly dated Volkswagen stoppage or major general-strike call was verified.",
-    "refreshStatus": "Midday review refreshed 28 December: added France’s 21 January industry strike, Spain TKE’s January strike dates, Gabon’s Transport Ministry strike and Ports North work bans; added conditional/standing transport notices to watchlist. No new dated Volkswagen stoppage or major general-strike call.",
-    "dailyTime": "13:00 Europe/Prague",
+    "coverageNote": "All six regions were reviewed on 28 December through separate national/cross-sector, transport/logistics and automotive/VW-supplier passes. Confirmed calls remain in events; administrative notices and conditional or undated action remain in watchlist. SriLankan strike activity is recorded while airline-cancellation claims remain disputed. No newly dated Volkswagen stoppage or major general-strike call was verified.",
+    "refreshStatus": "Evening review refreshed 28 December: added Senegal’s 29–31 December health strike and SriLankan Airlines cabin-crew action to the pending France, Spain, Gabon and Australian additions. No new dated Volkswagen stoppage or major general-strike call.",
+    "dailyTime": "19:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -15502,6 +15579,41 @@
         "name": "Japan MHLW · Ryukyu Air Commuter crew notice",
         "url": "https://www.mhlw.go.jp/content/001780564.pdf#page=1",
         "published": "2026-12-17",
+        "region": "Asia",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Seneweb · And Gueusseum 72-hour strike call",
+        "url": "https://www.seneweb.com/fr/news/Sante/sante-et-action-sociale-and-gueusseum-decrete-72-heures-de-greve-sans-service-minimum-ni-urgences-du-29-au-31-decembre_n_999007509.html",
+        "published": "2026-12-26",
+        "region": "Africa",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "Madar · And Gueusseum national health strike details",
+        "url": "https://fr.madar.mr/actualites/senegal/senegal-and-gueusseum-72-hour-total-health-strike-no-emergencies-29-31-december-contracts-20261227",
+        "published": "2026-12-27",
+        "region": "Africa",
+        "priority": "Regional / nationwide"
+      },
+      {
+        "name": "News First · SriLankan cabin-crew work-to-rule begins",
+        "url": "https://newsfirst.lk/2026/12/23/srilankan-airlines-cabin-crew-launch-work-to-rule-action-over-pay-and-roster-disputes",
+        "published": "2026-12-23",
+        "region": "Asia",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Daily Mirror · FAU strike and disputed cancellation report",
+        "url": "https://www.dailymirror.lk/print/breaking-news/Nearly-15-international-flights-cancelled-as-cabin-crew-launch-strike/108-358167",
+        "published": "2026-12-28",
+        "region": "Asia",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Sri Lanka government · airline operations reported continuing",
+        "url": "https://news.lk/current-affairs/srilankan-airlines-operations-continue-without-disruption-deputy-minister-janitha-ruwan-kodithuwakku",
+        "published": "2026-12-28",
         "region": "Asia",
         "priority": "Transport / logistics"
       }
