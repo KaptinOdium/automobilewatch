@@ -1,5 +1,5 @@
 {
-  "expectedRevision": 73,
+  "expectedRevision": 74,
   "snapshot": {
     "asOf": "2026-12-29",
     "rangeStart": "2026-12-29",
@@ -7901,7 +7901,7 @@
             "published": "2026-12-15"
           }
         ],
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-29",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed nationwide aviation-sector industrial-action plan.",
@@ -10346,10 +10346,10 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "national aviation ground handling",
-        "state": "ongoing",
-        "status": "48-hour ground-handling strike underway through 28 December; only minimum-service flights handled",
-        "label": "Ongoing · aviation ground handling",
-        "summary": "Ryanair and Groundlink handling staff began their 48-hour strike on 27 December. Reporting says crews at Lisbon, Porto and Faro were handling only flights covered by the government’s minimum-service order; Ryanair notified affected passengers of cancellations.",
+        "state": "ended",
+        "status": "48-hour strike window ended on 28 December; overtime ban remains separate through 31 January",
+        "label": "Ended · 27–28 December strike",
+        "summary": "The 48-hour Ryanair/Groundlink ground-handling strike ran on 27–28 December and has ended. The separate overtime-work ban remains announced through 31 January; it is not treated as a full strike. Minimum services applied during the strike.",
         "impact": "Potential delays, cancellations and baggage or turnaround disruption on Ryanair services in Portugal. The minimum-services order preserves specified flights; no Volkswagen or freight exposure is identified.",
         "sources": [
           {
@@ -10373,10 +10373,10 @@
             "published": "2026-12-27"
           }
         ],
-        "lastChecked": "2026-12-28",
+        "lastChecked": "2026-12-29",
         "screening": {
           "decision": "internal",
-          "reason": "Confirmed dated aviation ground-handling strike with official minimum services; no automotive exposure verified.",
+          "reason": "The dated full strike window ended; overtime ban remains separately recorded.",
           "exposureVerified": false
         },
         "evidenceHistory": [
@@ -10397,6 +10397,14 @@
             "sources": [
               "https://www.airwaysmag.com/new-post/ryanair-portugal-ground-handling-strike",
               "https://www.dgert.gov.pt/despacho-sm-n-o-83-24-12-sitava_ryanair-e-groundlink-greve-27-e-28-de-dezembro-de-2026"
+            ]
+          },
+          {
+            "checked": "2026-12-29",
+            "status": "48-hour strike ended; overtime ban remains separate",
+            "summary": "The scheduled 27–28 December full strike has elapsed. Current transport-strike reporting lists only the distinct overtime ban through 31 January, so no continuing full stoppage is inferred.",
+            "sources": [
+              "https://tragento.com/en/strikes-in-transport/"
             ]
           }
         ]
@@ -12921,9 +12929,9 @@
         ]
       }
     ],
-    "coverageNote": "All six regions screened on 2026-12-29 for dated VW/supplier, general, national-sector and transport actions; same-day outcomes rechecked where available. Confirmed calls, ballots/talks and risk items remain separate.",
-    "refreshStatus": "Reviewed 2026-12-29 13:00 Europe/Prague; no new dated VW/supplier stoppage or major general strike verified.",
-    "dailyTime": "13:00 Europe/Prague",
+    "coverageNote": "All six regions screened on 2026-12-29 for dated VW/supplier, general, national-sector and transport actions; evening recheck updated Portugal and Argentina transport statuses. Confirmed calls remain separate from ballots, talks and risk items.",
+    "refreshStatus": "Reviewed 2026-12-29 19:00 Europe/Prague; no new dated VW/supplier stoppage or major general strike verified.",
+    "dailyTime": "19:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -15754,14 +15762,22 @@
         "region": "South America",
         "country": "Brazil",
         "priority": "Transport / logistics"
+      },
+      {
+        "name": "Tragento · European transport strike update",
+        "url": "https://tragento.com/en/strikes-in-transport/",
+        "published": "2026-12-29",
+        "region": "Europe",
+        "country": "Portugal",
+        "priority": "Transport / logistics"
       }
     ],
-    "revision": 74,
+    "revision": 75,
     "changes": [
-      "West Bengal’s 29 December statewide transport call is now recorded as ended and largely ineffective, with same-day reports finding transport mostly normal and only partial/local disruption.",
-      "Brazil’s Fortaleza/Rio airport ground-workers’ three-hour stoppage for 30 December was reconfirmed by same-day reporting after workers rejected the employers’ proposal.",
-      "SriLankan Airlines cabin-crew action remains ended/suspended after 29 December discussions; no verified flight cancellations were found.",
-      "No new dated Volkswagen Group or supplier stoppage, and no major nationwide general strike, was verified in this run."
+      "Portugal’s 27–28 December Ryanair/Groundlink full strike is now marked ended; the separate overtime-work ban through 31 January remains distinct.",
+      "Argentina’s ATE–ANAC airport action remains suspended under mandatory conciliation through the holiday period; no replacement strike date was found.",
+      "Same-day checks reconfirmed the 30 December Brazil airport stoppage, the West Bengal call’s limited outcome, SriLankan suspension and Portugal easyJet’s 30 December–3 January call.",
+      "No new dated Volkswagen Group or supplier stoppage, and no major nationwide general strike, was verified."
     ]
   }
 }
