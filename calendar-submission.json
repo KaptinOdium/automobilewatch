@@ -1,9 +1,9 @@
 {
-  "expectedRevision": 71,
+  "expectedRevision": 72,
   "snapshot": {
-    "asOf": "2026-12-28",
-    "rangeStart": "2026-12-28",
-    "rangeEnd": "2027-03-27",
+    "asOf": "2026-12-29",
+    "rangeStart": "2026-12-29",
+    "rangeEnd": "2027-03-28",
     "events": [
       {
         "id": "nigeria-apmt-apapa-dockworkers-20261202",
@@ -9573,13 +9573,13 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "national carrier",
-        "state": "ongoing",
+        "state": "ended",
         "date": "2026-12-22",
         "endDate": "2026-12-29",
-        "status": "Cabin-crew action remains in force; operational impact disputed",
-        "label": "Ongoing · airline cabin crew",
-        "summary": "The FAU began work-to-rule action on 22 December and said on 28 December that its notice remained in force. Union-linked reporting says a strike was launched through 12:00 on 29 December and alleged international cancellations; the airline and Deputy Civil Aviation Minister said operations continued without disruption. The strike is recorded, but cancellation claims remain unverified.",
-        "impact": "Passenger and international-flight disruption is possible, but the reported cancellation total is contested and no Volkswagen-specific cargo exposure is identified.",
+        "status": "Action suspended within hours on 29 December; no flight cancellations confirmed",
+        "label": "Ended · action suspended",
+        "summary": "The FAU’s work-to-rule action began on 22 December and its 28 December notice remained in force, but the airline said on 29 December that the strike was suspended within hours of announcement and that flights operated as scheduled. No cancellations were confirmed.",
+        "impact": "No verified flight disruption after the suspension; no Volkswagen-specific cargo exposure.",
         "sources": [
           {
             "name": "News First · SriLankan cabin-crew work-to-rule begins",
@@ -9595,9 +9595,14 @@
             "name": "Sri Lanka government · airline operations reported continuing",
             "url": "https://news.lk/current-affairs/srilankan-airlines-operations-continue-without-disruption-deputy-minister-janitha-ruwan-kodithuwakku",
             "published": "2026-12-28"
+          },
+          {
+            "name": "Sri Lanka Mirror · cabin-crew strike suspended",
+            "url": "https://srilankamirror.com/2026/12/29/news/srilankan-airlines-cabin-crew-union-announces-industrial-action",
+            "published": "2026-12-29"
           }
         ],
-        "lastChecked": "2026-12-28",
+        "lastChecked": "2026-12-29",
         "screening": {
           "decision": "noreply",
           "reason": "Confirmed airline industrial action with disputed operating impact; no VW/supplier exposure or major general strike.",
@@ -10578,6 +10583,42 @@
         ]
       },
       {
+        "id": "india-west-bengal-transport-20261229",
+        "title": "India: West Bengal statewide transport strike",
+        "company": "CITU, AITUC and West Bengal road-transport unions",
+        "site": "West Bengal buses, trucks and commercial transport",
+        "country": "India",
+        "region": "Asia",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "statewide transport",
+        "state": "ongoing",
+        "date": "2026-12-29",
+        "endDate": "2026-12-29",
+        "status": "24-hour steering-chhodo/chakka-jam call with reported road disruption",
+        "label": "Ongoing · statewide transport",
+        "summary": "Transport unions called a 24-hour ‘steering chhodo’/‘chakka jam’ on 29 December after the alleged encounter killing of truck driver Rubel Sheikh. Reports describe buses, trucks and other commercial vehicles already off roads or blocking highways in several districts; the exact breadth of participation remains fluid.",
+        "impact": "Statewide road-freight and passenger-transport disruption is reported in West Bengal, with possible inland-delivery delays. No Volkswagen-specific cargo exposure is verified.",
+        "sources": [
+          {
+            "name": "Indian Express · West Bengal transport strike",
+            "url": "https://indianexpress.com/article/cities/kolkata/kolkata-transport-workers-statewide-strike-several-activists-detained-11024591/",
+            "published": "2026-12-28"
+          },
+          {
+            "name": "Telegraph India · Bengal chakka jam call",
+            "url": "https://www.telegraphindia.com/amp/west-bengal/bengal-transport-unions-call-december-29-chakka-jam-demand-probe-into-drivers-encounter-killing/cid/2196261",
+            "published": "2026-12-26"
+          }
+        ],
+        "lastChecked": "2026-12-29",
+        "screening": {
+          "decision": "noreply",
+          "reason": "Confirmed statewide transport action with reported disruption, but no VW/supplier exposure or national general strike.",
+          "exposureVerified": false
+        }
+      },
+      {
         "id": "senegal-and-gueusseum-health-strike-20261229",
         "title": "Senegal: And Gueusseum calls 72-hour national health strike",
         "company": "And Gueusseum / Alliance of Autonomous Health Unions",
@@ -10614,6 +10655,37 @@
         }
       },
       {
+        "id": "brazil-airport-ground-workers-20261230",
+        "title": "Brazil: three-hour airport-ground stoppage in Fortaleza and Rio",
+        "company": "Sindaero-CE and SIMARJ",
+        "site": "Airports in Fortaleza and Rio de Janeiro",
+        "country": "Brazil",
+        "region": "South America",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "regional airports",
+        "state": "announced",
+        "date": "2026-12-30",
+        "endDate": "2026-12-30",
+        "status": "Three-hour stoppage called; start time withheld",
+        "label": "Announced · airport ground staff",
+        "summary": "Sindaero-CE and SIMARJ called a three-hour ground-workers’ stoppage on 30 December in Fortaleza and Rio over the 5x2 schedule and pay negotiations. Possible participation by other airports was reported, but no start time or wider national participation was confirmed.",
+        "impact": "Short airport-service delays are possible in Fortaleza and Rio; no Volkswagen-specific exposure is identified.",
+        "sources": [
+          {
+            "name": "O Povo · aeroviário three-hour stoppage in Fortaleza and Rio",
+            "url": "https://www.opovo.com.br/noticias/economia/2026/12/27/5x2-aeroviarios-preparam-paralisacao-em-fortaleza-e-no-rio.html",
+            "published": "2026-12-27"
+          }
+        ],
+        "lastChecked": "2026-12-29",
+        "screening": {
+          "decision": "noreply",
+          "reason": "Confirmed regional airport stoppage, not a nationwide general strike and with no VW/supplier exposure.",
+          "exposureVerified": false
+        }
+      },
+      {
         "id": "portugal-easyjet-20261230",
         "title": "Portugal: easyJet cabin-crew New Year strike",
         "company": "easyJet Portugal · SNPVAC",
@@ -10626,18 +10698,23 @@
         "state": "announced",
         "date": "2026-12-30",
         "endDate": "2027-01-03",
-        "status": "Five-day cabin-crew strike called for 30 December–3 January",
+        "status": "Five-day cabin-crew strike called for 30 December–3 January; minimum services ordered",
         "label": "Announced · national airline strike",
-        "summary": "SNPVAC called a new five-day easyJet cabin-crew strike after 88% of members rejected the airline’s latest proposal. The 30 December–3 January window is distinct from the cancelled 19–23 December notice.",
+        "summary": "SNPVAC called a new five-day easyJet cabin-crew strike after 88% of members rejected the airline’s latest proposal. The 30 December–3 January window is distinct from the cancelled 19–23 December notice. Portugal’s government published a minimum-services order for the 30 December–3 January notice.",
         "impact": "Up to 188 Porto and 105 Lisbon flights could be affected, subject to minimum services and airline scheduling. No direct VW cargo exposure is verified.",
         "sources": [
           {
             "name": "RTP · easyJet cabin crew call five-day New Year strike",
             "url": "https://www.rtp.pt/noticias/economia/tripulantes-de-cabine-da-easyjet-convocam-greve-de-cinco-dias_n1784904",
             "published": "2026-12-11"
+          },
+          {
+            "name": "Portugal Government · easyJet minimum-services order",
+            "url": "https://www.dgert.gov.pt/wp-content/uploads/2026/12/Despacho_conjunto-81_2026_-EasyJet_SNPVAC.pdf#page=1",
+            "published": "2026-12-17"
           }
         ],
-        "lastChecked": "2026-12-18",
+        "lastChecked": "2026-12-29",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated national airline strike; no direct automotive exposure verified.",
@@ -12344,8 +12421,8 @@
     "coverage": [
       {
         "region": "Europe",
-        "checkedAt": "2026-12-28",
-        "note": "Evening national, transport and automotive passes confirm Spain’s TKE group strike days and France’s 21 January national industry call already added in this review. No newly dated Volkswagen stoppage or interprofessional general-strike call was found; Portugal’s Ryanair/Groundlink action runs through 28 December.",
+        "checkedAt": "2026-12-29",
+        "note": "29 December national, transport and VW passes found no new dated Volkswagen stoppage. VW/IG Metall remains a warning-strike risk after 31 December, with no strike date published. Portugal easyJet’s 30 December–3 January call remains announced with minimum services.",
         "sources": [
           {
             "name": "GDL · Saarbahn wave-strike programme",
@@ -12426,8 +12503,8 @@
       },
       {
         "region": "North America",
-        "checkedAt": "2026-12-28",
-        "note": "Evening national, transport/logistics and automotive/VW-supplier passes found no new confirmed strike call, cancellation or settlement. CN disputes remain in conciliation, not confirmed strike calls; existing ended and averted records remain unchanged.",
+        "checkedAt": "2026-12-29",
+        "note": "29 December national, transport/logistics and automotive/VW-supplier passes found no new confirmed strike call, cancellation or settlement; existing CN conciliation and averted records remain unchanged.",
         "sources": [
           {
             "name": "Kaiser Permanente · orderly return after CNA strike",
@@ -12507,8 +12584,8 @@
       },
       {
         "region": "South America",
-        "checkedAt": "2026-12-28",
-        "note": "Evening national, transport/logistics and automotive passes found no new confirmed strike call, cancellation or settlement. The San Antonio STI strike remains ended and Argentina airport action remains suspended under mandatory conciliation.",
+        "checkedAt": "2026-12-29",
+        "note": "29 December review added the 30 December three-hour airport-ground stoppage in Fortaleza and Rio. No new automotive/VW action or major general strike was verified.",
         "sources": [
           {
             "name": "PuraNoticia · San Antonio STI gate suspended during strike",
@@ -12589,8 +12666,8 @@
       },
       {
         "region": "Asia",
-        "checkedAt": "2026-12-28",
-        "note": "Evening review added SriLankan Airlines cabin-crew action, with alleged flight cancellations explicitly disputed by the airline and government. Japan’s statutory rail, port and airline notices remain watchlist risks; KORAIL remains closed by agreement.",
+        "checkedAt": "2026-12-29",
+        "note": "29 December review ended the SriLankan cabin-crew record after the action was suspended within hours, and added West Bengal’s statewide transport strike. Japan’s statutory notices remain watchlist risks; KORAIL remains closed by agreement.",
         "sources": [
           {
             "name": "Asomiya Pratidin · Assam 22–23 December shutdown",
@@ -12671,8 +12748,8 @@
       },
       {
         "region": "Africa",
-        "checkedAt": "2026-12-28",
-        "note": "Evening review added Senegal’s 29–31 December national health strike and retains SAMTAC’s Gabon Transport Ministry strike plus the conditional SEGEA motorway notice. TotalEnergies EP Gabon’s 29 December strike remains suspended for mediation; no Volkswagen Group Africa action was verified.",
+        "checkedAt": "2026-12-29",
+        "note": "29 December review found no new Volkswagen or major general-strike call. Senegal’s health strike is underway 29–31 December; Gabon transport-ministry action remains ongoing and TotalEnergies’ planned action remains suspended.",
         "sources": [
           {
             "name": "Daily Nation · Kenya aviation strike suspended until 8 January",
@@ -12753,8 +12830,8 @@
       },
       {
         "region": "Australia / Oceania",
-        "checkedAt": "2026-12-28",
-        "note": "Evening review retains ongoing Ports North marine-pilot work bans and SeaLink’s undated post-29 December protected-action risk. QantasLink’s A220 action window remains ended after 27 December; no automotive or Volkswagen exposure was identified.",
+        "checkedAt": "2026-12-29",
+        "note": "29 December review found no new automotive/VW action or major general strike. Ports North work bans and SeaLink’s conditional ferry action remain tracked with their existing statuses.",
         "sources": [
           {
             "name": "AFR · Armaguard 24-hour stoppage remains conditional on back-pay receipt",
@@ -12834,9 +12911,9 @@
         ]
       }
     ],
-    "coverageNote": "All six regions were reviewed on 28 December through separate national/cross-sector, transport/logistics and automotive/VW-supplier passes. Confirmed calls remain in events; administrative notices and conditional or undated action remain in watchlist. SriLankan strike activity is recorded while airline-cancellation claims remain disputed. No newly dated Volkswagen stoppage or major general-strike call was verified.",
-    "refreshStatus": "Evening review refreshed 28 December: added Senegal’s 29–31 December health strike and SriLankan Airlines cabin-crew action to the pending France, Spain, Gabon and Australian additions. No new dated Volkswagen stoppage or major general-strike call.",
-    "dailyTime": "19:00 Europe/Prague",
+    "coverageNote": "All six regions were reviewed on 29 December through national/cross-sector, transport/logistics and automotive/VW-supplier passes. SriLankan action was rechecked and marked ended after suspension; new Brazil and West Bengal transport calls were added as dated events. No newly dated Volkswagen stoppage or major general-strike call was verified.",
+    "refreshStatus": "Morning review refreshed 29 December: SriLankan cabin-crew action ended after suspension; added Brazil airport-ground action for 30 December and West Bengal statewide transport action for 29 December. No new dated Volkswagen stoppage or major general-strike call.",
+    "dailyTime": "07:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -15616,6 +15693,1045 @@
         "published": "2026-12-28",
         "region": "Asia",
         "priority": "Transport / logistics"
+      },
+      {
+        "name": "O Povo · aeroviário three-hour stoppage in Fortaleza and Rio",
+        "url": "https://www.opovo.com.br/noticias/economia/2026/12/27/5x2-aeroviarios-preparam-paralisacao-em-fortaleza-e-no-rio.html",
+        "published": "2026-12-27",
+        "region": "South America",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Indian Express · West Bengal transport strike",
+        "url": "https://indianexpress.com/article/cities/kolkata/kolkata-transport-workers-statewide-strike-several-activists-detained-11024591/",
+        "published": "2026-12-28",
+        "region": "Asia",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Telegraph India · Bengal chakka jam call",
+        "url": "https://www.telegraphindia.com/amp/west-bengal/bengal-transport-unions-call-december-29-chakka-jam-demand-probe-into-drivers-encounter-killing/cid/2196261",
+        "published": "2026-12-26",
+        "region": "Asia",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Sri Lanka Mirror · cabin-crew strike suspended",
+        "url": "https://srilankamirror.com/2026/12/29/news/srilankan-airlines-cabin-crew-union-announces-industrial-action",
+        "published": "2026-12-29",
+        "region": "Asia",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Portugal Government · easyJet minimum-services order",
+        "url": "https://www.dgert.gov.pt/wp-content/uploads/2026/12/Despacho_conjunto-81_2026_-EasyJet_SNPVAC.pdf#page=1",
+        "published": "2026-12-17",
+        "region": "Europe",
+        "priority": "Transport / logistics"
+      }
+    ],
+    "revision": 72,
+    "updatedAt": "2026-12-28T18:00:13.939Z",
+    "changes": [
+      {
+        "id": "c30d9dbd-133b-4948-bd48-ad89194b3c9f",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T18:00:13.939Z",
+        "eventId": "australia-ports-north-pilot-bans-20261218",
+        "title": "Australia: Ports North marine pilots impose protected work bans",
+        "state": "ongoing",
+        "description": "Added: Australia: Ports North marine pilots impose protected work bans",
+        "kind": "new"
+      },
+      {
+        "id": "9a53ac67-c8ec-44bb-81f3-bfa24019bc38",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T18:00:13.939Z",
+        "eventId": "sri-lanka-srilankan-cabin-action-20261222",
+        "title": "SriLankan Airlines cabin crew: work-to-rule escalates to timed strike",
+        "state": "ongoing",
+        "description": "Added: SriLankan Airlines cabin crew: work-to-rule escalates to timed strike",
+        "kind": "new"
+      },
+      {
+        "id": "e413d70b-7c2c-47b0-820c-7a23243549e2",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T18:00:13.939Z",
+        "eventId": "gabon-samtac-transport-ministry-20261228",
+        "title": "Gabon: Transport Ministry workers begin unlimited strike",
+        "state": "ongoing",
+        "description": "Added: Gabon: Transport Ministry workers begin unlimited strike",
+        "kind": "new"
+      },
+      {
+        "id": "32a494a3-56d0-4c61-88aa-a19699034ebe",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T18:00:13.939Z",
+        "eventId": "senegal-and-gueusseum-health-strike-20261229",
+        "title": "Senegal: And Gueusseum calls 72-hour national health strike",
+        "state": "announced",
+        "description": "Added: Senegal: And Gueusseum calls 72-hour national health strike",
+        "kind": "new"
+      },
+      {
+        "id": "50bcbd27-4eeb-4925-a271-e34335b3ba98",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T18:00:13.939Z",
+        "eventId": "spain-tke-national-strikes-20270111",
+        "title": "Spain: nationwide TKE group strike days, including airport systems",
+        "state": "announced",
+        "description": "Added: Spain: nationwide TKE group strike days, including airport systems",
+        "kind": "new"
+      },
+      {
+        "id": "109be039-491c-428d-9259-4397d411ee64",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T18:00:13.939Z",
+        "eventId": "france-national-industry-strike-20270121",
+        "title": "France: CGT federations call national industry strike day",
+        "state": "announced",
+        "description": "Added: France: CGT federations call national industry strike day",
+        "kind": "new"
+      },
+      {
+        "id": "2dc6dd46-74a1-4afe-81a9-80b1206e1748",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T18:00:13.939Z",
+        "eventId": "senegal-segea-motorway-notice-20270103",
+        "title": "Senegal motorway operator: strike notice from 3 January",
+        "state": "risk",
+        "description": "Added: Senegal motorway operator: strike notice from 3 January",
+        "kind": "new"
+      },
+      {
+        "id": "8604c13c-0efe-43d7-bf45-c3ae187e2453",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T18:00:13.939Z",
+        "eventId": "australia-sealink-kangaroo-island-undated-20261229",
+        "title": "Kangaroo Island ferries: protected action possible after 29 December",
+        "state": "risk",
+        "description": "Added: Kangaroo Island ferries: protected action possible after 29 December",
+        "kind": "new"
+      },
+      {
+        "id": "ace13889-d8b2-48ad-a7e3-a8bd4ecb57b9",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T18:00:13.939Z",
+        "eventId": "japan-private-rail-bus-standing-notice-20261120",
+        "title": "Japan private rail and bus: standing industrial-action notice",
+        "state": "risk",
+        "description": "Added: Japan private rail and bus: standing industrial-action notice",
+        "kind": "new"
+      },
+      {
+        "id": "66490cd7-e951-4d37-be42-f33e50a37711",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T18:00:13.939Z",
+        "eventId": "japan-starflyer-standing-notice-20261124",
+        "title": "StarFlyer: standing crew industrial-action and lockout notices",
+        "state": "risk",
+        "description": "Added: StarFlyer: standing crew industrial-action and lockout notices",
+        "kind": "new"
+      },
+      {
+        "id": "ba4c85a9-4796-48cc-8176-7e3ed6cbc71d",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T18:00:13.939Z",
+        "eventId": "japan-jac-standing-notice-20261221",
+        "title": "Japan Air Commuter: standing crew industrial-action notice",
+        "state": "risk",
+        "description": "Added: Japan Air Commuter: standing crew industrial-action notice",
+        "kind": "new"
+      },
+      {
+        "id": "0943c373-b194-4465-8c70-ef49e5382367",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T18:00:13.939Z",
+        "eventId": "japan-rac-standing-notice-20261221",
+        "title": "Ryukyu Air Commuter: standing crew industrial-action notice",
+        "state": "risk",
+        "description": "Added: Ryukyu Air Commuter: standing crew industrial-action notice",
+        "kind": "new"
+      },
+      {
+        "id": "de80dd5a-c348-4f55-95ff-508fa13cc9b9",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T18:00:13.939Z",
+        "eventId": "japan-port-standing-notices-20261121",
+        "title": "Japan ports: regional standing industrial-action notices",
+        "state": "risk",
+        "description": "Added: Japan ports: regional standing industrial-action notices",
+        "kind": "new"
+      },
+      {
+        "id": "062515f0-b837-4675-9162-3785d8e56a1f",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T18:00:13.939Z",
+        "eventId": "japan-jal-cabin-lockout-notice-20261120",
+        "title": "Japan Airlines: standing company lockout notice tied to cabin-crew dispute",
+        "state": "risk",
+        "description": "Added: Japan Airlines: standing company lockout notice tied to cabin-crew dispute",
+        "kind": "new"
+      },
+      {
+        "id": "e50ef276-bc58-436a-b524-ad61de00a9b3",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T06:03:44.478Z",
+        "eventId": "korea-rail-ballot-undated",
+        "title": "KORAIL: 10 December strike put on hold after tentative agreement",
+        "state": "cancelled",
+        "description": "Updated: KORAIL: 10 December strike put on hold after tentative agreement (postponed → cancelled)",
+        "kind": "changed"
+      },
+      {
+        "id": "3cbf8403-01d9-4adf-94ea-9c465b3deb16",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T06:03:44.478Z",
+        "eventId": "australia-qantaslink-pilot-bans-20261211",
+        "title": "QantasLink A220 pilots: protected work bans",
+        "state": "ended",
+        "description": "Updated: QantasLink A220 pilots: protected work bans (ongoing → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "845f0f13-98b5-4705-a8ae-5c6462fa8d16",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T06:03:44.478Z",
+        "eventId": "portugal-cp-drivers-20261217",
+        "title": "Portugal: CP train drivers’ national strike programme",
+        "state": "announced",
+        "description": "Updated: Portugal: CP train drivers’ national strike programme (ongoing → announced)",
+        "kind": "changed"
+      },
+      {
+        "id": "2ff74ddf-1fad-4214-922f-b1f9f7aa3f3f",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T06:03:44.478Z",
+        "eventId": "angola-luanda-rail-20261221",
+        "title": "Angola: Luanda railway workers’ first-phase strike",
+        "state": "ended",
+        "description": "Updated: Angola: Luanda railway workers’ first-phase strike (ongoing → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "df497a9c-bd4a-44fb-acd5-8ddcda0ae26a",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T06:03:44.478Z",
+        "eventId": "senegal-and-gueusseum-health-strike-20261222",
+        "title": "Senegal: And Gueusseum 72-hour national health strike",
+        "state": "ended",
+        "description": "Updated: Senegal: And Gueusseum 72-hour national health strike (ongoing → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "eec68fab-8c63-4d20-bbbf-e9b68aec78d4",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T06:03:44.478Z",
+        "eventId": "senegal-health-social-strike-20261223",
+        "title": "Senegal: nationwide 48-hour health and social-care strike",
+        "state": "ended",
+        "description": "Updated: Senegal: nationwide 48-hour health and social-care strike (announced → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "b8cd2ecf-006b-4585-8efd-c5eb4009ba1d",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T06:03:44.478Z",
+        "eventId": "uk-first-york-bus-20261224",
+        "title": "UK: First York bus drivers’ strike (24 December)",
+        "state": "ended",
+        "description": "Updated: UK: First York bus drivers’ strike (24 December) (ongoing → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "3f923304-85e1-465e-8fa0-8440f42fd1f7",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T06:03:44.478Z",
+        "eventId": "uk-transpennine-conductors-20261224",
+        "title": "UK: TransPennine Express conductors’ 24-hour strike (24 December)",
+        "state": "ended",
+        "description": "Updated: UK: TransPennine Express conductors’ 24-hour strike (24 December) (ongoing → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "4ee0435e-2556-4996-baf9-23f0c391e883",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T06:03:44.478Z",
+        "eventId": "uk-transpennine-conductors-20261227",
+        "title": "UK: TransPennine Express conductors’ 24-hour strike (27 December)",
+        "state": "ended",
+        "description": "Updated: UK: TransPennine Express conductors’ 24-hour strike (27 December) (announced → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "2a6fdaa8-13c0-4693-aa6d-8ea33cba8166",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T06:03:44.478Z",
+        "eventId": "uk-transpennine-conductors-20261231",
+        "title": "UK: TransPennine Express conductors’ 24-hour strike (31 December)",
+        "state": "announced",
+        "description": "Updated: UK: TransPennine Express conductors’ 24-hour strike (31 December)",
+        "kind": "changed"
+      },
+      {
+        "id": "77a4b6d1-6d38-4104-b0f8-2c6b89bd7547",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T06:03:44.478Z",
+        "eventId": "france-health-social-care-20261224",
+        "title": "France: national health and social-care strike notice",
+        "state": "ended",
+        "description": "Updated: France: national health and social-care strike notice (announced → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "43e4a0e3-7a1e-490d-8c94-70774ae61ca3",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T06:03:44.478Z",
+        "eventId": "uk-met-police-call-handlers-20261224",
+        "title": "UK: Metropolitan Police 999/101 call-handler strike",
+        "state": "ended",
+        "description": "Updated: UK: Metropolitan Police 999/101 call-handler strike (announced → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "4bf5158a-7530-4fb9-91b4-f3314720d646",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T06:03:44.478Z",
+        "eventId": "uk-first-york-bus-20261231",
+        "title": "UK: First York bus drivers’ New Year’s Eve strike",
+        "state": "announced",
+        "description": "Updated: UK: First York bus drivers’ New Year’s Eve strike",
+        "kind": "changed"
+      },
+      {
+        "id": "1902920e-d62d-4ba0-b6b3-fcceb03f1dfa",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T06:03:44.478Z",
+        "eventId": "senegal-said-staf-tax-strike-20261228",
+        "title": "Senegal: four-day tax-administration strike suspended",
+        "state": "postponed",
+        "description": "Added: Senegal: four-day tax-administration strike suspended",
+        "kind": "new"
+      },
+      {
+        "id": "daa935e1-4cbf-43ce-8c75-17f144df317f",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T06:03:44.478Z",
+        "eventId": "portugal-ryanair-groundlink-strike-20261227",
+        "title": "Portugal: Ryanair/Groundlink handling workers’ 48-hour strike",
+        "state": "ongoing",
+        "description": "Added: Portugal: Ryanair/Groundlink handling workers’ 48-hour strike",
+        "kind": "new"
+      },
+      {
+        "id": "d97866b2-1349-4e69-96b7-0b0329ab6fe6",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T06:03:44.478Z",
+        "eventId": "portugal-ryanair-groundlink-overtime-20261225",
+        "title": "Portugal: Ryanair/Groundlink overtime-work ban",
+        "state": "announced",
+        "description": "Added: Portugal: Ryanair/Groundlink overtime-work ban",
+        "kind": "new"
+      },
+      {
+        "id": "2fae61d6-0d56-4681-b62d-1e912b4502e7",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T06:03:44.478Z",
+        "eventId": "gabon-totalenergies-strike-20261229",
+        "title": "Gabon: TotalEnergies EP unlimited strike suspended for mediation",
+        "state": "postponed",
+        "description": "Added: Gabon: TotalEnergies EP unlimited strike suspended for mediation",
+        "kind": "new"
+      },
+      {
+        "id": "e7ac5ba0-a486-4960-9ab8-dd122072b2de",
+        "date": "2026-12-28",
+        "updatedAt": "2026-12-28T06:03:44.478Z",
+        "eventId": "new-zealand-warehouse-auckland-distribution-20261223",
+        "title": "New Zealand: The Warehouse Auckland distribution-centre strikes",
+        "state": "ended",
+        "description": "Added: New Zealand: The Warehouse Auckland distribution-centre strikes",
+        "kind": "new"
+      },
+      {
+        "id": "b9b91173-1e08-4b45-a411-cb2983fe8715",
+        "date": "2026-12-24",
+        "updatedAt": "2026-12-24T18:02:52.414Z",
+        "eventId": "uk-gwr-retail-accounts-work-to-rule-20261224",
+        "title": "UK: GWR Retail Accounts continuous work-to-rule",
+        "state": "risk",
+        "description": "Added: UK: GWR Retail Accounts continuous work-to-rule",
+        "kind": "new"
+      },
+      {
+        "id": "fdbbd97d-0bd2-48c7-8ec9-769cd4e19afc",
+        "date": "2026-12-24",
+        "updatedAt": "2026-12-24T12:01:16.513Z",
+        "eventId": "australia-qantaslink-pilot-bans-20261211",
+        "title": "QantasLink A220 pilots: protected work bans",
+        "state": "ongoing",
+        "description": "Updated: QantasLink A220 pilots: protected work bans",
+        "kind": "changed"
+      },
+      {
+        "id": "6da1e1ac-319b-43d7-96af-6a32e4da2168",
+        "date": "2026-12-24",
+        "updatedAt": "2026-12-24T12:01:16.513Z",
+        "eventId": "angola-luanda-rail-20261221",
+        "title": "Angola: Luanda railway workers’ first-phase strike",
+        "state": "ongoing",
+        "description": "Updated: Angola: Luanda railway workers’ first-phase strike",
+        "kind": "changed"
+      },
+      {
+        "id": "e904195d-aae1-49d2-827e-a49dab207f41",
+        "date": "2026-12-24",
+        "updatedAt": "2026-12-24T12:01:16.513Z",
+        "eventId": "spain-barcelona-airport-security-20261221",
+        "title": "Barcelona-El Prat security-screening strike programme withdrawn",
+        "state": "cancelled",
+        "description": "Updated: Barcelona-El Prat security-screening strike programme withdrawn",
+        "kind": "changed"
+      },
+      {
+        "id": "5043195d-1637-4449-b2d6-80ca7e914c48",
+        "date": "2026-12-24",
+        "updatedAt": "2026-12-24T12:01:16.513Z",
+        "eventId": "us-kaiser-nurses-ai-strike-20261221",
+        "title": "California: Kaiser nurses’ two-day strike over AI safeguards",
+        "state": "ended",
+        "description": "Updated: California: Kaiser nurses’ two-day strike over AI safeguards (ongoing → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "d4c1793d-17a3-423d-a070-2e97b9f3c1d6",
+        "date": "2026-12-24",
+        "updatedAt": "2026-12-24T12:01:16.513Z",
+        "eventId": "us-sutter-health-20261222",
+        "title": "Northern California: Sutter nurses and health workers’ one-day strike",
+        "state": "ended",
+        "description": "Updated: Northern California: Sutter nurses and health workers’ one-day strike (ongoing → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "dd6aea92-90f0-488e-893f-6b8ed8ee50c9",
+        "date": "2026-12-24",
+        "updatedAt": "2026-12-24T12:01:16.513Z",
+        "eventId": "australia-armaguard-20261223",
+        "title": "Australia: conditional nationwide Armaguard cash-transport strike",
+        "state": "announced",
+        "description": "Updated: Australia: conditional nationwide Armaguard cash-transport strike",
+        "kind": "changed"
+      },
+      {
+        "id": "714de443-5ff2-46f9-8388-5ca1ad629fe8",
+        "date": "2026-12-24",
+        "updatedAt": "2026-12-24T12:01:16.513Z",
+        "eventId": "kenya-kcaa-strike-notice-deadline-20261215",
+        "title": "Kenya aviation: KAWU issues strike notice for 23 December",
+        "state": "postponed",
+        "description": "Updated: Kenya aviation: KAWU issues strike notice for 23 December",
+        "kind": "changed"
+      },
+      {
+        "id": "3a4b1dda-c914-413c-85f6-24f07b5319c4",
+        "date": "2026-12-24",
+        "updatedAt": "2026-12-24T12:01:16.513Z",
+        "eventId": "spain-road-transport-20261223",
+        "title": "Spain: nationwide professional road-transport strike",
+        "state": "cancelled",
+        "description": "Updated: Spain: nationwide professional road-transport strike",
+        "kind": "changed"
+      },
+      {
+        "id": "9b775b42-9c2c-41ba-b493-5029e6a0e7d5",
+        "date": "2026-12-24",
+        "updatedAt": "2026-12-24T12:01:16.513Z",
+        "eventId": "uk-first-york-bus-20261224",
+        "title": "UK: First York bus drivers’ strike (24 December)",
+        "state": "ongoing",
+        "description": "Updated: UK: First York bus drivers’ strike (24 December) (announced → ongoing)",
+        "kind": "changed"
+      },
+      {
+        "id": "54c07bbc-37da-422f-80f8-1d0b3e2d1093",
+        "date": "2026-12-24",
+        "updatedAt": "2026-12-24T12:01:16.513Z",
+        "eventId": "uk-transpennine-conductors-20261224",
+        "title": "UK: TransPennine Express conductors’ 24-hour strike (24 December)",
+        "state": "ongoing",
+        "description": "Updated: UK: TransPennine Express conductors’ 24-hour strike (24 December) (announced → ongoing)",
+        "kind": "changed"
+      },
+      {
+        "id": "7a4b4f49-7f7a-4378-9ad8-081dc07a27ac",
+        "date": "2026-12-24",
+        "updatedAt": "2026-12-24T12:01:16.513Z",
+        "eventId": "spain-road-transport-indefinite-20270115",
+        "title": "Spain: indefinite nationwide road-transport strike call",
+        "state": "announced",
+        "description": "Updated: Spain: indefinite nationwide road-transport strike call",
+        "kind": "changed"
+      },
+      {
+        "id": "03c81e8e-8dbd-4605-97d2-b4fe3b597fda",
+        "date": "2026-12-24",
+        "updatedAt": "2026-12-24T12:01:16.513Z",
+        "eventId": "germany-saarbahn-gdl-wave-strike-20261101",
+        "title": "Germany: Saarbahn GDL wave-strike programme ended for Christmas truce",
+        "state": "ended",
+        "description": "Added: Germany: Saarbahn GDL wave-strike programme ended for Christmas truce",
+        "kind": "new"
+      },
+      {
+        "id": "56c87bae-e83a-4f3a-84db-98cbe8cedf57",
+        "date": "2026-12-24",
+        "updatedAt": "2026-12-24T12:01:16.513Z",
+        "eventId": "france-health-social-care-20261224",
+        "title": "France: national health and social-care strike notice",
+        "state": "announced",
+        "description": "Added: France: national health and social-care strike notice",
+        "kind": "new"
+      },
+      {
+        "id": "187f2e51-eaf1-41b6-a879-ba81c09139ac",
+        "date": "2026-12-24",
+        "updatedAt": "2026-12-24T12:01:16.513Z",
+        "eventId": "uk-g4s-cash-services-20261215",
+        "title": "UK: G4S cash-services strike programme",
+        "state": "ended",
+        "description": "Added: UK: G4S cash-services strike programme",
+        "kind": "new"
+      },
+      {
+        "id": "1b2fc7ac-e19a-44a3-9a08-243de4f6b8c5",
+        "date": "2026-12-24",
+        "updatedAt": "2026-12-24T12:01:16.513Z",
+        "eventId": "uk-met-police-call-handlers-20261224",
+        "title": "UK: Metropolitan Police 999/101 call-handler strike",
+        "state": "announced",
+        "description": "Added: UK: Metropolitan Police 999/101 call-handler strike",
+        "kind": "new"
+      },
+      {
+        "id": "bd420e4d-9542-41e9-8ee2-c54ef9e5b4b4",
+        "date": "2026-12-24",
+        "updatedAt": "2026-12-24T12:01:16.513Z",
+        "eventId": "uk-first-york-bus-20261231",
+        "title": "UK: First York bus drivers’ New Year’s Eve strike",
+        "state": "announced",
+        "description": "Added: UK: First York bus drivers’ New Year’s Eve strike",
+        "kind": "new"
+      },
+      {
+        "id": "895c745b-8e22-4ebd-beaa-ebf16c4300c9",
+        "date": "2026-12-23",
+        "updatedAt": "2026-12-23T12:02:44.061Z",
+        "eventId": "australia-qantaslink-pilot-bans-20261211",
+        "title": "QantasLink A220 pilots: protected work bans",
+        "state": "ongoing",
+        "description": "Updated: QantasLink A220 pilots: protected work bans",
+        "kind": "changed"
+      },
+      {
+        "id": "8901faf8-cb5b-4e21-b4b5-7ba9d2970cfc",
+        "date": "2026-12-23",
+        "updatedAt": "2026-12-23T12:02:44.061Z",
+        "eventId": "angola-luanda-rail-20261221",
+        "title": "Angola: Luanda railway workers’ first-phase strike",
+        "state": "ongoing",
+        "description": "Added: Angola: Luanda railway workers’ first-phase strike",
+        "kind": "new"
+      },
+      {
+        "id": "07d66817-f516-4105-adf7-6c7d16a16502",
+        "date": "2026-12-23",
+        "updatedAt": "2026-12-23T12:02:44.061Z",
+        "eventId": "spain-barcelona-airport-security-20261221",
+        "title": "Barcelona-El Prat security-screening strike programme withdrawn",
+        "state": "cancelled",
+        "description": "Added: Barcelona-El Prat security-screening strike programme withdrawn",
+        "kind": "new"
+      },
+      {
+        "id": "70dae011-0dc3-4c93-91a2-b861966e2959",
+        "date": "2026-12-23",
+        "updatedAt": "2026-12-23T12:02:44.061Z",
+        "eventId": "vw-igmetall-warning-strike-decision-20261221",
+        "title": "Volkswagen Germany: IG Metall committee clears January warning strikes",
+        "state": "milestone",
+        "description": "Updated: Volkswagen Germany: IG Metall committee clears January warning strikes",
+        "kind": "changed"
+      },
+      {
+        "id": "848649b8-f671-4623-bbc8-392414186773",
+        "date": "2026-12-23",
+        "updatedAt": "2026-12-23T12:02:44.061Z",
+        "eventId": "chile-san-antonio-sti-20261222",
+        "title": "Chile: San Antonio STI port strike ended after same-day agreement",
+        "state": "ended",
+        "description": "Added: Chile: San Antonio STI port strike ended after same-day agreement",
+        "kind": "new"
+      },
+      {
+        "id": "ba2145a1-2223-4db2-831a-14bbd46d6291",
+        "date": "2026-12-23",
+        "updatedAt": "2026-12-23T12:02:44.061Z",
+        "eventId": "greece-piraeus-container-20261222",
+        "title": "Piraeus container terminal: 24-hour warning strike at piers II and III",
+        "state": "ended",
+        "description": "Updated: Piraeus container terminal: 24-hour warning strike at piers II and III (ongoing → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "2c79159c-ce22-4983-8b5a-af0d00c688aa",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T18:03:45.531Z",
+        "eventId": "australia-qantaslink-pilot-bans-20261211",
+        "title": "QantasLink A220 pilots: protected work bans",
+        "state": "ongoing",
+        "description": "Updated: QantasLink A220 pilots: protected work bans",
+        "kind": "changed"
+      },
+      {
+        "id": "7ae42085-1016-426f-b941-4b3072adaed4",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T18:03:45.531Z",
+        "eventId": "us-kaiser-nurses-ai-strike-20261221",
+        "title": "California: Kaiser nurses’ two-day strike over AI safeguards",
+        "state": "ongoing",
+        "description": "Added: California: Kaiser nurses’ two-day strike over AI safeguards",
+        "kind": "new"
+      },
+      {
+        "id": "a8a60f11-e644-4055-807f-a4e45310d1ce",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T18:03:45.531Z",
+        "eventId": "greece-piraeus-container-20261222",
+        "title": "Piraeus container terminal: 24-hour warning strike at piers II and III",
+        "state": "ongoing",
+        "description": "Added: Piraeus container terminal: 24-hour warning strike at piers II and III",
+        "kind": "new"
+      },
+      {
+        "id": "dcc185d3-f32d-4f6d-aaa3-9a5b56501f34",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T18:03:45.531Z",
+        "eventId": "spain-border-control-posts-cancelled-20261222",
+        "title": "Spain ports and airports: border-control-post strike withdrawn",
+        "state": "cancelled",
+        "description": "Added: Spain ports and airports: border-control-post strike withdrawn",
+        "kind": "new"
+      },
+      {
+        "id": "685b2593-72ea-48e5-9072-e51f63cb138e",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T18:03:45.531Z",
+        "eventId": "us-sutter-health-20261222",
+        "title": "Northern California: Sutter nurses and health workers’ one-day strike",
+        "state": "ongoing",
+        "description": "Updated: Northern California: Sutter nurses and health workers’ one-day strike (announced → ongoing)",
+        "kind": "changed"
+      },
+      {
+        "id": "0fd03028-dcdb-4f8e-ae8e-9a251da58d13",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "canada-trigon-terminal-20261002",
+        "title": "Prince Rupert: Trigon export-terminal strike",
+        "state": "ended",
+        "description": "Added: Prince Rupert: Trigon export-terminal strike",
+        "kind": "new"
+      },
+      {
+        "id": "aea0a53a-4b94-4eaa-8bde-c8f8b22870dd",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "canada-hvc-20261024",
+        "title": "Teck HVC: copper strike and reported terminal effects",
+        "state": "ongoing",
+        "description": "Updated: Teck HVC: copper strike and reported terminal effects",
+        "kind": "changed"
+      },
+      {
+        "id": "94d63b97-2fb9-4fae-afea-1b566a377250",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "australia-qantaslink-pilot-bans-20261211",
+        "title": "QantasLink A220 pilots: protected work bans",
+        "state": "ongoing",
+        "description": "Updated: QantasLink A220 pilots: protected work bans",
+        "kind": "changed"
+      },
+      {
+        "id": "424a5460-6ced-42c3-aba9-95c560c00569",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "france-transilien-lja-20261213",
+        "title": "Paris Transilien L/J and western RER A strike",
+        "state": "ongoing",
+        "description": "Updated: Paris Transilien L/J and western RER A strike",
+        "kind": "changed"
+      },
+      {
+        "id": "35e0ee95-aa0d-4bb2-84aa-a76ab34d5177",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "argentina-ate-anac-december-2026",
+        "title": "Argentina airports: ATE-ANAC month-long action plan",
+        "state": "postponed",
+        "description": "Updated: Argentina airports: ATE-ANAC month-long action plan (announced → postponed)",
+        "kind": "changed"
+      },
+      {
+        "id": "8a321735-8b86-4667-82f4-eda53205409f",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "portugal-cp-drivers-20261217",
+        "title": "Portugal: CP train drivers’ national strike programme",
+        "state": "ongoing",
+        "description": "Updated: Portugal: CP train drivers’ national strike programme (announced → ongoing)",
+        "kind": "changed"
+      },
+      {
+        "id": "bdc63739-87d2-4f62-a85e-bb600c1cf8d3",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "france-health-social-care-20261218",
+        "title": "France: national health and social-care strike notice",
+        "state": "ended",
+        "description": "Updated: France: national health and social-care strike notice (ongoing → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "2a6c871b-ccf0-4237-97d9-c1d4ed8626b5",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "italy-usb-haulage-20261218",
+        "title": "Italy: 24-hour stoppage called for essential-road-freight services",
+        "state": "ended",
+        "description": "Updated: Italy: 24-hour stoppage called for essential-road-freight services (ongoing → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "ad11743b-fa02-470c-a7f3-a577cd88db2c",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "uk-first-york-bus-20261218",
+        "title": "UK: First York bus drivers’ strike (18 December)",
+        "state": "ended",
+        "description": "Updated: UK: First York bus drivers’ strike (18 December) (ongoing → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "7a5e28f4-a37b-45bf-a0f3-d0104e1e6c75",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "uk-sussex-bus-20261219",
+        "title": "UK: Sussex-wide Go-Ahead bus drivers’ strike",
+        "state": "ended",
+        "description": "Updated: UK: Sussex-wide Go-Ahead bus drivers’ strike (announced → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "4dcbb827-939e-40a4-ba2f-a722f8896951",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "uk-transpennine-conductors-20261220",
+        "title": "UK: TransPennine Express conductors’ 24-hour strike (20 December)",
+        "state": "ended",
+        "description": "Updated: UK: TransPennine Express conductors’ 24-hour strike (20 December) (announced → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "a6d13314-0c82-4778-9747-39c15fb20675",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "argentina-ate-public-sector-20261221",
+        "title": "Argentina: ATE 24-hour national public-sector strike",
+        "state": "ended",
+        "description": "Updated: Argentina: ATE 24-hour national public-sector strike (announced → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "fb36c633-b65a-485d-b36b-579dd6b9c65f",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "argentina-cgt-national-stoppage-20261221",
+        "title": "Argentina: CGT four-hour nationwide work stoppage",
+        "state": "ended",
+        "description": "Updated: Argentina: CGT four-hour nationwide work stoppage (announced → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "5f0c648d-2b91-4e9c-af70-cdc031517f71",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "france-health-social-care-20261221",
+        "title": "France: national health and social-care strike notice",
+        "state": "ended",
+        "description": "Added: France: national health and social-care strike notice",
+        "kind": "new"
+      },
+      {
+        "id": "e1e1f80a-5bc9-489c-8c03-b599fe5ee4ee",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "vw-igmetall-warning-strike-decision-20261221",
+        "title": "Volkswagen Germany: IG Metall committee clears January warning strikes",
+        "state": "milestone",
+        "description": "Added: Volkswagen Germany: IG Metall committee clears January warning strikes",
+        "kind": "new"
+      },
+      {
+        "id": "a0eaf87e-8dfc-4aea-9344-22a7df7cc518",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "india-assam-transport-20261222",
+        "title": "India: Assam 48-hour statewide commercial-transport shutdown",
+        "state": "postponed",
+        "description": "Updated: India: Assam 48-hour statewide commercial-transport shutdown (announced → postponed)",
+        "kind": "changed"
+      },
+      {
+        "id": "c2637f7d-6398-4478-b15b-7b7dbf525ae9",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "senegal-and-gueusseum-health-strike-20261222",
+        "title": "Senegal: And Gueusseum 72-hour national health strike",
+        "state": "ongoing",
+        "description": "Added: Senegal: And Gueusseum 72-hour national health strike",
+        "kind": "new"
+      },
+      {
+        "id": "dd98ee16-3fce-417a-a43c-35b7c648afe3",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "us-sutter-health-20261222",
+        "title": "Northern California: Sutter nurses and health workers’ one-day strike",
+        "state": "announced",
+        "description": "Added: Northern California: Sutter nurses and health workers’ one-day strike",
+        "kind": "new"
+      },
+      {
+        "id": "91ca1504-4953-4426-bc2b-e777a794fe7d",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "australia-armaguard-20261223",
+        "title": "Australia: conditional nationwide Armaguard cash-transport strike",
+        "state": "announced",
+        "description": "Added: Australia: conditional nationwide Armaguard cash-transport strike",
+        "kind": "new"
+      },
+      {
+        "id": "1437815d-49d1-48f4-9e33-97a67fd1f3c2",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "kenya-kcaa-strike-notice-deadline-20261215",
+        "title": "Kenya aviation: KAWU issues strike notice for 23 December",
+        "state": "postponed",
+        "description": "Updated: Kenya aviation: KAWU issues strike notice for 23 December (announced → postponed)",
+        "kind": "changed"
+      },
+      {
+        "id": "788255c8-2a29-4be2-b799-9563cd78d12d",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "senegal-health-social-strike-20261223",
+        "title": "Senegal: nationwide 48-hour health and social-care strike",
+        "state": "announced",
+        "description": "Added: Senegal: nationwide 48-hour health and social-care strike",
+        "kind": "new"
+      },
+      {
+        "id": "9f3ef243-a970-4151-8fe0-0ff54517b16a",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "vw-window-20270101",
+        "title": "VW AG: industrial action becomes possible",
+        "state": "risk",
+        "description": "Updated: VW AG: industrial action becomes possible",
+        "kind": "changed"
+      },
+      {
+        "id": "72991501-6c49-448f-8b5c-740859f87bf5",
+        "date": "2026-12-22",
+        "updatedAt": "2026-12-22T06:08:25.825Z",
+        "eventId": "germany-volkswagen-wage-talks-20261204",
+        "title": "Volkswagen Germany: wage talks extend toward end of strike truce",
+        "state": "risk",
+        "description": "Updated: Volkswagen Germany: wage talks extend toward end of strike truce",
+        "kind": "changed"
+      },
+      {
+        "id": "fd4281aa-de24-4a9c-acf2-5d463a146835",
+        "date": "2026-12-18",
+        "updatedAt": "2026-12-18T18:04:47.689Z",
+        "eventId": "australia-qantaslink-pilot-bans-20261211",
+        "title": "QantasLink A220 pilots: protected work bans",
+        "state": "ongoing",
+        "description": "Updated: QantasLink A220 pilots: protected work bans",
+        "kind": "changed"
+      },
+      {
+        "id": "7edd9f13-ebe7-4dc4-bd5d-0f071f3df32a",
+        "date": "2026-12-18",
+        "updatedAt": "2026-12-18T18:04:47.689Z",
+        "eventId": "france-transilien-lja-20261213",
+        "title": "Paris Transilien L/J and western RER A strike",
+        "state": "ongoing",
+        "description": "Updated: Paris Transilien L/J and western RER A strike",
+        "kind": "changed"
+      },
+      {
+        "id": "bdf32464-5fb6-45bc-9ea6-ec462272098a",
+        "date": "2026-12-18",
+        "updatedAt": "2026-12-18T18:04:47.689Z",
+        "eventId": "uk-chiltern-rail-20261214",
+        "title": "UK: Chiltern Railways train managers’ 24-hour strike",
+        "state": "ended",
+        "description": "Updated: UK: Chiltern Railways train managers’ 24-hour strike (ongoing → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "e31f5450-3b56-4ba2-b11f-81a234db8fdc",
+        "date": "2026-12-18",
+        "updatedAt": "2026-12-18T18:04:47.689Z",
+        "eventId": "germany-dhl-eat-pilots-20261217",
+        "title": "DHL/EAT Leipzig cargo pilots: 12-hour warning strike",
+        "state": "ended",
+        "description": "Added: DHL/EAT Leipzig cargo pilots: 12-hour warning strike",
+        "kind": "new"
+      },
+      {
+        "id": "a462c00a-e387-4949-9cef-90a611c856ca",
+        "date": "2026-12-18",
+        "updatedAt": "2026-12-18T18:04:47.689Z",
+        "eventId": "uk-pcs-civil-service-20261217",
+        "title": "UK: national civil-service strike",
+        "state": "ended",
+        "description": "Updated: UK: national civil-service strike (ongoing → ended)",
+        "kind": "changed"
+      },
+      {
+        "id": "335deb12-43b7-42d8-96e4-20ef2a57e451",
+        "date": "2026-12-18",
+        "updatedAt": "2026-12-18T18:04:47.689Z",
+        "eventId": "france-health-social-care-20261218",
+        "title": "France: national health and social-care strike notice",
+        "state": "ongoing",
+        "description": "Added: France: national health and social-care strike notice",
+        "kind": "new"
+      },
+      {
+        "id": "d8daa432-19d3-4049-b083-461722cdc85e",
+        "date": "2026-12-18",
+        "updatedAt": "2026-12-18T18:04:47.689Z",
+        "eventId": "italy-usb-haulage-20261218",
+        "title": "Italy: 24-hour stoppage called for essential-road-freight services",
+        "state": "ongoing",
+        "description": "Updated: Italy: 24-hour stoppage called for essential-road-freight services (announced → ongoing)",
+        "kind": "changed"
+      },
+      {
+        "id": "c661236c-2a23-491e-9f35-5b9c2b26dd41",
+        "date": "2026-12-18",
+        "updatedAt": "2026-12-18T18:04:47.689Z",
+        "eventId": "uk-first-york-bus-20261218",
+        "title": "UK: First York bus drivers’ strike (18 December)",
+        "state": "ongoing",
+        "description": "Added: UK: First York bus drivers’ strike (18 December)",
+        "kind": "new"
+      },
+      {
+        "id": "cb09f3cd-ae5d-4666-8d19-d7c45edb09ae",
+        "date": "2026-12-18",
+        "updatedAt": "2026-12-18T18:04:47.689Z",
+        "eventId": "portugal-easyjet-cancelled-20261219",
+        "title": "Portugal: easyJet cabin-crew Christmas strike withdrawn",
+        "state": "cancelled",
+        "description": "Added: Portugal: easyJet cabin-crew Christmas strike withdrawn",
+        "kind": "new"
+      },
+      {
+        "id": "18e3f9db-ba59-4ae7-9249-e74525ff008b",
+        "date": "2026-12-18",
+        "updatedAt": "2026-12-18T18:04:47.689Z",
+        "eventId": "uk-sussex-bus-20261219",
+        "title": "UK: Sussex-wide Go-Ahead bus drivers’ strike",
+        "state": "announced",
+        "description": "Added: UK: Sussex-wide Go-Ahead bus drivers’ strike",
+        "kind": "new"
+      },
+      {
+        "id": "67487ab8-3ac5-428d-8be1-10ca656ae64d",
+        "date": "2026-12-18",
+        "updatedAt": "2026-12-18T18:04:47.689Z",
+        "eventId": "uk-transpennine-conductors-20261220",
+        "title": "UK: TransPennine Express conductors’ 24-hour strike (20 December)",
+        "state": "announced",
+        "description": "Added: UK: TransPennine Express conductors’ 24-hour strike (20 December)",
+        "kind": "new"
+      },
+      {
+        "id": "73fedf2e-95de-48c4-9e1a-22a3e3b43602",
+        "date": "2026-12-18",
+        "updatedAt": "2026-12-18T18:04:47.689Z",
+        "eventId": "ireland-aer-lingus-strike-programme-20261223",
+        "title": "Aer Lingus: Christmas-period strike programme",
+        "state": "cancelled",
+        "description": "Updated: Aer Lingus: Christmas-period strike programme (announced → cancelled)",
+        "kind": "changed"
+      },
+      {
+        "id": "ea9cdfee-26d3-4c27-aa14-e84348f90a40",
+        "date": "2026-12-18",
+        "updatedAt": "2026-12-18T18:04:47.689Z",
+        "eventId": "kenya-kcaa-strike-notice-deadline-20261215",
+        "title": "Kenya aviation: KAWU issues strike notice for 23 December",
+        "state": "announced",
+        "description": "Updated: Kenya aviation: KAWU issues strike notice for 23 December",
+        "kind": "changed"
+      },
+      {
+        "id": "418ca60e-a477-43d3-b4fa-6a6ae5ae3a20",
+        "date": "2026-12-18",
+        "updatedAt": "2026-12-18T18:04:47.689Z",
+        "eventId": "uk-first-york-bus-20261224",
+        "title": "UK: First York bus drivers’ strike (24 December)",
+        "state": "announced",
+        "description": "Added: UK: First York bus drivers’ strike (24 December)",
+        "kind": "new"
+      },
+      {
+        "id": "e21b1cdd-54c3-4710-846e-c48141e17db2",
+        "date": "2026-12-18",
+        "updatedAt": "2026-12-18T18:04:47.689Z",
+        "eventId": "uk-transpennine-conductors-20261224",
+        "title": "UK: TransPennine Express conductors’ 24-hour strike (24 December)",
+        "state": "announced",
+        "description": "Added: UK: TransPennine Express conductors’ 24-hour strike (24 December)",
+        "kind": "new"
+      },
+      {
+        "id": "43975e10-8103-4af5-a3bd-f371ff622b14",
+        "date": "2026-12-18",
+        "updatedAt": "2026-12-18T18:04:47.689Z",
+        "eventId": "uk-transpennine-conductors-20261227",
+        "title": "UK: TransPennine Express conductors’ 24-hour strike (27 December)",
+        "state": "announced",
+        "description": "Added: UK: TransPennine Express conductors’ 24-hour strike (27 December)",
+        "kind": "new"
+      },
+      {
+        "id": "feee3973-7c0a-42b0-a766-47658495b277",
+        "date": "2026-12-18",
+        "updatedAt": "2026-12-18T18:04:47.689Z",
+        "eventId": "portugal-easyjet-20261230",
+        "title": "Portugal: easyJet cabin-crew New Year strike",
+        "state": "announced",
+        "description": "Added: Portugal: easyJet cabin-crew New Year strike",
+        "kind": "new"
       }
     ]
   }
