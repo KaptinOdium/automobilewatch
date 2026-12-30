@@ -12975,9 +12975,9 @@
         ]
       }
     ],
-    "coverageNote": "All six regions screened on 2026-12-30 for dated VW/supplier, general, national-sector and transport actions; midday recheck confirmed the Piccadilly cancellation and maintained Brazil/Portugal statuses. Confirmed calls remain separate from ballots, talks and risk items.",
-    "refreshStatus": "Reviewed 2026-12-30 13:00 Europe/Prague; no new dated VW/supplier stoppage or major general strike verified.",
-    "dailyTime": "13:00 Europe/Prague",
+    "coverageNote": "All six regions screened on 2026-12-30 for dated VW/supplier, general, national-sector and transport actions; evening recheck confirmed the Piccadilly cancellation and maintained Brazil/Portugal statuses. Confirmed calls remain separate from ballots, talks and risk items.",
+    "refreshStatus": "Reviewed 2026-12-30 19:00 Europe/Prague; no new dated VW/supplier stoppage or major general strike verified.",
+    "dailyTime": "19:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
