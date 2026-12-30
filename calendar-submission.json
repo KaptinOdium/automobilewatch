@@ -1,5 +1,5 @@
 {
-  "expectedRevision": 75,
+  "expectedRevision": 76,
   "snapshot": {
     "asOf": "2026-12-30",
     "rangeStart": "2026-12-30",
@@ -11370,6 +11370,42 @@
         "endDate": "2027-02-26",
         "startAt": "2027-02-25T12:00:00Z",
         "endAt": "2027-02-26T11:59:00Z"
+      },
+      {
+        "id": "uk-piccadilly-line-20261231",
+        "title": "UK: Piccadilly line New Year’s Eve strike withdrawn",
+        "date": "2026-12-31",
+        "endDate": "2027-01-01",
+        "company": "London Underground · TSSA",
+        "site": "Piccadilly line control room",
+        "country": "United Kingdom",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "named urban rail line",
+        "state": "cancelled",
+        "status": "31 December–1 January strike called off after talks agreed",
+        "label": "Cancelled · New Year’s Eve urban transport",
+        "summary": "TSSA withdrew its planned Piccadilly line control-room strike scheduled from 31 December into 1 January after Transport for London agreed to review the disputed Fraud and Corruption Unit process and discuss wider staff concerns. No replacement date was announced; the withdrawn call is retained for history.",
+        "impact": "The planned New Year’s Eve Piccadilly line disruption is averted. No freight or Volkswagen production impact was established.",
+        "sources": [
+          {
+            "name": "LBC · New Year’s Eve Tube strike called off",
+            "url": "https://www.lbc.co.uk/article/new-years-eve-tube-strike-called-off-5Hjdpsy_2/",
+            "published": "2026-12-24"
+          },
+          {
+            "name": "StrikeTracker · Piccadilly line action suspended",
+            "url": "https://striketracker.app/strikes-in-united-kingdom/london-piccadilly-line-strike-31-dec-2026-1-jan-2027",
+            "published": "2026-12-25"
+          }
+        ],
+        "lastChecked": "2026-12-30",
+        "screening": {
+          "decision": "close",
+          "reason": "Planned strike withdrawn after employer commitments; retained as a cancellation record.",
+          "exposureVerified": false
+        }
       }
     ],
     "watchlist": [
@@ -12449,14 +12485,9 @@
     "coverage": [
       {
         "region": "Europe",
-        "checkedAt": "2026-12-29",
-        "note": "29 December national, transport and VW passes found no new dated Volkswagen stoppage. VW/IG Metall remains a warning-strike risk after 31 December, with no strike date published. Portugal easyJet’s 30 December–3 January call remains announced with minimum services.",
+        "checkedAt": "2026-12-30",
+        "note": "30 December review found no new dated Volkswagen stoppage. VW/IG Metall remains a warning-strike risk after 31 December with no published strike dates. Portugal easyJet’s strike is underway; the Piccadilly New Year’s Eve call was withdrawn.",
         "sources": [
-          {
-            "name": "GDL · Saarbahn wave-strike programme",
-            "url": "https://www.gdl.de/aktuelles/news/aktuelle-entwicklungen-und-massnahmen-im-tarifkonflikt-mit-der-saarbahn-2026?type=atom%2758",
-            "published": "2026-12-16"
-          },
           {
             "name": "CGT Santé Action Sociale · 24 December national notice",
             "url": "https://cgt-sante-action-sociale.fr/wp-content/uploads/2026/12/18-12-au-24-12-2026.pdf",
@@ -12526,12 +12557,17 @@
             "name": "Spain Transport Ministry · TKE airport minimum-services resolution",
             "url": "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/61-26-12-17--Resoluci%C3%B3n%20GRUPO%20TKE_vi.pdf#page=2",
             "published": "2026-12-17"
+          },
+          {
+            "name": "LBC · Piccadilly line New Year’s Eve strike called off",
+            "url": "https://www.lbc.co.uk/article/new-years-eve-tube-strike-called-off-5Hjdpsy_2/",
+            "published": "2026-12-24"
           }
         ]
       },
       {
         "region": "North America",
-        "checkedAt": "2026-12-29",
+        "checkedAt": "2026-12-30",
         "note": "29 December national, transport/logistics and automotive/VW-supplier passes found no new confirmed strike call, cancellation or settlement; existing CN conciliation and averted records remain unchanged.",
         "sources": [
           {
@@ -12612,7 +12648,7 @@
       },
       {
         "region": "South America",
-        "checkedAt": "2026-12-29",
+        "checkedAt": "2026-12-30",
         "note": "29 December review added the 30 December three-hour airport-ground stoppage in Fortaleza and Rio. No new automotive/VW action or major general strike was verified.",
         "sources": [
           {
@@ -12694,7 +12730,7 @@
       },
       {
         "region": "Asia",
-        "checkedAt": "2026-12-29",
+        "checkedAt": "2026-12-30",
         "note": "29 December review ended the SriLankan cabin-crew record after the action was suspended within hours, and added West Bengal’s statewide transport strike. Japan’s statutory notices remain watchlist risks; KORAIL remains closed by agreement.",
         "sources": [
           {
@@ -12776,7 +12812,7 @@
       },
       {
         "region": "Africa",
-        "checkedAt": "2026-12-29",
+        "checkedAt": "2026-12-30",
         "note": "29 December review found no new Volkswagen or major general-strike call. Senegal’s health strike is underway 29–31 December; Gabon transport-ministry action remains ongoing and TotalEnergies’ planned action remains suspended.",
         "sources": [
           {
@@ -12858,7 +12894,7 @@
       },
       {
         "region": "Australia / Oceania",
-        "checkedAt": "2026-12-29",
+        "checkedAt": "2026-12-30",
         "note": "29 December review found no new automotive/VW action or major general strike. Ports North work bans and SeaLink’s conditional ferry action remain tracked with their existing statuses.",
         "sources": [
           {
@@ -12939,9 +12975,9 @@
         ]
       }
     ],
-    "coverageNote": "All six regions screened on 2026-12-30 for dated VW/supplier, general, national-sector and transport actions; Brazil and Portugal transport statuses were updated from overnight reporting. Confirmed calls remain separate from ballots, talks and risk items.",
-    "refreshStatus": "Reviewed 2026-12-30 07:00 Europe/Prague; no new dated VW/supplier stoppage or major general strike verified.",
-    "dailyTime": "07:00 Europe/Prague",
+    "coverageNote": "All six regions screened on 2026-12-30 for dated VW/supplier, general, national-sector and transport actions; midday recheck confirmed the Piccadilly cancellation and maintained Brazil/Portugal statuses. Confirmed calls remain separate from ballots, talks and risk items.",
+    "refreshStatus": "Reviewed 2026-12-30 13:00 Europe/Prague; no new dated VW/supplier stoppage or major general strike verified.",
+    "dailyTime": "13:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -15796,14 +15832,22 @@
         "region": "Europe",
         "country": "Portugal",
         "priority": "Transport / logistics"
+      },
+      {
+        "name": "LBC · Piccadilly line New Year’s Eve strike called off",
+        "url": "https://www.lbc.co.uk/article/new-years-eve-tube-strike-called-off-5Hjdpsy_2/",
+        "published": "2026-12-24",
+        "region": "Europe",
+        "country": "United Kingdom",
+        "priority": "Transport / logistics"
       }
     ],
-    "revision": 76,
+    "revision": 77,
     "changes": [
-      "Brazil’s airport action was narrowed by a 29 December court order: Rio retains an indefinite strike notice from 30 December with an 80% staffing floor, while the Fortaleza stoppage was barred.",
-      "Portugal’s easyJet cabin-crew strike began on 30 December; easyJet cancelled 280 Portugal flights in advance and expects to operate about 61% of its original schedule.",
-      "Overnight checks found no new dated Volkswagen Group or supplier stoppage; IG Metall’s January warning-strike decision remains a call/risk without published strike dates.",
-      "No major nationwide general strike was verified; existing dated rail, airport and national-sector calls remain separately recorded."
+      "The planned Piccadilly line New Year’s Eve strike (31 December–1 January) was withdrawn after talks; the cancellation is retained separately from other Tube strike records.",
+      "Portugal’s easyJet cabin-crew strike remains underway with 280 advance flight cancellations and a reduced schedule; Brazil’s Rio action remains subject to an 80% staffing floor while Fortaleza is barred.",
+      "No new dated Volkswagen Group or supplier stoppage was found; the IG Metall January warning-strike decision remains a risk/call without published dates.",
+      "No major nationwide general strike was verified."
     ]
   }
 }
