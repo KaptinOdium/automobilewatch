@@ -1,9 +1,9 @@
 {
-  "expectedRevision": 74,
+  "expectedRevision": 75,
   "snapshot": {
-    "asOf": "2026-12-29",
-    "rangeStart": "2026-12-29",
-    "rangeEnd": "2027-03-28",
+    "asOf": "2026-12-30",
+    "rangeStart": "2026-12-30",
+    "rangeEnd": "2027-03-29",
     "events": [
       {
         "id": "nigeria-apmt-apapa-dockworkers-20261202",
@@ -8200,7 +8200,7 @@
             "published": "2026-12-15"
           }
         ],
-        "lastChecked": "2026-12-25",
+        "lastChecked": "2026-12-30",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated national rail-sector strike programme with official minimum-service ruling.",
@@ -9602,7 +9602,7 @@
             "published": "2026-12-29"
           }
         ],
-        "lastChecked": "2026-12-29",
+        "lastChecked": "2026-12-30",
         "screening": {
           "decision": "noreply",
           "reason": "Confirmed airline industrial action with disputed operating impact; no VW/supplier exposure or major general strike.",
@@ -10624,7 +10624,7 @@
             "published": "2026-12-29"
           }
         ],
-        "lastChecked": "2026-12-29",
+        "lastChecked": "2026-12-30",
         "screening": {
           "decision": "noreply",
           "reason": "Confirmed statewide transport action with reported disruption, but no VW/supplier exposure or national general strike.",
@@ -10669,7 +10669,7 @@
       },
       {
         "id": "brazil-airport-ground-workers-20261230",
-        "title": "Brazil: three-hour airport-ground stoppage in Fortaleza and Rio",
+        "title": "Brazil: Rio airport strike from 30 December; Fortaleza stoppage barred",
         "company": "Sindaero-CE and SIMARJ",
         "site": "Airports in Fortaleza and Rio de Janeiro",
         "country": "Brazil",
@@ -10680,10 +10680,10 @@
         "state": "announced",
         "date": "2026-12-30",
         "endDate": "2026-12-30",
-        "status": "Three-hour stoppage called; start time withheld",
-        "label": "Announced · airport ground staff",
-        "summary": "Sindaero-CE and SIMARJ called a three-hour ground-workers’ stoppage on 30 December in Fortaleza and Rio over the 5x2 schedule and pay negotiations. Possible participation by other airports was reported, but no start time or wider national participation was confirmed.",
-        "impact": "Short airport-service delays are possible in Fortaleza and Rio; no Volkswagen-specific exposure is identified.",
+        "status": "Rio indefinite strike notice begins 30 December with 80% minimum staffing; Fortaleza stoppage barred by court",
+        "label": "Announced · Rio airport action / Fortaleza barred",
+        "summary": "SIMARJ notified an indefinite strike by Rio airport workers from 30 December, while Brazil’s Superior Labour Court ordered at least 80% staffing. The court also barred Sindaero-CE from carrying out the planned Fortaleza stoppage because the required formal notice was not given. The action is therefore geographically and operationally constrained, not a nationwide airport strike.",
+        "impact": "Potential localized Rio airport service disruption with an 80% staffing floor; Fortaleza operations are ordered to remain normal. No Volkswagen-specific cargo exposure is identified.",
         "sources": [
           {
             "name": "O Povo · aeroviário three-hour stoppage in Fortaleza and Rio",
@@ -10694,9 +10694,14 @@
             "name": "Band · Fortaleza/Rio airport stoppage confirmed",
             "url": "https://www.band.com.br/nacional/brasil/aeroviarios-de-fortaleza-e-do-rio-preparam-paralisacao-na-quarta-entenda",
             "published": "2026-12-29"
+          },
+          {
+            "name": "PANROTAS · TST sets Rio minimum staffing and bars Fortaleza stoppage",
+            "url": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/greve-de-aeroviarios-tst-determina-80-de-efetivo-no-rio-e-operacao-normal-no-ceara_234786.html",
+            "published": "2026-12-29"
           }
         ],
-        "lastChecked": "2026-12-29",
+        "lastChecked": "2026-12-30",
         "screening": {
           "decision": "noreply",
           "reason": "Confirmed regional airport stoppage, not a nationwide general strike and with no VW/supplier exposure.",
@@ -10716,10 +10721,10 @@
         "state": "announced",
         "date": "2026-12-30",
         "endDate": "2027-01-03",
-        "status": "Five-day cabin-crew strike called for 30 December–3 January; minimum services ordered",
+        "status": "Five-day cabin-crew strike underway 30 December–3 January; easyJet cancelled 280 Portugal flights and expects 61% of schedule",
         "label": "Announced · national airline strike",
-        "summary": "SNPVAC called a new five-day easyJet cabin-crew strike after 88% of members rejected the airline’s latest proposal. The 30 December–3 January window is distinct from the cancelled 19–23 December notice. Portugal’s government published a minimum-services order for the 30 December–3 January notice.",
-        "impact": "Up to 188 Porto and 105 Lisbon flights could be affected, subject to minimum services and airline scheduling. No direct VW cargo exposure is verified.",
+        "summary": "SNPVAC’s five-day easyJet cabin-crew strike began on 30 December and runs through 3 January. easyJet cancelled 280 Portugal flights in advance and expects to operate about 61% of its original schedule; minimum services remain in force. The cancelled 19–23 December notice remains a separate, withdrawn call.",
+        "impact": "Material passenger disruption at Lisbon, Porto and Faro, with advance cancellations and reduced schedule. No direct VW cargo exposure is verified.",
         "sources": [
           {
             "name": "RTP · easyJet cabin crew call five-day New Year strike",
@@ -10730,9 +10735,14 @@
             "name": "Portugal Government · easyJet minimum-services order",
             "url": "https://www.dgert.gov.pt/wp-content/uploads/2026/12/Despacho_conjunto-81_2026_-EasyJet_SNPVAC.pdf#page=1",
             "published": "2026-12-17"
+          },
+          {
+            "name": "Portugal Resident/Lusa · easyJet cancels 280 Portugal flights",
+            "url": "https://www.portugalresident.com/easyjet-cancels-280-portugal-flights-new-year-strike/",
+            "published": "2026-12-29"
           }
         ],
-        "lastChecked": "2026-12-29",
+        "lastChecked": "2026-12-30",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated national airline strike; no direct automotive exposure verified.",
@@ -10863,7 +10873,7 @@
             "published": "2026-12-27"
           }
         ],
-        "lastChecked": "2026-12-28",
+        "lastChecked": "2026-12-30",
         "screening": {
           "decision": "internal",
           "reason": "Dated passenger-rail sector strike; no direct VW exposure verified.",
@@ -12929,9 +12939,9 @@
         ]
       }
     ],
-    "coverageNote": "All six regions screened on 2026-12-29 for dated VW/supplier, general, national-sector and transport actions; evening recheck updated Portugal and Argentina transport statuses. Confirmed calls remain separate from ballots, talks and risk items.",
-    "refreshStatus": "Reviewed 2026-12-29 19:00 Europe/Prague; no new dated VW/supplier stoppage or major general strike verified.",
-    "dailyTime": "19:00 Europe/Prague",
+    "coverageNote": "All six regions screened on 2026-12-30 for dated VW/supplier, general, national-sector and transport actions; Brazil and Portugal transport statuses were updated from overnight reporting. Confirmed calls remain separate from ballots, talks and risk items.",
+    "refreshStatus": "Reviewed 2026-12-30 07:00 Europe/Prague; no new dated VW/supplier stoppage or major general strike verified.",
+    "dailyTime": "07:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -15770,14 +15780,30 @@
         "region": "Europe",
         "country": "Portugal",
         "priority": "Transport / logistics"
+      },
+      {
+        "name": "PANROTAS · Brazil airport court order",
+        "url": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/greve-de-aeroviarios-tst-determina-80-de-efetivo-no-rio-e-operacao-normal-no-ceara_234786.html",
+        "published": "2026-12-29",
+        "region": "South America",
+        "country": "Brazil",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Portugal Resident/Lusa · easyJet cancellations",
+        "url": "https://www.portugalresident.com/easyjet-cancels-280-portugal-flights-new-year-strike/",
+        "published": "2026-12-29",
+        "region": "Europe",
+        "country": "Portugal",
+        "priority": "Transport / logistics"
       }
     ],
-    "revision": 75,
+    "revision": 76,
     "changes": [
-      "Portugal’s 27–28 December Ryanair/Groundlink full strike is now marked ended; the separate overtime-work ban through 31 January remains distinct.",
-      "Argentina’s ATE–ANAC airport action remains suspended under mandatory conciliation through the holiday period; no replacement strike date was found.",
-      "Same-day checks reconfirmed the 30 December Brazil airport stoppage, the West Bengal call’s limited outcome, SriLankan suspension and Portugal easyJet’s 30 December–3 January call.",
-      "No new dated Volkswagen Group or supplier stoppage, and no major nationwide general strike, was verified."
+      "Brazil’s airport action was narrowed by a 29 December court order: Rio retains an indefinite strike notice from 30 December with an 80% staffing floor, while the Fortaleza stoppage was barred.",
+      "Portugal’s easyJet cabin-crew strike began on 30 December; easyJet cancelled 280 Portugal flights in advance and expects to operate about 61% of its original schedule.",
+      "Overnight checks found no new dated Volkswagen Group or supplier stoppage; IG Metall’s January warning-strike decision remains a call/risk without published strike dates.",
+      "No major nationwide general strike was verified; existing dated rail, airport and national-sector calls remain separately recorded."
     ]
   }
 }
