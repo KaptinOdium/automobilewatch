@@ -1,5 +1,5 @@
 {
-  "expectedRevision": 76,
+  "expectedRevision": 77,
   "snapshot": {
     "asOf": "2026-12-31",
     "rangeStart": "2026-12-31",
@@ -10677,13 +10677,13 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "regional airports",
-        "state": "announced",
+        "state": "postponed",
         "date": "2026-12-30",
         "endDate": "2026-12-30",
-        "status": "Rio indefinite strike notice begins 30 December with 80% minimum staffing; Fortaleza stoppage barred by court",
-        "label": "Announced · Rio airport action / Fortaleza barred",
-        "summary": "SIMARJ notified an indefinite strike by Rio airport workers from 30 December, while Brazil’s Superior Labour Court ordered at least 80% staffing. The court also barred Sindaero-CE from carrying out the planned Fortaleza stoppage because the required formal notice was not given. The action is therefore geographically and operationally constrained, not a nationwide airport strike.",
-        "impact": "Potential localized Rio airport service disruption with an 80% staffing floor; Fortaleza operations are ordered to remain normal. No Volkswagen-specific cargo exposure is identified.",
+        "status": "30 December Rio and Fortaleza actions suspended after TST injunction; no stoppage confirmed",
+        "label": "Postponed · airport action suspended",
+        "summary": "The Rio indefinite strike notice and Fortaleza stoppage planned for 30 December were suspended after the Superior Labour Court imposed an 80% staffing floor in Rio and prohibited the Ceará action. The unions said they would comply; no actual airport stoppage was confirmed. The dispute remains open, but no replacement date is announced.",
+        "impact": "The immediate airport disruption was averted; Rio remains an open labor dispute under minimum-service constraints. No Volkswagen-specific cargo exposure is identified.",
         "sources": [
           {
             "name": "O Povo · aeroviário three-hour stoppage in Fortaleza and Rio",
@@ -10699,9 +10699,14 @@
             "name": "PANROTAS · TST sets Rio minimum staffing and bars Fortaleza stoppage",
             "url": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/greve-de-aeroviarios-tst-determina-80-de-efetivo-no-rio-e-operacao-normal-no-ceara_234786.html",
             "published": "2026-12-29"
+          },
+          {
+            "name": "Correio Braziliense · Rio/Ceará airport strikes suspended",
+            "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7561242-greves-dos-aeroviarios-no-rio-e-no-ceara-sao-suspensas-apos-decisao-do-tst.html",
+            "published": "2026-12-30"
           }
         ],
-        "lastChecked": "2026-12-30",
+        "lastChecked": "2026-12-31",
         "screening": {
           "decision": "noreply",
           "reason": "Confirmed regional airport stoppage, not a nationwide general strike and with no VW/supplier exposure.",
@@ -11400,7 +11405,7 @@
             "published": "2026-12-25"
           }
         ],
-        "lastChecked": "2026-12-30",
+        "lastChecked": "2026-12-31",
         "screening": {
           "decision": "close",
           "reason": "Planned strike withdrawn after employer commitments; retained as a cancellation record.",
@@ -11417,17 +11422,22 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "urban rail networks",
-        "state": "announced",
+        "state": "ongoing",
         "date": "2026-12-31",
         "endDate": "2027-01-02",
-        "status": "New Year strike windows announced with minimum-service and limited-line operation",
-        "label": "Announced · urban rail transport",
-        "summary": "Separate New Year strike notices affect Lisbon Metro and Metro do Porto from 31 December into 1–2 January. Arbitration/minimum-service plans provide limited operation: Lisbon is heavily curtailed during the day, while Porto keeps only selected lines and hours. This record is separate from CP train drivers’ national strike.",
+        "status": "31 December strike underway with minimum-service operation; Porto total action runs through 2 January",
+        "label": "Ongoing · urban rail transport",
+        "summary": "Lisbon Metro’s 31 December strike is underway with stations closed through 19:00 and selective minimum-service operation thereafter. Metro do Porto’s total strike runs from 04:00 on 31 December to 04:00 on 2 January, followed by partial action through 9 January. The record remains separate from CP’s strike.",
         "impact": "Significant urban passenger-transport disruption in Lisbon and Porto over New Year; no freight or Volkswagen production impact is established.",
         "sources": [
           {
             "name": "Hop In Portugal · New Year transport strike guide",
             "url": "https://hopinportugal.com/news-travel-updates/strikes-portugal-christmas-new-year/",
+            "published": "2026-12-30"
+          },
+          {
+            "name": "Diário de Notícias · Lisbon, Porto and Sul do Tejo metro strikes",
+            "url": "https://www.dn.pt/sociedade/comboios-e-metros-condicionados-ou-parados-na-passagem-do-ano-devido-a-greves",
             "published": "2026-12-30"
           }
         ],
@@ -12517,13 +12527,8 @@
       {
         "region": "Europe",
         "checkedAt": "2026-12-31",
-        "note": "31 December review found no dated VW stoppage. VW/IG Metall warning strikes remain possible from 1 January, but no strike dates are published. Portugal easyJet, CP and metro actions are active/announced; the Piccadilly New Year call was withdrawn.",
+        "note": "31 December review confirms Portugal’s CP, Lisbon Metro and Porto Metro actions are underway/announced with minimum services. The Piccadilly New Year call remains withdrawn; no dated VW stoppage is published.",
         "sources": [
-          {
-            "name": "PCS · G4S and current UK industrial-action round-up",
-            "url": "https://www.pcs.org.uk/news-events/news/union-solidarity-round-21-27-december",
-            "published": "2026-12-21"
-          },
           {
             "name": "PCS · Met Police Christmas strike",
             "url": "https://www.pcs.org.uk/news-events/news/pcs-members-met-police-strike-over-christmas",
@@ -12592,6 +12597,11 @@
           {
             "name": "Hop In Portugal · New Year transport strike guide",
             "url": "https://hopinportugal.com/news-travel-updates/strikes-portugal-christmas-new-year/",
+            "published": "2026-12-30"
+          },
+          {
+            "name": "Diário de Notícias · Portugal New Year transport strikes",
+            "url": "https://www.dn.pt/sociedade/comboios-e-metros-condicionados-ou-parados-na-passagem-do-ano-devido-a-greves",
             "published": "2026-12-30"
           }
         ]
@@ -12680,7 +12690,7 @@
       {
         "region": "South America",
         "checkedAt": "2026-12-31",
-        "note": "29 December review added the 30 December three-hour airport-ground stoppage in Fortaleza and Rio. No new automotive/VW action or major general strike was verified.",
+        "note": "31 December review confirms the 30 December Brazil airport action was suspended under the TST injunction; no stoppage occurred. No new automotive/VW action or major general strike was verified.",
         "sources": [
           {
             "name": "PuraNoticia · San Antonio STI gate suspended during strike",
@@ -13006,9 +13016,9 @@
         ]
       }
     ],
-    "coverageNote": "All six regions screened on 2026-12-31 for dated VW/supplier, general, national-sector and transport actions; Portugal’s metro/rail transport statuses were rechecked and added where newly confirmed. Confirmed calls remain separate from ballots, talks and risk items.",
-    "refreshStatus": "Reviewed 2026-12-31 07:00 Europe/Prague; no new dated VW/supplier stoppage or major general strike verified.",
-    "dailyTime": "07:00 Europe/Prague",
+    "coverageNote": "All six regions screened on 2026-12-31 for dated VW/supplier, general, national-sector and transport actions; midday recheck updated Brazil’s suspended airport action and Portugal’s active metro/rail disruption. Confirmed calls remain separate from ballots, talks and risk items.",
+    "refreshStatus": "Reviewed 2026-12-31 13:00 Europe/Prague; no new dated VW/supplier stoppage or major general strike verified.",
+    "dailyTime": "13:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -15879,13 +15889,21 @@
         "region": "Europe",
         "country": "Portugal",
         "priority": "Transport / logistics"
+      },
+      {
+        "name": "Correio Braziliense · Brazil airport strikes suspended",
+        "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7561242-greves-dos-aeroviarios-no-rio-e-no-ceara-sao-suspensas-apos-decisao-do-tst.html",
+        "published": "2026-12-30",
+        "region": "South America",
+        "country": "Brazil",
+        "priority": "Transport / logistics"
       }
     ],
-    "revision": 77,
+    "revision": 78,
     "changes": [
-      "Portugal’s New Year transport review added separate Lisbon and Porto metro strike notices for 31 December–2 January, with sharply reduced minimum-service operation.",
-      "Portugal’s CP train-driver strike programme remains active for the 31 December 20:00–1 January 06:00 full stoppage; easyJet’s five-day action remains underway.",
-      "No dated Volkswagen Group or supplier stoppage has been published; IG Metall warning strikes become legally possible from 1 January but remain undated.",
+      "Brazil’s 30 December Rio and Fortaleza airport actions were suspended after the TST injunction; no stoppage was confirmed, and the dispute remains open.",
+      "Portugal’s Lisbon Metro and Metro do Porto strikes are underway with minimum-service restrictions; CP’s New Year strike is also active.",
+      "No dated Volkswagen Group or supplier stoppage has been published; IG Metall warning strikes are legally possible from 1 January but remain undated.",
       "No major nationwide general strike was verified."
     ]
   }
