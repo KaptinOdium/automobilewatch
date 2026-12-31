@@ -8169,9 +8169,9 @@
         "relevance": "logistics",
         "scope": "national rail sector",
         "state": "announced",
-        "status": "Lisbon partial action ended 23 December; next full stoppage called for 20:00 on 31 December–06:00 on 1 January",
+        "status": "Ongoing on 31 December; full 20:00–06:00 stoppage begins tonight with severe service reductions",
         "label": "Announced · national rail-sector action",
-        "summary": "SMAQ’s CP strike programme runs through 1 January. The full 18 December stoppage and partial Lisbon urban action through 23 December have ended. The remaining confirmed window is a full stoppage from 20:00 on 31 December to 06:00 on 1 January.",
+        "summary": "SMAQ’s CP programme is active. On 31 December, 18 trains were already cancelled by 08:00, and the full national stoppage runs from 20:00 to 06:00 on 1 January. CP warns of severe disruption, including up to 74% long-distance cancellations; the call is separate from Lisbon/Porto metro action.",
         "impact": "Passenger rail disruption is confirmed, especially in Lisbon. The current evidence does not establish a nationwide freight shutdown or Volkswagen-specific effect.",
         "sources": [
           {
@@ -8198,6 +8198,11 @@
             "name": "CP · service disruption notice",
             "url": "https://www.cp.pt/info/en/search?delta=4&modifiedFrom=2026-12-15&modifiedTo=2026-12-16&q=horarios+comboios&sort=modified-",
             "published": "2026-12-15"
+          },
+          {
+            "name": "Renascença/Lusa · CP cancellations and New Year strike",
+            "url": "https://rr.pt/noticia/pais/2026/12/31/greves-afetam-transportes-publicos-na-passagem-do-ano-cp-com-18-comboios-suprimidos/499450/",
+            "published": "2026-12-31"
           }
         ],
         "lastChecked": "2026-12-31",
@@ -11425,9 +11430,9 @@
         "state": "ongoing",
         "date": "2026-12-31",
         "endDate": "2027-01-02",
-        "status": "31 December strike underway with minimum-service operation; Porto total action runs through 2 January",
+        "status": "Ongoing on 31 December; Lisbon and Porto operating only limited minimum services",
         "label": "Ongoing · urban rail transport",
-        "summary": "Lisbon Metro’s 31 December strike is underway with stations closed through 19:00 and selective minimum-service operation thereafter. Metro do Porto’s total strike runs from 04:00 on 31 December to 04:00 on 2 January, followed by partial action through 9 January. The record remains separate from CP’s strike.",
+        "summary": "Lisbon Metro’s strike has closed stations for most of 31 December, with selective minimum service from evening. Metro do Porto’s total strike runs 04:00 on 31 December to 04:00 on 2 January, followed by partial action through 9 January. Actual disruption is confirmed; this remains separate from CP and Metro Sul do Tejo.",
         "impact": "Significant urban passenger-transport disruption in Lisbon and Porto over New Year; no freight or Volkswagen production impact is established.",
         "sources": [
           {
@@ -11439,12 +11444,48 @@
             "name": "Diário de Notícias · Lisbon, Porto and Sul do Tejo metro strikes",
             "url": "https://www.dn.pt/sociedade/comboios-e-metros-condicionados-ou-parados-na-passagem-do-ano-devido-a-greves",
             "published": "2026-12-30"
+          },
+          {
+            "name": "Renascença/Lusa · Portugal New Year transport strikes underway",
+            "url": "https://rr.pt/noticia/pais/2026/12/31/greves-afetam-transportes-publicos-na-passagem-do-ano-cp-com-18-comboios-suprimidos/499450/",
+            "published": "2026-12-31"
           }
         ],
         "lastChecked": "2026-12-31",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated urban rail strike notices with minimum services; no direct automotive exposure verified.",
+          "exposureVerified": false
+        }
+      },
+      {
+        "id": "portugal-metro-sul-do-tejo-20261231",
+        "title": "Portugal: Metro Sul do Tejo New Year strike",
+        "company": "Metro Transportes do Sul · SMAQ",
+        "site": "Metro Sul do Tejo, Almada and Seixal",
+        "country": "Portugal",
+        "region": "Europe",
+        "category": "strike",
+        "relevance": "logistics",
+        "scope": "urban light rail",
+        "state": "ongoing",
+        "date": "2026-12-31",
+        "endDate": "2027-01-01",
+        "status": "20:00–08:00 strike underway without minimum services",
+        "label": "Ongoing · urban light rail",
+        "summary": "SMAQ’s Metro Sul do Tejo drivers’ strike runs from 20:00 on 31 December to 08:00 on 1 January without minimum services, so circulation may be fully suspended. The action is separate from CP and Lisbon/Porto metro records.",
+        "impact": "Potential full overnight suspension of Metro Sul do Tejo services in Almada and Seixal; no freight or Volkswagen production impact is established.",
+        "sources": [
+          {
+            "name": "Observador/Lusa · Portugal New Year transport strikes",
+            "url": "https://observador.pt/2026/12/31/greves-nos-transportes-publicos-condicionam-ou-suspendem-comboios-e-metros/",
+            "published": "2026-12-31"
+          }
+        ],
+        "lastChecked": "2026-12-31",
+        "screening": {
+          "decision": "internal",
+          "reason": "Confirmed dated urban light-rail strike without minimum services; no direct automotive exposure verified.",
           "exposureVerified": false
         }
       }
@@ -12527,13 +12568,8 @@
       {
         "region": "Europe",
         "checkedAt": "2026-12-31",
-        "note": "31 December review confirms Portugal’s CP, Lisbon Metro and Porto Metro actions are underway/announced with minimum services. The Piccadilly New Year call remains withdrawn; no dated VW stoppage is published.",
+        "note": "31 December evening review confirms active Portugal CP, Lisbon Metro, Porto Metro and Metro Sul do Tejo actions with severe/minimum-service restrictions. The Piccadilly New Year call remains withdrawn; no dated VW stoppage is published.",
         "sources": [
-          {
-            "name": "PCS · Met Police Christmas strike",
-            "url": "https://www.pcs.org.uk/news-events/news/pcs-members-met-police-strike-over-christmas",
-            "published": "2026-12-18"
-          },
           {
             "name": "Reuters · VW committee recommends January warning strikes",
             "url": "https://www.reuters.com/business/world-at-work/ig-metalls-bargaining-committee-paves-way-strikes-volkswagen-2026-12-21/",
@@ -12603,6 +12639,11 @@
             "name": "Diário de Notícias · Portugal New Year transport strikes",
             "url": "https://www.dn.pt/sociedade/comboios-e-metros-condicionados-ou-parados-na-passagem-do-ano-devido-a-greves",
             "published": "2026-12-30"
+          },
+          {
+            "name": "Renascença/Lusa · Portugal New Year transport strikes underway",
+            "url": "https://rr.pt/noticia/pais/2026/12/31/greves-afetam-transportes-publicos-na-passagem-do-ano-cp-com-18-comboios-suprimidos/499450/",
+            "published": "2026-12-31"
           }
         ]
       },
@@ -13016,9 +13057,9 @@
         ]
       }
     ],
-    "coverageNote": "All six regions screened on 2026-12-31 for dated VW/supplier, general, national-sector and transport actions; midday recheck updated Brazil’s suspended airport action and Portugal’s active metro/rail disruption. Confirmed calls remain separate from ballots, talks and risk items.",
-    "refreshStatus": "Reviewed 2026-12-31 13:00 Europe/Prague; no new dated VW/supplier stoppage or major general strike verified.",
-    "dailyTime": "13:00 Europe/Prague",
+    "coverageNote": "All six regions screened on 2026-12-31 for dated VW/supplier, general, national-sector and transport actions; evening recheck confirmed active Portuguese rail/metro disruption and maintained Brazil’s suspension. Confirmed calls remain separate from ballots, talks and risk items.",
+    "refreshStatus": "Reviewed 2026-12-31 19:00 Europe/Prague; no new dated VW/supplier stoppage or major general strike verified.",
+    "dailyTime": "19:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -15897,13 +15938,21 @@
         "region": "South America",
         "country": "Brazil",
         "priority": "Transport / logistics"
+      },
+      {
+        "name": "Renascença/Lusa · Portugal New Year transport strikes",
+        "url": "https://rr.pt/noticia/pais/2026/12/31/greves-afetam-transportes-publicos-na-passagem-do-ano-cp-com-18-comboios-suprimidos/499450/",
+        "published": "2026-12-31",
+        "region": "Europe",
+        "country": "Portugal",
+        "priority": "Transport / logistics"
       }
     ],
     "revision": 78,
     "changes": [
-      "Brazil’s 30 December Rio and Fortaleza airport actions were suspended after the TST injunction; no stoppage was confirmed, and the dispute remains open.",
-      "Portugal’s Lisbon Metro and Metro do Porto strikes are underway with minimum-service restrictions; CP’s New Year strike is also active.",
-      "No dated Volkswagen Group or supplier stoppage has been published; IG Metall warning strikes are legally possible from 1 January but remain undated.",
+      "Portugal’s New Year transport disruption is now confirmed in operation: CP reported 18 cancellations by 08:00, Lisbon and Porto metros are running only limited services, and Metro Sul do Tejo has an overnight strike without minimum services.",
+      "Brazil’s airport action remains suspended under the TST injunction; no stoppage was confirmed.",
+      "No dated Volkswagen Group or supplier stoppage has been published; IG Metall warning strikes remain a risk without dates.",
       "No major nationwide general strike was verified."
     ]
   }
