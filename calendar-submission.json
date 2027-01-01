@@ -1,9 +1,9 @@
 {
   "expectedRevision": 77,
   "snapshot": {
-    "asOf": "2026-12-31",
-    "rangeStart": "2026-12-31",
-    "rangeEnd": "2027-03-30",
+    "asOf": "2027-01-01",
+    "rangeStart": "2027-01-01",
+    "rangeEnd": "2027-03-31",
     "events": [
       {
         "id": "nigeria-apmt-apapa-dockworkers-20261202",
@@ -11919,8 +11919,8 @@
         "relevance": "vw",
         "scope": "company collective bargaining",
         "state": "risk",
-        "status": "Warning strikes cleared for January; dates and scale pending",
-        "summary": "IG Metall’s Volkswagen bargaining committee voted unanimously on 21 December to initiate warning strikes from early January, after the peace obligation ends on 31 December. Timing, sites and scale will be announced in the new year; negotiations resume on 7 January. This remains an undated risk, separate from the dated committee-decision milestone.",
+        "status": "Warning strikes permitted from 1 January; dates and scale still pending",
+        "summary": "IG Metall’s Volkswagen bargaining committee voted unanimously on 21 December to initiate warning strikes from early January, after the peace obligation ended on 31 December. As of 1 January, no site, start time or scale has been announced; negotiations resume on 7 January. This remains an undated risk, separate from a confirmed strike call.",
         "impact": "Potential Volkswagen labour risk from January; no dated action or production interruption is confirmed.",
         "sources": [
           {
@@ -11964,10 +11964,10 @@
             "published": "2026-12-14"
           }
         ],
-        "lastChecked": "2026-12-21",
+        "lastChecked": "2027-01-01",
         "screening": {
           "decision": "watch",
-          "reason": "Talks and an expiring no-strike obligation do not establish a dated stoppage.",
+          "reason": "IG Metall has authorized warning strikes after the truce expired, but no dated notice has been published; keep separate from confirmed stoppage.",
           "exposureVerified": true
         },
         "evidenceHistory": [
@@ -11994,6 +11994,16 @@
             "sources": [
               "https://berlin-brandenburg-sachsen.igmetall.de/aktuell/meldungen",
               "https://www.reuters.com/business/world-at-work/ig-metalls-bargaining-committee-paves-way-strikes-volkswagen-2026-12-21/"
+            ]
+          },
+          {
+            "checked": "2027-01-01",
+            "status": "Warning strikes legally permitted; no dated VW stoppage announced",
+            "summary": "The Volkswagen no-strike obligation expired on 31 December. IG Metall's 21 December committee decision permits warning strikes from early January, but the 1 January review found no announced site, date, time or scale. The next bargaining round is scheduled for 7 January in Hanover.",
+            "sources": [
+              "https://berlin-brandenburg-sachsen.igmetall.de/aktuell/meldungen/2026/vw-tarifverhandlung",
+              "https://www.igmetall.de/en/tarif/tarifrunden/tarifrunde-volkswagen-2026",
+              "https://www.volkswagen-group.com/en/press-releases/second-round-of-collective-bargaining-talks-volkswagen-ag-remains-committed-to-swift-sustainable-solutions-on-costs-and-working-hours-20912"
             ]
           }
         ]
@@ -12567,8 +12577,8 @@
     "coverage": [
       {
         "region": "Europe",
-        "checkedAt": "2026-12-31",
-        "note": "31 December evening review confirms active Portugal CP, Lisbon Metro, Porto Metro and Metro Sul do Tejo actions with severe/minimum-service restrictions. The Piccadilly New Year call remains withdrawn; no dated VW stoppage is published.",
+        "checkedAt": "2027-01-01",
+        "note": "1 January review confirms that Volkswagen warning strikes are permitted after the 31 December peace obligation expired, but IG Metall has not published dates, sites or scale. Portugal CP, Lisbon Metro, Porto Metro and Metro Sul do Tejo actions remain the dated transport calls under review; the Piccadilly New Year call remains withdrawn.",
         "sources": [
           {
             "name": "Reuters · VW committee recommends January warning strikes",
@@ -12644,6 +12654,16 @@
             "name": "Renascença/Lusa · Portugal New Year transport strikes underway",
             "url": "https://rr.pt/noticia/pais/2026/12/31/greves-afetam-transportes-publicos-na-passagem-do-ano-cp-com-18-comboios-suprimidos/499450/",
             "published": "2026-12-31"
+          },
+          {
+            "name": "IG Metall BBS · VW warning strikes from early January",
+            "url": "https://berlin-brandenburg-sachsen.igmetall.de/aktuell/meldungen/2026/vw-tarifverhandlung",
+            "published": "2026-12-21"
+          },
+          {
+            "name": "Volkswagen Group · second bargaining round and 7 January talks",
+            "url": "https://www.volkswagen-group.com/en/press-releases/second-round-of-collective-bargaining-talks-volkswagen-ag-remains-committed-to-swift-sustainable-solutions-on-costs-and-working-hours-20912",
+            "published": "2026-12-17"
           }
         ]
       },
@@ -13058,8 +13078,8 @@
       }
     ],
     "coverageNote": "All six regions screened on 2026-12-31 for dated VW/supplier, general, national-sector and transport actions; evening recheck confirmed active Portuguese rail/metro disruption and maintained Brazil’s suspension. Confirmed calls remain separate from ballots, talks and risk items.",
-    "refreshStatus": "Reviewed 2026-12-31 19:00 Europe/Prague; no new dated VW/supplier stoppage or major general strike verified.",
-    "dailyTime": "19:00 Europe/Prague",
+    "refreshStatus": "Reviewed 2027-01-01 07:00 Europe/Prague; VW warning strikes are permitted from 1 January but no dated stoppage is published; Portugal transport actions remain under review and no major general strike was newly verified.",
+    "dailyTime": "07:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -15946,6 +15966,14 @@
         "region": "Europe",
         "country": "Portugal",
         "priority": "Transport / logistics"
+      },
+      {
+        "name": "IG Metall BBS · VW warning strikes from early January",
+        "url": "https://berlin-brandenburg-sachsen.igmetall.de/aktuell/meldungen/2026/vw-tarifverhandlung",
+        "published": "2026-12-21",
+        "region": "Europe",
+        "country": "Germany",
+        "priority": "Volkswagen Group"
       }
     ],
     "revision": 78,
