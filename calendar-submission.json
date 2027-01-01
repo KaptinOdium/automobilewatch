@@ -8168,10 +8168,10 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "national rail sector",
-        "state": "announced",
-        "status": "Ongoing on 31 December; full 20:00–06:00 stoppage begins tonight with severe service reductions",
-        "label": "Announced · national rail-sector action",
-        "summary": "SMAQ’s CP programme is active. On 31 December, 18 trains were already cancelled by 08:00, and the full national stoppage runs from 20:00 to 06:00 on 1 January. CP warns of severe disruption, including up to 74% long-distance cancellations; the call is separate from Lisbon/Porto metro action.",
+        "state": "ended",
+        "status": "Ended at 06:00 on 1 January; residual cancellations and knock-on disruption reported",
+        "label": "Ended · national rail-sector action",
+        "summary": "SMAQ’s CP programme reached its final confirmed window at 06:00 on 1 January. Reports on 1 January say the CP drivers’ strike has ended, although residual cancellations and knock-on disruption remained. No nationwide freight shutdown or Volkswagen-specific effect is established.",
         "impact": "Passenger rail disruption is confirmed, especially in Lisbon. The current evidence does not establish a nationwide freight shutdown or Volkswagen-specific effect.",
         "sources": [
           {
@@ -8203,9 +8203,19 @@
             "name": "Renascença/Lusa · CP cancellations and New Year strike",
             "url": "https://rr.pt/noticia/pais/2026/12/31/greves-afetam-transportes-publicos-na-passagem-do-ano-cp-com-18-comboios-suprimidos/499450/",
             "published": "2026-12-31"
+          },
+          {
+            "name": "RTP/M80 · CP strike outcome",
+            "url": "https://www.rtp.pt/noticias/economia/greves-nos-transportes-publicos-condicionam-ou-suspendem-hoje-comboios-e-metros_n1788703",
+            "published": "2027-01-01"
+          },
+          {
+            "name": "RTP/M80 · CP strike outcome",
+            "url": "https://www.m80.pt/noticia/cp-greve-maquinistas-comboios-suprimidos-1",
+            "published": "2027-01-01"
           }
         ],
-        "lastChecked": "2026-12-31",
+        "lastChecked": "2027-01-01",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated national rail-sector strike programme with official minimum-service ruling.",
@@ -8231,6 +8241,15 @@
               "https://ces.pt/decisoes/proc-n-o-arb-41-2026-greve-na-cp-comboios-de-portugal-e-p-e-smaq/",
               "https://www.rtp.pt/noticias/economia/greve-de-maquinistas-da-cp-decretados-servicos-minimos-para-urbanos-de-lisboa-e-porto_n1785552",
               "https://www.cp.pt/info/en/search?delta=4&modifiedFrom=2026-12-15&modifiedTo=2026-12-16&q=horarios+comboios&sort=modified-"
+            ]
+          },
+          {
+            "checked": "2027-01-01",
+            "status": "Final CP strike window ended; residual disruption reported",
+            "summary": "RTP/Lusa reporting says the CP drivers’ strike ended on 1 January after the 20:00–06:00 stoppage. The action is retained as ended history; ongoing service impacts are not treated as a new strike call.",
+            "sources": [
+              "https://www.rtp.pt/noticias/economia/greves-nos-transportes-publicos-condicionam-ou-suspendem-hoje-comboios-e-metros_n1788703",
+              "https://www.m80.pt/noticia/cp-greve-maquinistas-comboios-suprimidos-1"
             ]
           }
         ]
@@ -11430,9 +11449,9 @@
         "state": "ongoing",
         "date": "2026-12-31",
         "endDate": "2027-01-02",
-        "status": "Ongoing on 31 December; Lisbon and Porto operating only limited minimum services",
+        "status": "Porto Metro total strike continues through 04:00 on 2 January, then partial action through 9 January; Lisbon service resumed",
         "label": "Ongoing · urban rail transport",
-        "summary": "Lisbon Metro’s strike has closed stations for most of 31 December, with selective minimum service from evening. Metro do Porto’s total strike runs 04:00 on 31 December to 04:00 on 2 January, followed by partial action through 9 January. Actual disruption is confirmed; this remains separate from CP and Metro Sul do Tejo.",
+        "summary": "The Porto Metro total strike continues from 04:00 on 31 December to 04:00 on 2 January, followed by partial action through 9 January. Lisbon Metro’s New Year action has ended and service resumed on 1 January. This remains separate from the ended CP and Metro Sul do Tejo records.",
         "impact": "Significant urban passenger-transport disruption in Lisbon and Porto over New Year; no freight or Volkswagen production impact is established.",
         "sources": [
           {
@@ -11449,9 +11468,14 @@
             "name": "Renascença/Lusa · Portugal New Year transport strikes underway",
             "url": "https://rr.pt/noticia/pais/2026/12/31/greves-afetam-transportes-publicos-na-passagem-do-ano-cp-com-18-comboios-suprimidos/499450/",
             "published": "2026-12-31"
+          },
+          {
+            "name": "RTP · Portugal metro outcome",
+            "url": "https://www.rtp.pt/noticias/economia/greves-nos-transportes-publicos-condicionam-ou-suspendem-hoje-comboios-e-metros_n1788703",
+            "published": "2027-01-01"
           }
         ],
-        "lastChecked": "2026-12-31",
+        "lastChecked": "2027-01-01",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated urban rail strike notices with minimum services; no direct automotive exposure verified.",
@@ -11468,26 +11492,47 @@
         "category": "strike",
         "relevance": "logistics",
         "scope": "urban light rail",
-        "state": "ongoing",
+        "state": "ended",
         "date": "2026-12-31",
         "endDate": "2027-01-01",
-        "status": "20:00–08:00 strike underway without minimum services",
-        "label": "Ongoing · urban light rail",
-        "summary": "SMAQ’s Metro Sul do Tejo drivers’ strike runs from 20:00 on 31 December to 08:00 on 1 January without minimum services, so circulation may be fully suspended. The action is separate from CP and Lisbon/Porto metro records.",
+        "status": "Ended at 08:00 on 1 January; Metro Sul do Tejo service resumed",
+        "label": "Ended · urban light rail",
+        "summary": "SMAQ’s Metro Sul do Tejo drivers’ strike ended at 08:00 on 1 January. Current reporting says normal service resumed; the action is retained as ended history and remains separate from CP and Lisbon/Porto metro records.",
         "impact": "Potential full overnight suspension of Metro Sul do Tejo services in Almada and Seixal; no freight or Volkswagen production impact is established.",
         "sources": [
           {
             "name": "Observador/Lusa · Portugal New Year transport strikes",
             "url": "https://observador.pt/2026/12/31/greves-nos-transportes-publicos-condicionam-ou-suspendem-comboios-e-metros/",
             "published": "2026-12-31"
+          },
+          {
+            "name": "RTP/Portugal News · Metro Sul do Tejo outcome",
+            "url": "https://www.portugal-news.today/en/article/503685",
+            "published": "2027-01-01"
+          },
+          {
+            "name": "RTP/Portugal News · Metro Sul do Tejo outcome",
+            "url": "https://www.rtp.pt/noticias/economia/greves-nos-transportes-publicos-condicionam-ou-suspendem-comboios-e-metros_n1788703",
+            "published": "2027-01-01"
           }
         ],
-        "lastChecked": "2026-12-31",
+        "lastChecked": "2027-01-01",
         "screening": {
           "decision": "internal",
           "reason": "Confirmed dated urban light-rail strike without minimum services; no direct automotive exposure verified.",
           "exposureVerified": false
-        }
+        },
+        "evidenceHistory": [
+          {
+            "checked": "2027-01-01",
+            "status": "Strike ended at 08:00; service resumed",
+            "summary": "The 20:00–08:00 Metro Sul do Tejo stoppage ended on 1 January and service resumed. No freight or Volkswagen production impact was established.",
+            "sources": [
+              "https://www.portugal-news.today/en/article/503685",
+              "https://www.rtp.pt/noticias/economia/greves-nos-transportes-publicos-condicionam-ou-suspendem-comboios-e-metros_n1788703"
+            ]
+          }
+        ]
       }
     ],
     "watchlist": [
@@ -12578,7 +12623,7 @@
       {
         "region": "Europe",
         "checkedAt": "2027-01-01",
-        "note": "1 January review confirms that Volkswagen warning strikes are permitted after the 31 December peace obligation expired, but IG Metall has not published dates, sites or scale. Portugal CP, Lisbon Metro, Porto Metro and Metro Sul do Tejo actions remain the dated transport calls under review; the Piccadilly New Year call remains withdrawn.",
+        "note": "1 January follow-up: CP drivers’ final strike window ended at 06:00 and Metro Sul do Tejo ended at 08:00, while Porto Metro’s total action continues through 04:00 on 2 January with partial action through 9 January. VW warning strikes remain permitted but undated; no site, date or scale has been published.",
         "sources": [
           {
             "name": "El País · Barcelona airport security action suspended",
@@ -12649,6 +12694,21 @@
             "name": "Volkswagen Group · second bargaining round and 7 January talks",
             "url": "https://www.volkswagen-group.com/en/press-releases/second-round-of-collective-bargaining-talks-volkswagen-ag-remains-committed-to-swift-sustainable-solutions-on-costs-and-working-hours-20912",
             "published": "2026-12-17"
+          },
+          {
+            "name": "RTP · CP and metro strike outcome",
+            "url": "https://www.rtp.pt/noticias/economia/greves-nos-transportes-publicos-condicionam-ou-suspendem-hoje-comboios-e-metros_n1788703",
+            "published": "2027-01-01"
+          },
+          {
+            "name": "Portugal News · CP and Metro Sul do Tejo outcome",
+            "url": "https://www.portugal-news.today/en/article/503685",
+            "published": "2027-01-01"
+          },
+          {
+            "name": "M80 · CP strike outcome",
+            "url": "https://www.m80.pt/noticia/cp-greve-maquinistas-comboios-suprimidos-1",
+            "published": "2027-01-01"
           }
         ]
       },
@@ -13038,8 +13098,8 @@
       }
     ],
     "coverageNote": "All six regions screened on 2026-12-31 for dated VW/supplier, general, national-sector and transport actions; evening recheck confirmed active Portuguese rail/metro disruption and maintained Brazil’s suspension. Confirmed calls remain separate from ballots, talks and risk items.",
-    "refreshStatus": "Reviewed 2027-01-01 07:00 Europe/Prague; VW warning strikes are permitted from 1 January but no dated stoppage is published; Portugal transport actions remain under review and no major general strike was newly verified.",
-    "dailyTime": "07:00 Europe/Prague",
+    "refreshStatus": "Reviewed 2027-01-01 13:00 Europe/Prague; CP and Metro Sul do Tejo actions ended, Porto Metro remains active, and VW warning strikes remain undated.",
+    "dailyTime": "13:00 Europe/Prague",
     "sourceRegistry": [
       {
         "name": "AIBEA · official circular",
@@ -15934,6 +15994,30 @@
         "region": "Europe",
         "country": "Germany",
         "priority": "Volkswagen Group"
+      },
+      {
+        "name": "RTP · CP and metro strike outcome",
+        "url": "https://www.rtp.pt/noticias/economia/greves-nos-transportes-publicos-condicionam-ou-suspendem-hoje-comboios-e-metros_n1788703",
+        "published": "2027-01-01",
+        "region": "Europe",
+        "country": "Portugal",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "Portugal News · CP and Metro Sul do Tejo outcome",
+        "url": "https://www.portugal-news.today/en/article/503685",
+        "published": "2027-01-01",
+        "region": "Europe",
+        "country": "Portugal",
+        "priority": "Transport / logistics"
+      },
+      {
+        "name": "M80 · CP strike outcome",
+        "url": "https://www.m80.pt/noticia/cp-greve-maquinistas-comboios-suprimidos-1",
+        "published": "2027-01-01",
+        "region": "Europe",
+        "country": "Portugal",
+        "priority": "Transport / logistics"
       }
     ],
     "revision": 78,
